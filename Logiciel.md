@@ -1,0 +1,1 @@
+Informations sur le logiciel YAY
