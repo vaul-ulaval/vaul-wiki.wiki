@@ -1,20 +1,16 @@
 ## [[Accueil]] 
 
 ## [[Robots]]
-* **[[WEASEL]]**
-* **[[Speedy]]**
 
-## [[Départements]]
-* **[[Mécanique]]**
-* **[[Électronique]]**
-* **[[Logiciel]]**
+*   **[[WEASEL]]**
+*   **[[Speedy]]**
 
-## [[Tutoriels]]
-* **[[Modifier le Wiki]]**
+## [[Départements]]  
 
+*   **[[Mécanique]]**
+*   **[[Électronique]]**
+*   **[[Logiciel]]**
 
-<style>
-    h2, p {
-       margin: 0;
-    }
-</style>
+## [[Tutoriels]]  
+
+*   **[[Modifier le Wiki]]**
