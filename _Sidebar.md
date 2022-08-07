@@ -1,7 +1,7 @@
 ### [[Accueil]] 
 
 ### [[Robots]]
-* ### [[WEASEL]]
+* **[[WEASEL]]**
 * ### [[Speedy]]
 
 ### [[Départements]]
