@@ -1,1 +1,1 @@
-![VAUL-LogoSousTitre](https://user-images.githubusercontent.com/25142624/183302483-16d0bc2c-c814-4ef9-ac35-a24fea22a0c7.png)
+[[https://github.com/vaul-ulaval/vaul-wiki/blob/main/VAUL-LogoSousTitre.png|height=80px|alt=VAUL Logo]]
