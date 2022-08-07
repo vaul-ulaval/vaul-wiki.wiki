@@ -1,10 +1,10 @@
-#### [[Accueil]] 
+### [[Accueil]] 
 
-#### [[Robots]]
-* [[WEASEL]]
-* [[Speedy]]
+### [[Robots]]
+* ### [[WEASEL]]
+* ### [[Speedy]]
 
-#### [[Départements]]
-* [[Mécanique]]
-* [[Électronique]]
-* [[Logiciel]]
+### [[Départements]]
+* ### [[Mécanique]]
+* ### [[Électronique]]
+* ### [[Logiciel]]
