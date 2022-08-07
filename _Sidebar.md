@@ -1,7 +1,3 @@
-h2 {
-    margin: 0;
-}
-
 ## [[Accueil]] 
 
 ## [[Robots]]
@@ -15,3 +11,10 @@ h2 {
 
 ## [[Tutoriels]]
 * **[[Modifier le Wiki]]**
+
+
+<style>
+    h2, p {
+       margin: 0;
+    }
+</style>
