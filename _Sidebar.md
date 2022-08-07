@@ -13,4 +13,4 @@
 
 ## [[Tutoriels]]  
 
-*   **[[Modifier le Wiki]]**
+*   **[[Contribuer au Wiki]]**
