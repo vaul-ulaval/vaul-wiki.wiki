@@ -14,3 +14,5 @@
 ## [[Tutoriels]]  
 
 *   **[[Contribuer au Wiki]]**
+
+## [[Problèmes rencontrés]]
