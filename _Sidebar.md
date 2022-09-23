@@ -29,8 +29,8 @@
 
 ## [[Tutoriels]]
 
+* **[[Nouveau membre]]**
 * **[[Contribuer au Wiki]]**
-* **[[ROS]]**
 
 
 ## [[Problèmes rencontrés]]
