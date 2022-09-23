@@ -5,12 +5,18 @@
 * **[[WEASEL]]**
 * **[[Speedy]]**
 
+
 ## [[Départements]]
 
+* **[[Administration]]**
+* **[[Logistique]]**
 * **[[Mécanique]]**
 * **[[Électronique]]**
+  * [[Capteurs]]
 * **[[Logiciel]]**
+  * [[IA]]
   * [[ROS]]
+
 
 ## [[Compétitions]]
 
@@ -18,9 +24,13 @@
 * **[[CASPI]]**
 * **[[F1TENTH]]**
 * **[[IARRC]]**
+* **[[IGVC]]**
+
 
 ## [[Tutoriels]]
 
 * **[[Contribuer au Wiki]]**
+* **[[ROS]]**
+
 
 ## [[Problèmes rencontrés]]
