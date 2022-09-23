@@ -1,18 +1,20 @@
-## [Accueil](Home) 
+## [Accueil](Home)
 
 ## [[Robots]]
 
 *  **[[WEASEL]]**
 *  **[[Speedy]]**
 
-## [[Départements]]  
+## [[Départements]]
 
 *  **[[Mécanique]]**
 *  **[[Électronique]]**
 *  **[[Logiciel]]**
    * [[ROS]]
 
-## [[Tutoriels]]  
+## [[Compétitions]]
+
+## [[Tutoriels]]
 
 *  **[[Contribuer au Wiki]]**
 
