@@ -1,1 +1,1 @@
-Informations sur le logiciel YAY
+Informations sur le département logiciel
