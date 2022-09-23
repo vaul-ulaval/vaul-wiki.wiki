@@ -2,17 +2,18 @@
 
 ## [[Robots]]
 
-*   **[[WEASEL]]**
-*   **[[Speedy]]**
+*  **[[WEASEL]]**
+*  **[[Speedy]]**
 
 ## [[Départements]]  
 
-*   **[[Mécanique]]**
-*   **[[Électronique]]**
-*   **[[Logiciel]]**
+*  **[[Mécanique]]**
+*  **[[Électronique]]**
+*  **[[Logiciel]]**
+   * [[ROS]]
 
 ## [[Tutoriels]]  
 
-*   **[[Contribuer au Wiki]]**
+*  **[[Contribuer au Wiki]]**
 
 ## [[Problèmes rencontrés]]
