@@ -27,8 +27,10 @@
 * **[[IGVC]]**
 
 
-## [[Tutoriels]]
+## [[Ressources]]
+* [[Localisation]]
 
+## [[Tutoriels]]
 * **[[Nouveau membre]]**
 * **[[Contribuer au Wiki]]**
 
