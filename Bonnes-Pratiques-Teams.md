@@ -1,5 +1,3 @@
-# Bonnes Pratiques Teams
-
 ## Notifications de l'application Teams
 L'essentiel des activités du VAUL se déroule sur le groupe Teams. Activer les notifications Teams est essentiel pour être actif dans le groupe et y contribuer.
 
