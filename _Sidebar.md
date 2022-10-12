@@ -9,6 +9,7 @@
   * [[IA]]
   * [[ROS]]
 * **[[Électrique]]**
+  * [[Câbles ethernet]]
   * [[Capteurs]]
 * **[[Mécanique]]**
 * **[[Administration&Gestion]]**
