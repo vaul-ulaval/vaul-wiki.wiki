@@ -7,7 +7,7 @@
 
 ![image](https://user-images.githubusercontent.com/61797990/195390820-2588465a-2e8c-4b78-a008-65cfc94f58a5.png)
 
-**Ensuite vous avez besoin des pinces è crimper**
+**Vous avez aussi besoin des pinces à crimper**
 
 
 ![image](https://user-images.githubusercontent.com/61797990/195392320-08feb397-8271-4b06-932a-3e49f89ae371.png)
