@@ -26,6 +26,7 @@
 ## [[Ressources]]
 * **[[Nouveau membre]]**
 * **[[Bonnes Pratiques Teams]]**
+* **[[Machine virtuelle]]**
 * **[[Contribuer au Wiki]]**
 
 ## [[Tutoriels]]
