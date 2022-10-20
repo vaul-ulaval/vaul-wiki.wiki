@@ -4,7 +4,7 @@ Une machine virtuelle Ubuntu 20.04 incluant ROS 2 Foxy est mise à votre disposi
 
 Vous pourrez ainsi vous familiarisez avec ROS sans avoir à l'installer directement sur votre machine.
 
-Tout ce dont vous avez besoin pour faire les [tutoriels](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) y est normalement installé.
+Tout ce dont vous avez besoin pour faire les [tutoriels](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) y est normalement déjà installé.
 
 ***
 
