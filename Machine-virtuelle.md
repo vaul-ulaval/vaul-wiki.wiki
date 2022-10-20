@@ -12,21 +12,42 @@ Tout ce dont vous avez besoin pour faire les [tutoriels](https://docs.ros.org/en
 
 ## Pré-requis
 
-L'installation de `VMware` est requise pour pouvoir l'utiliser:
+L'installation de **VMware** est requise pour pouvoir utiliser la machine virtuelle.
 
-* Les utilisateurs de Linux ou de Windows peuvent télécharger `VMware Workstation Player` [ici](https://www.vmware.com/ca/products/workstation-player/workstation-player-evaluation.html).
+### Téléchargement
 
-* Les utilisateurs de MacOS peuvent télécharger `VMware Fusion Player` [ici](https://customerconnect.vmware.com/evalcenter?p=fusion-player-personal).
-    > Vous devrez cependant vous [créer un compte](https://customerconnect.vmware.com/account-registration) avant de pouvoir procéder.
+* Linux ou Windows
+
+  Télécharger **VMware Workstation Player** [ici](https://www.vmware.com/ca/products/workstation-player/workstation-player-evaluation.html).
+
+* MacOS
+
+  Télécharger **VMware Fusion Player** [ici](https://customerconnect.vmware.com/evalcenter?p=fusion-player-personal).
+
+  > Note : Vous devrez cependant vous [créer un compte](https://customerconnect.vmware.com/account-registration) avant de pouvoir procéder au téléchargement.
+
+### Installation
+
+* Linux
+
+  Pour installer **VMware Workstation Player** sur Linux, veuillez suivre les directives d'installation [ici](https://docs.vmware.com/en/VMware-Workstation-Player-for-Linux/16.0/com.vmware.player.linux.using.doc/GUID-EF47210D-79E3-4635-AEDE-E5709FEE25B7.html)
+
+* Windows
+
+  Pour installer **VMware Workstation Player** sur Windows, veuillez suivre les directives d'installation [ici](https://docs.vmware.com/en/VMware-Workstation-Player-for-Windows/16.0/com.vmware.player.win.using.doc/GUID-CEC8A8B9-358F-47DF-90DC-24AAE2588A3F.html)
+
+* MacOS
+
+  Pour installer **VMware Fusion Player** sur MacOS, veuillez suivre les directives d'installation [ici](https://docs.vmware.com/fr/VMware-Fusion/12/com.vmware.fusion.using.doc/GUID-ACC3A019-93D3-442C-A34E-F7755DF6733B.html)
 
 ## Ouverture de la machine virtuelle
 
-Une fois que vous avez téléchargé et décompressé la machine virtuelle et que `VMware` est installé, il suffit de cliquer sur `Open a Virtual Machine` dans `VMware` et de choisir le fichier `Ubuntu_20.04.vmx`.
+Une fois que vous avez téléchargé et décompressé la machine virtuelle et que **VMware** est installé, il suffit de cliquer sur `Open a Virtual Machine` dans **VMware** et de choisir le fichier `Ubuntu_20.04.vmx` qui se trouve dans le dossier `Ubuntu 20.04`.
 
 Avant de démarrer la machine virtuelle, modifiez le nombre de processeurs et la quantité de mémoire vive que vous souhaitez donner à votre machine virtuelle en cliquant sur `Edit virtual machine settings`. En fonction des ressources disponibles sur votre machine hôte, donnez la moitié du nombre de processeurs et de la mémoire vive de celle-ci.
 
 ## Démarrage de la machine virtuelle
 
-Au premier démarrage de la machine virtuelle, `VMware` vous demandera alors si vous l'avez `déplacée (I moved it)` ou `copiée (I copied it)`, veuillez choisir l'options `I copied it`.
+Au premier démarrage de la machine virtuelle, **VMware** vous demande si vous avez `déplacée (I moved it)` ou `copiée (I copied it)` celle-ci, veuillez choisir l'options `I copied it`.
 
 Votre machine virtuelle est maintenant prête à être utlisée! 🎉
