@@ -1,5 +1,3 @@
-# Machine virtuelle
-
 ##  Description
 
 Une machine virtuelle Ubuntu 20.04 incluant ROS 2 Foxy est mise à votre disposition dans le canal ROS sur Teams.
