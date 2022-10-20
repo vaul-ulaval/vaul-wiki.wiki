@@ -16,11 +16,11 @@ L'installation de **VMware** est requise pour pouvoir utiliser la machine virtue
 
 * Linux ou Windows
 
-  Télécharger **VMware Workstation Player** [ici](https://www.vmware.com/ca/products/workstation-player/workstation-player-evaluation.html).
+  Téléchargez **VMware Workstation Player** [ici](https://www.vmware.com/ca/products/workstation-player/workstation-player-evaluation.html).
 
 * MacOS
 
-  Télécharger **VMware Fusion Player** [ici](https://customerconnect.vmware.com/evalcenter?p=fusion-player-personal).
+  Téléchargez **VMware Fusion Player** [ici](https://customerconnect.vmware.com/evalcenter?p=fusion-player-personal).
 
   > Note : Vous devrez cependant vous [créer un compte](https://customerconnect.vmware.com/account-registration) avant de pouvoir procéder au téléchargement.
 
@@ -40,7 +40,7 @@ L'installation de **VMware** est requise pour pouvoir utiliser la machine virtue
 
 ## Ouverture de la machine virtuelle
 
-Une fois que vous avez téléchargé et décompressé la machine virtuelle et que **VMware** est installé, il suffit de cliquer sur `Open a Virtual Machine` dans **VMware** et de choisir le fichier `Ubuntu_20.04.vmx` qui se trouve dans le dossier `Ubuntu 20.04`.
+Une fois que vous avez téléchargée et décompressée la machine virtuelle et que **VMware** est installé, il suffit de cliquer sur `Open a Virtual Machine` dans **VMware** et de choisir le fichier `Ubuntu_20.04.vmx` qui se trouve dans le dossier `Ubuntu 20.04`.
 
 Avant de démarrer la machine virtuelle, modifiez le nombre de processeurs et la quantité de mémoire vive que vous souhaitez donner à votre machine virtuelle en cliquant sur `Edit virtual machine settings`. En fonction des ressources disponibles sur votre machine hôte, donnez la moitié du nombre de processeurs et de la mémoire vive de celle-ci.
 
