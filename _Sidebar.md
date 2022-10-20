@@ -26,7 +26,7 @@
 ## [[Ressources]]
 * **[[Nouveau membre]]**
 * **[[Bonnes Pratiques Teams]]**
-* **[[Machine virtuelle]]**
+* **[[Machine virtuelle ROS 2]]**
 * **[[Contribuer au Wiki]]**
 
 ## [[Tutoriels]]
