@@ -48,4 +48,9 @@ Avant de démarrer la machine virtuelle, modifiez le nombre de processeurs et la
 
 Au premier démarrage de la machine virtuelle, **VMware** vous demande si vous avez `déplacée (I moved it)` ou `copiée (I copied it)` celle-ci, veuillez choisir l'options `I copied it`.
 
-Votre machine virtuelle est maintenant prête à être utlisée! 🎉
+Un dernier petit détail très utile :
+
+* Le nom d'utilisateur est `VAUL`
+* Le mot de passe est `vaul`
+
+Voilà! Votre machine virtuelle est maintenant prête à être utlisée! 🎉
