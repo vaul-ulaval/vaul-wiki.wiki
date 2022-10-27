@@ -39,7 +39,7 @@ En résumé:
 
 ## Encadrement institutionnel
 
-<p align="justify">Le VAUL peut compter sur sa collaboration avec le Laboratoire de Robotique Boréal [NORLAB]NORLAB (https://norlab.ulaval.ca/), ainsi que le Laboratoire de Vision et Systèmes Numériques. Cette collaboration se traduit par l’échange de conseils et le partage d’expériences des étudiants de cycles supérieurs issus de ces laboratoires.</p><br/>
+<p align="justify">Le VAUL peut compter sur sa collaboration avec le Laboratoire de Robotique Boréal <a href="https://norlab.ulaval.ca/">NORLAB</a>, ainsi que le Laboratoire de Vision et Systèmes Numériques. Cette collaboration se traduit par l’échange de conseils et le partage d’expériences des étudiants de cycles supérieurs issus de ces laboratoires.</p><br/>
 
 <p align="justify">Les professeurs référant de ces deux laboratoires sont:
 • François Pomerleau (Prof. Robotique Mobile au NORLAB)
@@ -89,21 +89,21 @@ En résumé:
 
 <p align="justify">Le VAUL participe à plusieurs compétitions afin de présenter nos deux différents véhicules. Nous participons à des compétitions de chasse-neige autonome, ainsi qu’à une compétition de véhicule de course autonome.</p><br/>
 
-<p align="justify">Durant l’hiver, nous participons à la compétition appelée Autonomous Snowplow Competition (ASC). En 2020, cette compétition a eu lieu à Minneapolis, aux États-Unis. Deux épreuves devaient être effectuées. La première avait pour but de déneiger une bande de neige de 1m sur 10m et d’environ 10 à 15cm d’épaisseur. La seconde avait pour but de déneiger une bande de neige de 2m sur 10m et d’environ 10 à 15cm d’épaisseur. Les différentes équipes avaient 20min pour déneiger le maximum de neige. Le chasse-neige devait le faire de manière autonome. Des contraintes mécanique et électronique étaient imposées. Le score total était calculé suivant plusieurs critère tel que la duré du déneigement, la surface de neige déneigée, l’évitement d’obstacle et le fait de ne pas sortir du terrain. Nous avons terminé 8ème sur 10 équipes pour notre première participation, et avons reçu un prix de participation de 1000$US.</p><br/>
+<p align="justify">Durant l’hiver, nous participons à la compétition appelée Autonomous Snowplow Competition (<a href="https://www.autosnowplow.com/welcome.html">ASC</a>). En 2020, cette compétition a eu lieu à Minneapolis, aux États-Unis. Deux épreuves devaient être effectuées. La première avait pour but de déneiger une bande de neige de 1m sur 10m et d’environ 10 à 15cm d’épaisseur. La seconde avait pour but de déneiger une bande de neige de 2m sur 10m et d’environ 10 à 15cm d’épaisseur. Les différentes équipes avaient 20min pour déneiger le maximum de neige. Le chasse-neige devait le faire de manière autonome. Des contraintes mécanique et électronique étaient imposées. Le score total était calculé suivant plusieurs critère tel que la duré du déneigement, la surface de neige déneigée, l’évitement d’obstacle et le fait de ne pas sortir du terrain. Nous avons terminé 8ème sur 10 équipes pour notre première participation, et avons reçu un prix de participation de 1000$US.</p><br/>
 
 <p align="center">
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_chasse-neige_competition.png" />
   Figure: Competition de chasse-neige (ASC-2020)
 </p><br/>
 
-<p align="justify">Nous participons également à une nouvelle compétition de chasse-neige autonome canadienne appelée CASPI, à Ottawa. Cette compétition est divisée en deux épreuves: la rédaction d’un rapport technique présentant le véhicule utilisé, ainsi que l’épreuve de déneigement. Le VAUL a remporté en mai 2020 le premier prix d’une valeur de 500$CAD pour le meilleur rapport technique. L’épreuve de déneigement a été reprogrammer en 2021 du fait de la covid 19. Cette épreuve de déneigement comporte quatre tâches différentes: le déneigement d’une bande de neige, l’évitement d’obstacle sur une portion de circuit, la détection de cônes bleus avec des numéros, et le retour à la position de départ. Des contraintes mécanique et électronique sont posées sur le véhicule. Celui-ci peut être semi-autonome lors de l’épreuve, c’est à dire téléguidé par un opérateur. Une zone limite d’opération sera définie, et le véhicule ne doit en aucun cas en sortir.</p><br/>
+<p align="justify">Nous participons également à une nouvelle compétition de chasse-neige autonome canadienne appelée <a href="https://www.suasnews.com/2020/01/2020-canadian-automated-snow-plow-competition-call-for-participation/">CASPI</a>, à Ottawa. Cette compétition est divisée en deux épreuves: la rédaction d’un rapport technique présentant le véhicule utilisé, ainsi que l’épreuve de déneigement. Le VAUL a remporté en mai 2020 le premier prix d’une valeur de 500$CAD pour le meilleur rapport technique. L’épreuve de déneigement a été reprogrammer en 2021 du fait de la covid 19. Cette épreuve de déneigement comporte quatre tâches différentes: le déneigement d’une bande de neige, l’évitement d’obstacle sur une portion de circuit, la détection de cônes bleus avec des numéros, et le retour à la position de départ. Des contraintes mécanique et électronique sont posées sur le véhicule. Celui-ci peut être semi-autonome lors de l’épreuve, c’est à dire téléguidé par un opérateur. Une zone limite d’opération sera définie, et le véhicule ne doit en aucun cas en sortir.</p><br/>
 
 <p align="center">
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_chasse-neige_competition_defi.png" />
   Figure: Défis pour la competition de chasse-neige (ASC-2020)
 </p><br/>
 
-<p align="justify">Enfin le VAUL participe à une compétition estivale pour des véhicules de course autonomes. Cette compétition s’appelle l’International Autonomous Robot Racing Competition (IARRC), et a lieu à Waterloo en Ontario. Elle se décompose en trois épreuves distinctes. La première épreuve est le parcours d’un circuit le plus rapidement possible avec d’autres véhicules. La seconde épreuves est d’effectuer une ligne droite de 60m le plus rapidement possible. La dernière épreuve consiste à parcourir un circuit urbain ayant des panneau et feux de signalisation. Les véhicules ne doivent pas peser plus de 20kg et doivent posséder un système d’arrêt d’urgence. Seul des véhicules autonomes peuvent y participer. Le VAUL a participer à cette compétition en 2018. Nous y avons remporter la deuxième place et un prix de 1000$CAD.</p><br/>
+<p align="justify">Enfin le VAUL participe à une compétition estivale pour des véhicules de course autonomes. Cette compétition s’appelle l’International Autonomous Robot Racing Competition (<a href="https://robotracing.wordpress.com/">IARRC</a>), et a lieu à Waterloo en Ontario. Elle se décompose en trois épreuves distinctes. La première épreuve est le parcours d’un circuit le plus rapidement possible avec d’autres véhicules. La seconde épreuves est d’effectuer une ligne droite de 60m le plus rapidement possible. La dernière épreuve consiste à parcourir un circuit urbain ayant des panneau et feux de signalisation. Les véhicules ne doivent pas peser plus de 20kg et doivent posséder un système d’arrêt d’urgence. Seul des véhicules autonomes peuvent y participer. Le VAUL a participer à cette compétition en 2018. Nous y avons remporter la deuxième place et un prix de 1000$CAD.</p><br/>
 
 <p align="center">
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_vehicules_courses_competition.png" />
@@ -123,7 +123,7 @@ En résumé:
 
 - <p align="justify">Le VAUL participera également à la compétition IARRC 2021 (Internationnal Autonomous Robot Racing Competition). La compétition comporte plusieurs épreuves de course sur circuit pour des petits véhicules autonomes. Elle devait avoir lieu en juillet 2020, mais a été annulée du fait de la covid 19. La prochaine compétition aura lieu en 2021. La date n’a pas encore été fixée.</p><br/>
 
-- <p align="justify">Enfin le VAUL fournira un soutien logistique pour le laboratoire du NORLAB dans le but de participer à la compétition du DARPA Subterranean Challenge en août 2021, qui aura lieu aux États-Unis. Cette compétition a pour but de trouver des objets/personnes dans différents environnements souterrains avec une flotte de robots en un temps limité. Les étudiants participeront et aideront à la construction des nouvelles plateformes achetées par le NORLAB, à l’implémentation du code pour la compétition et également aux tests de celles-ci. Ci-joint le lien menant à plus d’information: [DARPA SubT Urban](https://norlab.ulaval.ca/research/darpa-subt-urban/)</p><br/>
+- <p align="justify">Enfin le VAUL fournira un soutien logistique pour le laboratoire du NORLAB dans le but de participer à la compétition du DARPA Subterranean Challenge en août 2021, qui aura lieu aux États-Unis. Cette compétition a pour but de trouver des objets/personnes dans différents environnements souterrains avec une flotte de robots en un temps limité. Les étudiants participeront et aideront à la construction des nouvelles plateformes achetées par le NORLAB, à l’implémentation du code pour la compétition et également aux tests de celles-ci. Ci-joint le lien menant à plus d’information: <a href="https://norlab.ulaval.ca/research/darpa-subt-urban/">DARPA SubT Urban</a></p><br/>
 <br/>
 <br/>
 
@@ -131,13 +131,13 @@ En résumé:
 
 ## Media
 
-<p align="justify">Le VAUL possède son propre [site web](https://wiki.vehiculeautonome-ul.ca). Sur celui-ci, nous avons un Wiki qui permet de garder et diffuser de l’information à propos de nos platformes.</p><br/>
+<p align="justify">Le VAUL possède son propre <a href="https://wiki.vehiculeautonome-ul.ca">site web</a>. Sur celui-ci, nous avons un Wiki qui permet de garder et diffuser de l’information à propos de nos platformes.</p><br/>
 
 <p align="justify">Nous avons également un compte GitLab qui permet de garder notre code et de la partager entre nos membres.</p><br/>
 
 <p align="justify">Nos réunions se font via des vidéo conférences sur la plateforme Teams du fait de la covid 19. Notre local de projet est le même que le laboratoire NORLAB, situé au PLT-0312A dans le bâtiment Pouliot. Ce local est accessible sous certaines conditions.</p><br/>
 
-<p align="justify">Enfin nous possédons une page [Facebook](https://www.facebook.com/VehiculeAutonomeUL) qui nous permet de communiquer et partager nos événements pertinents aux grands public. C’est via cette page que nous faisons nos inscriptions et ajoutons les étudiants à notre projet.</p><br/>
+<p align="justify">Enfin nous possédons une page <a href="https://www.facebook.com/VehiculeAutonomeUL">Facebook</a> qui nous permet de communiquer et partager nos événements pertinents aux grands public. C’est via cette page que nous faisons nos inscriptions et ajoutons les étudiants à notre projet.</p><br/>
 <br/>
 <br/>
 
