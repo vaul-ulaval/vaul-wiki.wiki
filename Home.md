@@ -41,10 +41,11 @@ En résumé:
 
 <p align="justify">Le VAUL peut compter sur sa collaboration avec le Laboratoire de Robotique Boréal <a href="https://norlab.ulaval.ca/">NORLAB</a>, ainsi que le Laboratoire de Vision et Systèmes Numériques. Cette collaboration se traduit par l’échange de conseils et le partage d’expériences des étudiants de cycles supérieurs issus de ces laboratoires.</p><br/>
 
-<p align="justify">Les professeurs référant de ces deux laboratoires sont:
-• François Pomerleau (Prof. Robotique Mobile au NORLAB)
-• Philippe Giguère (Prof. Robotique Mobile au NORLAB)
-• Jean-François Lalonde (Prof. au Laboratoire de Vision Numérique)
+<p align="justify">Les professeurs référant de ces deux laboratoires sont:<br/>
+• François Pomerleau (Prof. Robotique Mobile au NORLAB)<br/>
+• Philippe Giguère (Prof. Robotique Mobile au NORLAB)<br/>
+• Jean-François Lalonde (Prof. au Laboratoire de Vision Numérique)<br/>
+</p><br/>
 
 <p align="justify">Les étudiants peuvent également lier notre projet à un projet de fin de session issu du Cours Introduction Robotique Mobile (GLO-4001/GLO-7021) ou du Cours Perception pour véhicules autonomes (GLO-7007). Il est également possible d’utiliser la plateforme pour générer des données.</p><br/>
 <br/>
