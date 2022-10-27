@@ -2,8 +2,12 @@
 
 
 ## Presentation
-Competition du 15 mai 2021
-<br/>
+Competition du 15 mai 2021.
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_presentation_robot.png" />
+  Figure: Robot de la compétition.
+</p><br/>
 <br/>
 <br/>
 
@@ -41,15 +45,15 @@ Competition du 15 mai 2021
   - Capacité de labour et contrôle de la température
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_design_capacite_labour_et_controle_temperature.png" />
+  Figure: Capacité de labour et contrôle de la température
 </p><br/>
 
   - Capteurs et boitier de composants
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_design_capteurs_et_boitiers_composants.png" />
+  Figure: Emplacements des capteurs clés & Logement de composants
 </p><br/>
 <br/>
 <br/>
@@ -58,7 +62,7 @@ Competition du 15 mai 2021
 
 <p align="center">
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_navigation.png" />
-  Figure: Presentation AI
+  Figure: Schéma du système de guidage de navigation.
 </p><br/>
 <br/>
 <br/>
@@ -67,45 +71,100 @@ Competition du 15 mai 2021
 
 ## Partie 2: Perception
 
-- Approche générale
+### Approche générale
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/vaul_presentation_ai.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_approche_generale.png" />
   Figure: Presentation AI
 </p><br/>
 
-- Détection de caméra
+### Détection de caméra
 
-  - Approche générale
+#### Approche générale
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_approche.png" />
+  Figure: Détection d'approche générale
 </p><br/>
 
-  - Base de données & Models
+#### Base de données & Models
+
+- Plus de 382 000 images pour la formation
+- 145 classes pour la détection
+- Réseau de neurones réentraîné avec plus de classes
+<br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/vaul_presentation_ai.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_bd1.png" /><br/>
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_bd2.png" /><br/>
   Figure: Model YoloV3 & Base de données COCO et Cônes de signalisation
+</p><br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/vaul_presentation_ai.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_bd3.png" />
   Figure: Model ResNet34 & Jeu de données de panneaux allemands (GTRSB) et de panneaux de signalisation Québecois
 </p><br/>
 
-- Détection Lidar
+#### Entraînement
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_training.png" />
+  Figure: Entrainement avec YOLOv3 et ResNet34.
+</p><br/>
+<br/>
+<br/>
+
+
+
+#### Résultats
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_resultats1.png" />
+  Figure: Résultats de détection de caméra pour les objets et les piétons avec YoloV3.
 </p><br/>
 
-- Résultats
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_resultats2.png" />
+  Figure: Résultats de détection de caméra pour les panneaux de signalisation au Québec avec Resnet 34.
+</p><br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_resultats3.mp4" />
+  Figure: Simulation de détection de caméra.
+</p><br/>
+<br/>
+<br/>
+
+
+### Détection Lidar
+
+#### Approche générale
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_lidar_approche.png" />
+  Figure: Approche générale pour la détection lidar.
+</p><br/>
+
+### Jeu de données
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_lidar_dataset.png" />
+  Figure: Détection Lidar avec le jeu de données LeddarTech PixSet
+</p><br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_lidar_simulation.mp3" />
+  Figure: Simulation de détection lidar et caméra
+</p><br/>
+<br/>
+<br/>
+
+
+### Résultats
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_lidar_simulation.mp3" />
+  Figure: Résultats de la détection Lidar jusqu'à présent
 </p><br/>
 <br/>
 <br/>
@@ -113,12 +172,33 @@ Competition du 15 mai 2021
 
 
 ## Partie 3: Prediction
-- Approche générale et limites
-- Exemples
+
+### Approche générale et limites
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_prediction_approche_generale.png" />
+  Figure: Approche générale de la prédiction
+</p><br/>
+<br/>
+<br/>
+
+
+
+### Exemples
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_prediction_exemple1.png" />
+  Exemple 1: Suivi des piétons sur le trottoir.
+</p><br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_prediction_exemple2.png" />
+  Figure: Prédiction de la trajectoire de la voiture.
+</p><br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_prediction_exemple3.png" />
+  Figure: Prediction de collision
 </p><br/>
 <br/>
 <br/>
@@ -126,12 +206,31 @@ Competition du 15 mai 2021
 
 
 ## Partie 4: Planification
-- Approche générale
-- Exemples
+
+### Approche générale
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_planification_approche_generale.png" />
+  Figure: Approche générale
+</p><br/>
+<br/>
+<br/>
+
+### Exemples
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_planification_exemple1.png" />
+  Exemple 1: Simulation de déneigement sur un trottoir.
+</p><br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_planification_exemple2.png" />
+  Exemple 2: Simulation d'évitement d'obstacles sur un trottoir.
+</p><br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_planification_exemple3.png" />
+  Exemple 3: Simulation de planification de déneigement dans un stationnement.
 </p><br/>
 <br/>
 <br/>
@@ -141,13 +240,13 @@ Competition du 15 mai 2021
 ## Conclusion
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_conclusion_module_localisation.png" />
+  Figure: Module de localisation.
 </p><br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Home/vaul_presentation_ai.png" />
-  Figure: Presentation AI
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_conclusion_systeme_modulaire.png" />
+  Figure: Systeme modulaire.
 </p><br/>
 <br/>
 <br/>
