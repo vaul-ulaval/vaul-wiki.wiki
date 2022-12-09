@@ -4,7 +4,7 @@ Dans cette section, vous trouverez toutes les informations relatives aux compét
 <br/>
 <br/>
 
-[![Lecture](https://www.youtube.com/watch?v=eMhsdSrxReI)
+[![Lecture](https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/ASC/video_competition_ASC_2018.png)](https://www.youtube.com/watch?v=eMhsdSrxReI)
 
 <br/>
 <br/>
