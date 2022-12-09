@@ -18,6 +18,22 @@ Il participe à quelques compétitions chaque années: <br/><br/>
 <br/>
 
 
+## Technologies impliquées:
+* **Électrique**: Détecteurs, ...<br/>
+* **Informatique**: Vision par ordinateur, Vision industrielle et Contrôle, Intelligence Artificielle, Language de programmation (MATLAB, Python, C++), ...<br/>
+* **Mécanique**: Robotique mobile, Systèmes autonomes, Mobilité solide, Conception assistée par ordinateur, Analyse de contraintes, Dynamique du véhicule, Soudages, ...<br/>
+<br/>
+<br/>
+
+
+## Application dans l'industrie:
+* **Mobilité militaire**: Systeme de surveillance, Déploiement d'armes sans pilote, Détection de suivi de voie, Détection de mines, Robots mobiles, ...<br/>
+* **Systèmes de transport intelligents**: Détection de suivi de voie, Détection d'obstacles, Évitement d'obstacles, Conduite autonome, Systèmes de navigation, ...<br/>
+* **Fabrication**: Robots mobiles, Sécurité et Opérations sur les machines, Manipulation du matériel, ...<br/>
+<br/>
+<br/>
+
+
 # Prix
 
 * **Première place pour l'événement de démonstration virtuelle**<br/>
