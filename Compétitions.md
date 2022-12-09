@@ -1,5 +1,3 @@
-# Compétitions
-
 Dans cette section, vous trouverez toutes les informations relatives aux compétitions auxquelles le VAUL participe.<br/>
 Il participe à quelques compétitions chaque années: <br/>
 - [FSD](https://github.com/vaul-ulaval/vaul-wiki/wiki/FSD) [1] [2017]
