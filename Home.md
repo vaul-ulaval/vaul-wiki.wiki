@@ -6,6 +6,13 @@
 <br/>
 <br/>
 
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Footer/VAUL_Logo_Cropped.png" />
+  Figure: Presentation de l'équipe 2020-2021
+</p><br/>
+<br/>
+<br/>
+
 
 
 ## Presentation du VAUL
