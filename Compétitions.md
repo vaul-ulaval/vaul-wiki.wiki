@@ -4,7 +4,7 @@ Dans cette section, vous trouverez toutes les informations relatives aux compét
 <br/>
 <br/>
 
-[![Lecture](https://youtu.be/eMhsdSrxReI)
+[![Lecture](https://www.youtube.com/watch?v=eMhsdSrxReI)
 
 <br/>
 <br/>
