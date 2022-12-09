@@ -134,6 +134,6 @@ Mai 2020 · Publié par Canadian Automated Snow Plow Competition ([CASPI](https:
 [5] Competition Canadienne de chasse-neige automatisé ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html))<br/>
 [6] Compétition de Voitures de Courses Autonomes [F1TENTH](https://f1tenth.org/)<br/>
 [7] Site web de l'organisateur [Cavcoe](https://www.cavcoe.com/) de la compétition CASPI.<br/>
-[8] Site web de l'organisayteur Institut de Navigation ([ION](https://www.ion.org/)) de la compétition ASC.<br/>
+[8] Site web de l'organisateur Institut de Navigation ([ION](https://www.ion.org/)) de la compétition ASC.<br/>
 <br/>
 <br/>
