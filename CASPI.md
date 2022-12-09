@@ -270,7 +270,7 @@ Tout comme la compétition américaine de Chasse-Neige Autonome (ASC), la compé
 
 ## Ressources
 
-[1] Competition Canadienne de chasse-neige automatisé ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html))
+[1] Competition Canadienne de chasse-neige automatisé ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html))<br/>
 [2] Site web de l'organisateur [Cavcoe](https://www.cavcoe.com/) de la compétition CASPI.
 <br/>
 <br/>
