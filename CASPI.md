@@ -12,7 +12,7 @@
 
 
 ## Introduction
-CASPI [1] est une compétition Canadienne de chasse-neige autonomes organisé par [Cavcoe](https://www.cavcoe.com/) [2]).
+[CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html) [1] est une compétition Canadienne de chasse-neige autonomes organisé par [Cavcoe](https://www.cavcoe.com/) [2]).
 <br/>
 <br/>
 
