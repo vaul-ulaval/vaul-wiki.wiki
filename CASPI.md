@@ -1,23 +1,38 @@
-# Canadian Automated Snow Plow Initiative
+# Canadian Automated Snow Plow Initiative (CASPI)
+<br/>
+<br/>
 
-
-## Presentation
-Competition du 15 mai 2021.
 
 <p align="center">
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_presentation_robot.png" /><br/>
-  Figure: Robot de la compétition.
+  Figure: Robot de la compétition du 15 mai 2021.
 </p><br/>
 <br/>
 <br/>
 
 
+## Introduction
+CASPI [1] est une compétition Canadienne de chasse-neige autonomes organisé par [Cavcoe](https://www.cavcoe.com/) [2]).
+<br/>
+<br/>
+
+
+## Objectif
+Tout comme la compétition américaine de Chasse-Neige Autonome (ASC), la compétition canadienne CASPI a pour but de mettre au défi les étudiants et individus à concevoir, construire et exploiter un chasse-neige entièrement autonome en les encourageant à utiliser l'état de l'art dans la technologies de navigation et de contrôle pour dégager rapidement, avec précision et en toute sécurité un chemin de neige désigné.
+<br/>
+<br/>
+
+
+## Regles
+<br/>
+<br/>
+
 
 ## Sommaire
 - Partie 1: Design
-- Partie 1: Perception
-- Partie 1: Prediction
-- Partie 1: Planification
+- Partie 2: Perception
+- Partie 3: Prediction
+- Partie 3: Planification
 <br/>
 <br/>
 <br/>
@@ -248,6 +263,15 @@ Competition du 15 mai 2021.
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_conclusion_systeme_modulaire.png" />
   Figure: Systeme modulaire.
 </p><br/>
+<br/>
+<br/>
+
+
+
+## Ressources
+
+[1] Competition Canadienne de chasse-neige automatisé ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html))
+[2] Site web de l'organisateur [Cavcoe](https://www.cavcoe.com/) de la compétition CASPI.
 <br/>
 <br/>
 
