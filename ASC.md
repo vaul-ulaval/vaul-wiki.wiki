@@ -2,6 +2,13 @@
 <br/>
 <br/>
 
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_presentation_robot.png" /><br/>
+  Figure: Robot de la compétition américaine en 2021.
+</p><br/>
+<br/>
+<br/>
+
 
 ## Introduction
 L'ASC [1] est une compétition américaine de chasse-neige autonomes organisé par l'Institut de Navigation ([ION](https://www.ion.org/) [2]).
