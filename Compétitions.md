@@ -1,13 +1,13 @@
 # Compétitions
 
 Dans cette section, vous trouverez toutes les informations relatives aux compétitions auxquelles le VAUL participe.<br/>
-Il participe à quelques compétitions chaque années: <br/><br/>
-* [FSD](https://github.com/vaul-ulaval/vaul-wiki/wiki/FSD) [1] [2017]<br/>
-* [IARRC](https://github.com/vaul-ulaval/vaul-wiki/wiki/IARRC) [2] [2018]<br/>
-* [IGVC](https://github.com/vaul-ulaval/vaul-wiki/wiki/IGVC) [3] [-]<br/>
-* [ASC](https://github.com/vaul-ulaval/vaul-wiki/wiki1/ASC) [4] [2020, 2021, 2022, 2023]<br/>
-* [CASPI](https://github.com/vaul-ulaval/vaul-wiki/wiki/CASPI) [5] [2020, 2021]<br/>
-* [F1TENTH](https://github.com/vaul-ulaval/vaul-wiki/wiki/F1TENTH) [6] [2023]<br/>
+Il participe à quelques compétitions chaque années: <br/>
+- [FSD](https://github.com/vaul-ulaval/vaul-wiki/wiki/FSD) [1] [2017]
+- [IARRC](https://github.com/vaul-ulaval/vaul-wiki/wiki/IARRC) [2] [2018]
+- [IGVC](https://github.com/vaul-ulaval/vaul-wiki/wiki/IGVC) [3] [-]
+- [ASC](https://github.com/vaul-ulaval/vaul-wiki/wiki1/ASC) [4] [2020, 2021, 2022, 2023]
+- [CASPI](https://github.com/vaul-ulaval/vaul-wiki/wiki/CASPI) [5] [2020, 2021]
+- [F1TENTH](https://github.com/vaul-ulaval/vaul-wiki/wiki/F1TENTH) [6] [2023]
 
 <br/>
 <br/>
@@ -27,20 +27,22 @@ Il participe à quelques compétitions chaque années: <br/><br/>
   - Conception assistée par ordinateur, 
   - Analyse de contraintes, 
   - Dynamique du véhicule, 
-  - Soudages, ...<br/>
+  - Soudages, ...
 
-- **Électrique**: Détecteurs, ...<br/>
+- **Électrique**: 
+  - Détecteurs, ...
 
 - **Informatique**: 
   - Vision par ordinateur, 
   - Vision industrielle et Contrôle, 
   - Intelligence Artificielle, 
-  - Language de programmation (MATLAB, Python, C++), ...<br/>
+  - Language de programmation (MATLAB, Python, C++), ...
 <br/>
 <br/>
 
 
 ## Travaux scolaires
+
 - **Mécanique**
   - Design et conception de pièces 3D avec le logiciel Solidworks
   - Impression 3D de pièces en plastique avec l’imprimante 3D du département d’informatique
@@ -63,6 +65,8 @@ Il participe à quelques compétitions chaque années: <br/><br/>
   - Module de prise de décision
   - Détection d’objets, de lignes et d’obstacles
   - Simulation de différents scénario dans [Gazebo](https://gazebosim.org/)
+<br/>
+<br/>
 
 
 ## Application dans l'industrie:
@@ -72,24 +76,24 @@ Il participe à quelques compétitions chaque années: <br/><br/>
   - Déploiement d'armes sans pilote, 
   - Détection de suivi de voie, 
   - Détection de mines, 
-  - Robots mobiles, ...<br/>
+  - Robots mobiles, ...
 
 - **Systèmes de transport intelligents**: 
   - Détection de suivi de voie,
   - Détection d'obstacles, 
   - Évitement d'obstacles,
   - Conduite autonome,
-  - Systèmes de navigation, ...<br/>
+  - Systèmes de navigation, ...
 
 - **Fabrication**: 
   - Robots mobiles, 
   - Sécurité et Opérations sur les machines, 
-  - Manipulation du matériel, ...<br/>
+  - Manipulation du matériel, ...
 <br/>
 <br/>
 
 
-# Prix
+## Prix
 
 - **Première place pour l'événement de démonstration virtuelle**<br/>
 *Concours Canadien de chasse-neige étudiant ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html)) 2021*<br/>
@@ -118,7 +122,7 @@ Avril 2021 · Publié par The Institute of Navigation ([ION](https://www.ion.org
 
 * **Prix du meilleur article technique**<br/>
 *Concours Canadien de chasse-neige automatisé ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html)) 2020*<br/>
-Mai 2020 · Publié par Canadian Automated Snow Plow Competition ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html)) et [Cavcoe](https://www.cavcoe.com/)<br/>
+Mai 2020 · Publié par Canadian Automated Snow Plow Competition ([CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html)) et [Cavcoe](https://www.cavcoe.com/)
 <br/>
 <br/>
 
