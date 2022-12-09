@@ -5,7 +5,7 @@
 Competition du 15 mai 2021.
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_presentation_robot.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_presentation_robot.png" /><br/>
   Figure: Robot de la compétition.
 </p><br/>
 <br/>
