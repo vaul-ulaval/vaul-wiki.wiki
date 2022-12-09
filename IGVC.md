@@ -6,6 +6,7 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 <br/>
 
 ## Prix
+(Aucun)
 <br/>
 <br/>
 
