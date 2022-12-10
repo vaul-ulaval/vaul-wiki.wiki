@@ -49,7 +49,9 @@ Son objectif est de promouvoir la recherche en technologie de robotique mobile a
 
 
 ## Prix
-
+- 1st place – $3,000
+- 2nd place – $1,000
+- 3rd place – $500
 <br/>
 <br/>
 
