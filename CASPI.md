@@ -24,6 +24,7 @@ Tout comme la compétition américaine de Chasse-Neige Autonome (ASC), la compé
 
 
 ## Regles
+- ...
 <br/>
 <br/>
 
