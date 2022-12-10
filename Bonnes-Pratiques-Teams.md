@@ -1,5 +1,5 @@
 ## Notifications de l'application Teams
-L'essentiel des activités du VAUL se déroule sur le groupe Teams. Activer les notifications Teams est essentiel pour être actif dans le groupe et y contribuer.
+L'essentiel des activités du VAUL se déroule sur le groupe Teams [1]. Activer les notifications Teams est essentiel pour être actif dans le groupe et y contribuer.
 
 **Bonne pratique** : Activer les notifications du groupe Teams pour ne rien manquer.
 <br/>
@@ -17,11 +17,19 @@ Dans Teams, chaque canal possède ses propres onglets (barre d'onglets en haut, 
 **Bonne pratique** : Connaître et utiliser les onglets disponibles dans les différents canaux (ça peut sauver du temps et des questionnements).
 <br/>
 <br/>
+
+
 ## Sharepoint
 Les fichiers Teams des différents canaux se retrouvent tous en ligne dans un Sharepoint du VAUL. Certains fichiers / dossiers supplémentaire peuvent également s'y trouver. Bien que Sharepoint ne soit pas utilisé au quotidien, il est utile de savoir que des choses importantes peuvent s'y trouver.
 
 **Bonne pratique** : Se référer au [Sharepoint](https://ulavaldti.sharepoint.com/sites/VAUL/Documents%20partages/Forms/AllItems.aspx) au besoin, si vous êtes à la recherche d'un fichier / dossier spécifique.
+<br/>
+<br/>
+
 
 ## Ressources
+[1] Microsoft [Teams](https://www.microsoft.com/fr-ca/microsoft-teams/group-chat-software) est une application utilisée par l'Université Laval et le club VAUL afin de pouvoir communiquer et collaborer ensemble.
+<br/>
+<br/>
 
 
