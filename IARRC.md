@@ -10,7 +10,7 @@
 
 ## Introduction
 
-IARRC est une compétition internationale de courses de robots autonomes ([IARRC](https://robotracing.wordpress.com/)) organisée par 
+IARRC est une compétition internationale de courses de robots autonomes ([IARRC](https://robotracing.wordpress.com/)) [1] organisée par l'université de [Waterloo](https://uwaterloo.ca/) [2]
 <br/>
 <br/>
 
@@ -57,11 +57,17 @@ Son objectif est de promouvoir la recherche en technologie de robotique mobile a
 
 
 ## Sommaire
+- Partie 1: Design
+- Partie 2: Perception
+- Partie 3: Prediction
+- Partie 3: Planification
 <br/>
 <br/>
 
 
 # Ressources
+[1] Compétition internationale de courses de robots autonomes ([IARRC](https://robotracing.wordpress.com/))<br/>
+[2] L'université de [Waterloo](https://uwaterloo.ca/)<br/>
 <br/>
 <br/>
 
