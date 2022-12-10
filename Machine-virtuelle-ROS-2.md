@@ -6,6 +6,7 @@ Vous pourrez ainsi vous familiarisez avec ROS [2] sans avoir à l'installer dire
 
 Tout ce dont vous avez besoin pour faire les [tutoriels](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) y est normalement déjà installé.
 <br/>
+<br/>
 ***
 <br/>
 
