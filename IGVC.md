@@ -49,9 +49,8 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 ## Sommaire
 - Partie 1: Design
-- Partie 2: Perception
-- Partie 3: Prediction
-- Partie 3: Planification
+- Partie 2: Controle
+- Partie 3: Navigation
 <br/>
 <br/>
 
