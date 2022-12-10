@@ -39,7 +39,11 @@ Son objectif est de promouvoir la recherche en technologie de robotique mobile a
 
 
 ## Regles
-
+- Localisation de véhicules à grande vitesse
+- Contrôle du véhicule à grande vitesse (accélération et freinage) sur différentes surfaces
+- Feu stop et détection de marquage de voie
+- Évitement des collisions avec des objets statiques le long des limites bien sûr
+- Évitement des collisions avec d'autres robots concurrents
 <br/>
 <br/>
 
