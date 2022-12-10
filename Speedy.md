@@ -2,7 +2,7 @@
 <br/>
 <br/>
 
-< img src='https://www.usinenouvelle.com/expo/img/robot-autonome-de-banderolage-mas-102-10-12-011988870-product_zoom.jpg' />
+<img src='https://www.usinenouvelle.com/expo/img/robot-autonome-de-banderolage-mas-102-10-12-011988870-product_zoom.jpg' />
 
 <br/>
 <br/>
