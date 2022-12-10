@@ -2,6 +2,7 @@
 
 
 ## Introduction
+[IGVC](http://www.igvc.org/index.htm) est une compétition de Véhicules Terrestres Intelligents organisée par 
 <br/>
 <br/>
 
@@ -12,6 +13,26 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 
 ## Regles
+- VEHICLE CONFIGURATION for Autonomous Navigation (AutoNav)
+  - Inscription des équipes
+  - Configuration du véhicule
+  - Charges utiles
+  - Qualifications
+  - Indemnisation et Assurance
+<br/>
+- AUTO-NAV CHALLENGE
+  - Objectif
+  - Controle du véhicule
+  - Course d'obstacles
+  - Regles et procedures de la competition
+<br/> 
+- DESIGN COMPETITION
+  - Objectif
+  - Rapport écrit
+  - Présentation orale
+  - Examination du véhicule
+  - Score final
+  - Format du rapport de design 
 <br/>
 <br/>
 
@@ -33,6 +54,7 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 ## Ressources
 [1] Compétition de Véhicules Terrestres Intelligents [IGVC](http://www.igvc.org/index.htm)
+[2] [Détails officiels du concours, règles et format](http://www.igvc.org/2023rules.pdf)
 <br/>
 <br/>
 
