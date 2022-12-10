@@ -12,7 +12,7 @@
 
 
 ## Introduction
-[CASPI](https://www.cavcoe.com/avupdate/AV_Update_2020-02.html) [1] est une compétition Canadienne de chasse-neige autonomes organisé par [Cavcoe](https://www.cavcoe.com/) [2]).
+La compétition CASPI (Canadian Automated Snow Plow Initiative) [1] est une compétition de chasse-neige autonome crée en 2019 et organisé par [Cavcoe](https://www.cavcoe.com/) [2]). Cette compétition est divisée en deux épreuves: la rédaction d’un rapport technique présentant le design du véhicule utilisé, ainsi qu’une épreuve de déneigement. L’épreuve comporte quatre tâches différentes, soit le déneigement d’une bande de neige, l’évitement d’obstacle sur une portion de circuit, la détection de cônes bleus avec des numéros et le retour à la position de départ.
 <br/>
 <br/>
 
