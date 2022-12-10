@@ -4,7 +4,7 @@ Le club de Véhicules Autonomes de l'Université Laval regroupe deux facultés e
 <br/>
 
 <p align="center">
-  <img src="https://media-exp1.licdn.com/dms/image/C4E0BAQEJXboG8zMoeA/company-logo_200_200/0/1641396898624?e=2147483647&v=beta&t=xmlNiN9fSJgVcix5KWn0ZpPTtynCXU0_-bNbba4q06Y" />
+  <img src="https://media-exp1.licdn.com/dms/image/C4E0BAQEJXboG8zMoeA/company-logo_200_200/0/1641396898624?e=2147483647&v=beta&t=xmlNiN9fSJgVcix5KWn0ZpPTtynCXU0_-bNbba4q06Y" width=300px />
   <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_de_FSA_ULaval.png" width=300px />
 </p>
 <br/>
