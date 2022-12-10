@@ -69,10 +69,6 @@ L'IGVC offre une expérience de conception et de construction d'un véhicule aut
   - 1st place – $3,000
   - 2nd place – $1,500
   - 3rd place – $400
-
-- Rookie of the Year Award
-
-- 
 <br/>
 <br/>
 
