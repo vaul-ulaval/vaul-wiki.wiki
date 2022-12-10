@@ -11,13 +11,13 @@
 
 
 ## Introduction
-[IGVC](http://www.igvc.org/index.htm) est une compétition de Véhicules Terrestres Intelligents organisée par 
+[IGVC](http://www.igvc.org/index.htm) [1] est une compétition de Véhicules Terrestres Intelligents organisée par l'[université Oakland](https://www.oakland.edu/) [2].
 <br/>
 <br/>
 
 
 ## Objectif
-L'IGVC [1] offre une expérience de conception et de construction d'un véhicule autonome afin de mettre en pratique un cours de  robotique. Les étudiants de tous les niveaux d'études, premier cycle et cycles supérieurs, peuvent contribuer au travail de l'équipe.
+L'IGVC offre une expérience de conception et de construction d'un véhicule autonome afin de mettre en pratique un cours de robotique. Les étudiants de tous les niveaux d'études, premier cycle et cycles supérieurs, peuvent contribuer au travail de l'équipe.
 <br/>
 <br/>
 
@@ -51,7 +51,7 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 
 ## Prix
-(Aucun)
+- ...
 <br/>
 <br/>
 
@@ -65,8 +65,9 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 
 ## Ressources
-[1] Compétition de Véhicules Terrestres Intelligents [IGVC](http://www.igvc.org/index.htm)
-[2] [Détails officiels du concours, règles et format](http://www.igvc.org/2023rules.pdf)
+[1] La Compétition de Véhicules Terrestres Intelligents [IGVC](http://www.igvc.org/index.htm)<br/>
+[2] L'[université Oakland](https://www.oakland.edu/)<br/>
+[3] [Détails officiels du concours, règles et format](http://www.igvc.org/2023rules.pdf)<br/>
 <br/>
 <br/>
 
