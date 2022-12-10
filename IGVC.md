@@ -14,6 +14,7 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 
 ## Regles
+
 - Configuration du véhicule pour la **Nav**igation **Auto**nome(AutoNav)
   - Inscription des équipes
   - Configuration du véhicule
@@ -21,12 +22,14 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
   - Qualifications
   - Indemnisation et Assurance
 <br/>
+
 - Challenge Auto-Nav
   - Objectif
   - Controle du véhicule
   - Course d'obstacles
   - Regles et procedures de la competition
 <br/> 
+
 - Compétition sur le Design
   - Objectif
   - Rapport écrit
