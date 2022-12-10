@@ -11,7 +11,7 @@
 
 
 ## Introduction
-L'ASC [1] est une compétition américaine de chasse-neige autonomes organisé par l'Institut de Navigation ([ION](https://www.ion.org/) [2]).
+La compétition ASC (Autonomous Snowplow Competition) [1] est une compétition de chasse-neige autonome créée en 2010 et organisé par l'Institut de Navigation ([ION](https://www.ion.org/) [2]). Cette compétition est divisée en deux épreuves qui ont évolué au fil des années: une épreuve de déneigement individuelle d’une ligne de neige de 1 x 10 x 0.1 m, et une épreuve de déneigement collaborative d’une bande de neige de 4 x 10 x 0.1 m. La plateforme doit être totalement autonome lors du déneigement.
 <br/>
 <br/>
 
