@@ -6,6 +6,7 @@
 <br/>
 <br/>
 
+
 ## Objectif
 L'IGVC [1] offre une expérience de conception et de construction d'un véhicule autonome afin de mettre en pratique un cours de  robotique. Les étudiants de tous les niveaux d'études, premier cycle et cycles supérieurs, peuvent contribuer au travail de l'équipe.
 <br/>
@@ -13,20 +14,20 @@ L'IGVC [1] offre une expérience de conception et de construction d'un véhicule
 
 
 ## Regles
-- VEHICLE CONFIGURATION for Autonomous Navigation (AutoNav)
+- Configuration du véhicule pour la **Nav**igation **Auto**nome(AutoNav)
   - Inscription des équipes
   - Configuration du véhicule
   - Charges utiles
   - Qualifications
   - Indemnisation et Assurance
 <br/>
-- AUTO-NAV CHALLENGE
+- Challenge Auto-Nav
   - Objectif
   - Controle du véhicule
   - Course d'obstacles
   - Regles et procedures de la competition
 <br/> 
-- DESIGN COMPETITION
+- Compétition sur le Design
   - Objectif
   - Rapport écrit
   - Présentation orale
