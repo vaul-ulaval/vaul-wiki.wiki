@@ -51,7 +51,28 @@ L'IGVC offre une expérience de conception et de construction d'un véhicule aut
 
 
 ## Prix
-- ...
+
+- Auto-Nav Challenge
+  - 1st place – $3,000
+  - 2nd place – $2,000
+
+- Auto-Nav Design Competition
+  - 1st place – $3,000
+  - 2nd place – $1,500
+
+- Self-Drive Challenge
+  - 1st place – $3,000
+  - 2nd place – $2,000
+  - 3rd place – $600
+
+- Self-Drive Design Competition
+  - 1st place – $3,000
+  - 2nd place – $1,500
+  - 3rd place – $400
+
+- Rookie of the Year Award
+
+- 
 <br/>
 <br/>
 
