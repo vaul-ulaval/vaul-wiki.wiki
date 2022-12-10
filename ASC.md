@@ -22,7 +22,31 @@ La compétition américaine de Chasse-Neige Autonome (ASC) a pour but de mettre 
 <br/>
 
 ## Regles
+- Déneigement individuelle d’une ligne de neige de 1 x 10 x 0.1 m
+- Déneigement collaborative d’une bande de neige de 4 x 10 x 0.1 m
+- La plateforme doit être totalement autonome lors du déneigement
+<br/>
+<br/>
+
+
+# Prix
 - ...
+<br/>
+<br/>
+
+
+## Resultats
+
+- Mai 2022 : !er place pour l'épreuve virtuelle
+
+- Janvier 2021 (virtuel) : 
+  - 1ère place épreuve individuelle
+  - Meilleure présentation
+  - 2ème place épreuve collaborative
+
+- Janvier 2020:
+  - 8ème place
+  - Prix d'esprit d'équipe
 <br/>
 <br/>
 
