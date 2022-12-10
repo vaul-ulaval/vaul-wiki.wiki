@@ -25,9 +25,9 @@ Veuillez conserver la nomenclature suivante pour l'ajout de fichiers : **\<Type 
 
 
 ## Ressources
-[1] [Ajouter ou éditer des pages d'un wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) sur GitHub
-[2] [Editer le contenu d'un Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content) sur GitHub
-[3] [Aide mémoire pour Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[1] [Ajouter ou éditer des pages d'un wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) sur GitHub<br/>
+[2] [Editer le contenu d'un Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content) sur GitHub<br/>
+[3] [Aide mémoire pour Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)<br/>
 <br/>
 <br/>
 
