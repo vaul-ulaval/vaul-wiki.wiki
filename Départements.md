@@ -5,7 +5,7 @@ Le club de Véhicules Autonomes de l'Université Laval regroupe deux facultés e
 
 <p align="center">
   <img src="https://media-exp1.licdn.com/dms/image/C4E0BAQEJXboG8zMoeA/company-logo_200_200/0/1641396898624?e=2147483647&v=beta&t=xmlNiN9fSJgVcix5KWn0ZpPTtynCXU0_-bNbba4q06Y" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_de_FSA_ULaval.png" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_de_FSA_ULaval.png" width=300px />
 </p>
 <br/>
 <br/>
@@ -34,7 +34,7 @@ Le club de Véhicules Autonomes de l'Université Laval regroupe deux facultés e
 [4] Le Département de Génie Electrique et de Génie Informatique ([GEF-GIF](https://www.gelgif.ulaval.ca/)) de l'université Laval<br/>
 [5] Le Département de Génie Mécanique ([GMC](https://www.gmc.ulaval.ca/accueil)) de l'université Laval<br/>
 [6] Le Département de Marketing ([FSA-Marketing](https://www4.fsa.ulaval.ca/la-faculte/departements-et-ecole/departement-de-marketing/)) de l'Université Laval<br/>
-[7] Le Département de Management([FSA-Management](https://www4.fsa.ulaval.ca/la-faculte/departements-et-ecole/departement-de-management/)) de l'Université Laval<br/>
+[7] Le Département de Management ([FSA-Management](https://www4.fsa.ulaval.ca/la-faculte/departements-et-ecole/departement-de-management/)) de l'Université Laval<br/>
 <br/>
 <br/>
 
