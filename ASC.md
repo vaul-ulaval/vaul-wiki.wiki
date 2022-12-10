@@ -36,5 +36,8 @@ La compétition américaine de Chasse-Neige Autonome (ASC) a pour but de mettre 
 
 
 ## Ressources
-[1] Compétition Américaine de chasse-neige autonome ([ASC](https://www.autosnowplow.com/welcome.html))
-[2] Site web de l'organisateur *Institut de Navigation* ([ION](https://www.ion.org/)) de la compétition américaine ASC.
+[1] Compétition Américaine de chasse-neige autonome ([ASC](https://www.autosnowplow.com/welcome.html))<br/>
+[2] Site web de l'organisateur *Institut de Navigation* ([ION](https://www.ion.org/)) de la compétition américaine ASC.<br/>
+<br/>
+<br/>
+
