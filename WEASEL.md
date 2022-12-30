@@ -51,3 +51,7 @@ Le robot est programmé suivant l'architecture du Robot Operating System (ROS), 
 <br/>
 <br/>
 
+
+# Low-Level Hardware Overview
+![WEASEL Hardware Low-Level Diagram](https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Hardware_Low_Level.png)
+
