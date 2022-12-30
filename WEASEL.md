@@ -52,6 +52,17 @@ Le robot est programmé suivant l'architecture du Robot Operating System (ROS), 
 <br/>
 
 
-# Low-Level Hardware Overview
-![WEASEL Hardware Low-Level Diagram](https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Hardware_Low_Level.png)
+# VERSION 2 DE CETTE PAGE (CI DESSOUS)
 
+# Introduction
+Le robot WEASEL est un chasse-neige miniature autonome conçu entièrement par notre équipe. Sa taille et son poids sont idéals pour déneiger des trottoirs. Avec sa pelle, il peut pousser jusqu'à 40 kg de neige. WEASEL en est à sa deuxième itération, ayant subi plusieurs changements pour augmenter sa puissance et son adhérence, mais aussi son esthétique. Ce robot participe depuis 2020 à la Autonomous Snowplow Competition qui se déroule chaque hiver à Minneapolis. Il a également un jumeau numérique en simulation qui a remporté la compétition virtuelle à l'hiver 2021.
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Workshop.png" alt="WEASEL" width="800"/>
+</p>
+
+# Low-Level Hardware Overview
+<img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Hardware_Low_Level.png" alt="WEASEL Hardware Low-Level Diagram"/>
+
+# High-Level Hardware Overview
+<img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Hardware_High_Level.png" alt="WEASEL Hardware High-Level Diagram"/>
