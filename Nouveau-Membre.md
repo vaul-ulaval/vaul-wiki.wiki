@@ -1,6 +1,14 @@
 Structure des ressources et tutoriels à fournir aux nouveaux (et actuels) membres pour s'orienter dans le VAUL.
 
-* Commencez par suivre les [[Séminaires de robotique mobile]].
+Liste de choses à faire pour commencer : 
+* Écouter les [[Séminaires de robotique mobile]].
+* Demander d'être ajouté à toutes nos plateformes. 
+
+
+<br>
+<br>
+<br>
+<br>
 
 ## Structures des ressources
 - Présentation
