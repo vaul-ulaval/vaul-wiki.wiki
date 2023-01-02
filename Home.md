@@ -1,8 +1,10 @@
 ## Bienvenue sur le wiki officiel du Véhicule Autonome de l'Université Laval (VAUL) !
 
-<p align="justify">Cet endroit regroupe toutes les connaissances acquises et documentées par les membres du club depuis sa création. Naviguez dans les onglets à droite pour trouver l'information recherchée ou faites une recherche directement dans la barre en haut à gauche.</p><br/>
+Cet endroit regroupe toutes les connaissances acquises et documentées par les membres du club depuis sa création. Naviguez dans les onglets à droite pour trouver l'information recherchée ou faites une recherche directement dans la barre en haut à gauche.
 
-<p align="justify">C'est une **base de données collective**. Il est donc primordial que chacun y ajoute ses connaissances et maintienne le wiki à jour. Lisez la section "[[Contribuer au Wiki]]" pour tout savoir sur la bonne façon de contribuer.</p><br/>
+C'est une **base de données collective**. Il est donc primordial que chacun y ajoute ses connaissances et maintienne le wiki à jour. Lisez la section "[[Contribuer au Wiki]]" pour tout savoir sur la bonne façon de contribuer.
+
+Nouveau dans le club ? Consultez la page "[[Nouveau membre]]" pour savoir par où commencer. 
 <br/>
 <br/>
 
@@ -10,10 +12,10 @@
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Footer/VAUL_Logo_Cropped.png" />
 </p>
 <br/>
-<br/>
 
 
 
+<!--
 ## Presentation du VAUL
 
 <p align="justify">Le Club de véhicules autonomes est un projet d’étudiant de l’Université Laval portant sur la conception de véhicules autonomes. Nous prenons des plateformes téléguidées pour les rendre autonomes. Pour cela, nous modifions le design de ces plateformes. Puis nous leur ajoutons des capteurs et actionneurs. Enfin, nos les programmons afin qu’elles puissent accomplir les tâches demandées sans aides extérieures.</p><br/>
@@ -162,7 +164,7 @@ En résumé:
 </p><br/>
 <br/>
 <br/>
-
+-->
 
 
 
