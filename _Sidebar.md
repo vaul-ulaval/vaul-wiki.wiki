@@ -71,12 +71,12 @@
 * **[[IARRC]]**
 * **[[IGVC]]**
 
-## [[Ressources]]
+## Ressources
 * **[[Nouveau membre]]**
 * **[[Bonnes Pratiques Teams]]**
 * **[[Machine virtuelle ROS 2]]**
 * **[[Séminaires de robotique mobile]]**
 
-## [[Tutoriels]]
+## Tutoriels
 * **[[Contribuer au Wiki]]**
 * **[[Modifier le site web]]**
