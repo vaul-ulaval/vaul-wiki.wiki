@@ -1,8 +1,25 @@
 ## [Accueil](Home)
 
 ## [[Robots]]
+* **[[WEASEL]]** 
+  * [[Mécanique|Mécanique (WEASEL)]]
+  * [[Électronique|Électronique (WEASEL)]]
+    * [[Alimentation bas niveau|Alimentation bas niveau (WEASEL)]]
+    * [[Alimentation haut niveau|Alimentation haut niveau (WEASEL)]]
+    * [[Systèmes de sécurité|Systèmes de sécurité (WEASEL)]]
+    * [[Contrôle des moteurs|Contrôle des moteurs (WEASEL)]]
+    * [[Ordinateurs embarqués|Contrôle des moteurs (WEASEL)]]
+    * [[Capteurs|Capteurs (WEASEL)]]
+    * [[Réseautage|Réseautage (WEASEL)]]
+  * [[Logiciel|Logiciel (WEASEL)]]
+* **[[Speedy]]**
+  * [[Mécanique|Mécanique (Speedy)]]
+  * [[Électronique|Électronique (Speedy)]]
+  * [[Logiciel|Logiciel (Speedy)]]
 
-<details class="tab">
+
+<!-- COMMENTED Version for dropdown menu -->
+<!-- <details class="tab">
 <summary><b>[[WEASEL]]</summary>
   <ul>
     <li>[[Mécanique|Mécanique (WEASEL)]]</li>
@@ -18,7 +35,7 @@
     </ul> 
     <li>[[Logiciel|Logiciel (WEASEL)]]</li>
   </ul>
-</details>
+</details> 
 
 <details>
 <summary><b>[[Speedy]]</summary>
@@ -27,7 +44,7 @@
     <li>[[Électronique|Électronique (Speedy)]]</li>
     <li>[[Logiciel|Logiciel (Speedy)]]</li>
   </ul> 
-</details>
+</details> -->
 
 ## [[Départements]]
 * **[[Logiciel]]**
