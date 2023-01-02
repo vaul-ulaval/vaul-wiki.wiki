@@ -1,8 +1,8 @@
 # Introduction
 L'électronique du WEASEL est séparée dans trois boitiers distincts : 
-  - Le boitier bas niveau contient les éléments de contrôle des moteurs et les systèmes d'arrêt d'urgence.
-  - Le boitier haut niveau contient l'alimentation pour l'électronique haut niveau.
-  - Le boitier Pelican contient l'électronique haut niveau, soit les ordinateurs et le réseautage.
+  - Le **boitier bas niveau** contient les éléments de contrôle des moteurs et les systèmes d'arrêt d'urgence.
+  - Le **boitier haut niveau** contient l'alimentation pour l'électronique haut niveau.
+  - Le **boitier Pelican** contient l'électronique haut niveau, soit les ordinateurs et le réseautage.
 
 # Électronique bas niveau
 L'électronique bas niveau permet le contrôle des 6 moteurs électriques du robot. Plus d'informations sur les composantes du schéma, consultez les pages suivantes : 
