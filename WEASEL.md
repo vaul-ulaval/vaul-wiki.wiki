@@ -1,9 +1,14 @@
 # Introduction
-Le robot WEASEL est un chasse-neige miniature autonome conçu entièrement par notre équipe. Sa taille et son poids sont idéals pour déneiger des trottoirs. Avec sa pelle, il peut pousser jusqu'à 40 kg de neige. WEASEL en est à sa deuxième itération, ayant subi plusieurs changements pour augmenter sa puissance et son adhérence, mais aussi son esthétique. Ce robot participe depuis 2020 à la Autonomous Snowplow Competition qui se déroule chaque hiver à Minneapolis. Il a également un jumeau numérique en simulation qui a remporté la compétition virtuelle à l'hiver 2021.
+Le robot WEASEL (<ins>W</ins>inter <ins>E</ins>lectric <ins>A</ins>utonomous <ins>S</ins>nowplow <ins>E</ins>ngineered at Université <ins>L</ins>aval) est un chasse-neige miniature autonome conçu presqu'entièrement par notre équipe. Sa taille et son poids sont idéals pour déneiger des trottoirs. Avec sa pelle, il peut pousser jusqu'à 40 kg de neige. WEASEL en est à sa deuxième itération, ayant subi plusieurs changements pour augmenter sa puissance et son adhérence, mais aussi son esthétique. Ce robot participe depuis 2020 à la Autonomous Snowplow Competition qui se déroule chaque hiver à Minneapolis. Il a également un jumeau numérique en simulation qui a remporté la compétition virtuelle à l'hiver 2021.
 
 <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Workshop.png" alt="WEASEL" width="600"/>
 
 **Ajouter une image montrant l'arrière du chasse-neige, panneau ouvert, pour montrer les boites électroniques**
+
+# Plateforme initiale
+Pour la plupart de nos robots, on achète généralement une base robotique pré-assemblée pour accélérer le développement. Pour WEASEL, la base provenait de [SuperDroid Robots](https://www.superdroidrobots.com/) (voir [4WD RC Snow Plow Robot Platform](https://www.superdroidrobots.com/store/usage/grass-and-snow-robots/product=2092) pour plus de détails). La plateforme comprenait le chassis d'aluminium, les 4 moteurs, les roues, la pelle, les 2 actuateurs linéaires, des batteries acide-plomb et l'électronique nécessaire au contrôle par télécommande. 
+
+<img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Original_Snowplow_SuperDroid.jpg" alt="Original Snowplow from SuperDroid Robots" width=600/>
 
 # Mécanique
 Pour tout savoir de la conception mécanique du véhicule, consultez la page "[[Mécanique (WEASEL)]]". Voici un petit résumé de ses caractéristiques : 
@@ -14,7 +19,6 @@ Pour tout savoir de la conception mécanique du véhicule, consultez la page "[[
   - Modèle de déplacement : Skid-steer
 
 Son poids lui fournit la traction nécessaire pour pousser d'imposantes quantités de neige sans broncher. La base du chassis, en aluminium, sert à supporter les moteurs, les roues et la pelle. Son chassis supérieur, conçu par les membres de l'équipe, est composé d'extrudés d'aluminium, le rendant modulaire et ajustable. L'intérieur du chassis est isolé thermiquement pour protéger les batteries et les ordinateurs du froid de l'hiver.
-
 
 # Électrique
 Pour tout savoir sur l'électronique du véhicule, consultez la page "[[Électronique (WEASEL)]]". Voici un petit résumé de ses caractéristiques : 
