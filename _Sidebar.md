@@ -75,6 +75,8 @@
 * **[[Nouveau membre]]**
 * **[[Bonnes Pratiques Teams]]**
 * **[[Machine virtuelle ROS 2]]**
-* **[[Contribuer au Wiki]]**
+* **[[Séminaires de robotique mobile]]**
 
 ## [[Tutoriels]]
+* **[[Contribuer au Wiki]]**
+* **[[Modifier le site web]]**
