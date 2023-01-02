@@ -6,19 +6,19 @@ L'électronique du WEASEL est séparée dans trois boitiers distincts :
 
 # Électronique bas niveau
 L'électronique bas niveau permet le contrôle des 6 moteurs électriques du robot. Plus d'informations sur les composantes du schéma, consultez les pages suivantes : 
-  - Alimentation bas niveau
-  - Contrôle des moteurs
-  - Systèmes de sécurité
+  - [[Alimentation bas niveau|Alimentation bas niveau (WEASEL)]]
+  - [[Contrôle des moteurs|Contrôle des moteurs (WEASEL)]]
+  - [[Systèmes de sécurité|Systèmes de sécurité (WEASEL)]]
  <br/>
 
 <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Hardware_Low_Level.png" alt="WEASEL Hardware Low-Level Diagram" width="1000"/>
 
 # Électronique haut niveau
 L'électronique haut niveau est principalement composée des ordinateurs embarqués du robot, des capteurs et de leurs alimentations. Plus d'informations sur les composantes du schéma, consultez les pages suivantes : 
-  - Alimentation haut niveau
-  - Ordinateurs embarqués
-  - Capteurs
-  - Réseautage
+  - [[Alimentation haut niveau|Alimentation haut niveau (WEASEL)]]
+  - [[Ordinateurs embarqués|Ordinateurs embarqués (WEASEL)]]
+  - [[Capteurs |Capteurs (WEASEL)]]
+  - [[Réseautage |Réseautage (WEASEL)]]
  <br/>
 
 <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/WEASEL/Weasel_Hardware_High_Level.png" alt="WEASEL Hardware High-Level Diagram" width="700"/>
