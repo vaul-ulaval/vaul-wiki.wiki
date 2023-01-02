@@ -55,8 +55,7 @@
   * [[Câbles ethernet]]
   * [[Capteurs]]
 * **[[Mécanique]]**
-* **[[Administration&Gestion]]**
-* **[[Communications&Marketing]]**
+* **[[Gestion]]**
 
 ## [[Compétitions]]
 * **[[ASC]]**
