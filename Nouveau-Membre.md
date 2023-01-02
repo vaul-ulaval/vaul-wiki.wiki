@@ -1,5 +1,7 @@
 Structure des ressources et tutoriels à fournir aux nouveaux (et actuels) membres pour s'orienter dans le VAUL.
 
+* Commencez par suivre les [[Séminaires de robotique mobile]].
+
 ## Structures des ressources
 - Présentation
   - Gabarit d'un Poster (Affiche Scientifique) [1]
