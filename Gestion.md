@@ -1,12 +1,12 @@
-La gestion du club passe par son équipe de directeurs/directrices, qui se partagent les tâches nécessaires au bon fonctionnement du projet étudiant. L'équipe de gestion se compose des membres suivants (le masculin est utilisé pour alléger le texte) : 
+La gestion du club passe par son équipe de directeurs/directrices, qui se partagent les tâches nécessaires au bon fonctionnement du projet étudiant. L'équipe de gestion se compose des membres suivants : 
 
-* [[Président]]
-* [[Vice-Président]]
-* [[Trésorier]]
-* [[Directeur Commandites]]
-* [[Directeur Communications]]
-* [[Directeur Recrutement]]
-* [[Directeurs Techniques]]
+* [[Président.e|Présidence]]
+* [[Vice-Président.e|Vice-Présidence]]
+* [[Trésorier/Trésorière|Trésorerie]]
+* [[Directeur/Directrice Commandites|Commandites]]
+* [[Directeur/Directrice Communications|Communications]]
+* [[Directeur/Directrice Recrutement|Recrutement]]
+* [[Directeurs/Directrices Techniques|Techniques]]
 
 Le diagramme suivant montre la répartition des tâches de chaque membre de l'exécutif : 
 
