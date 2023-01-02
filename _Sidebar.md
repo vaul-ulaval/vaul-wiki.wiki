@@ -56,6 +56,13 @@
   * [[Capteurs]]
 * **[[Mécanique]]**
 * **[[Gestion]]**
+  * [[Présidence]]
+  * [[Vice-Présidence]]
+  * [[Trésorerie]]
+  * [[Commandites]]
+  * [[Communications]]
+  * [[Recrutement]]
+  * [[Techniques]]
 
 ## [[Compétitions]]
 * **[[ASC]]**
