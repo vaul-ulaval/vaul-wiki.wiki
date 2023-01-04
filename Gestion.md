@@ -8,6 +8,6 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
 * [[Directeur/Directrice Recrutement|Recrutement]]
 * [[Directeurs/Directrices Techniques|Techniques]]
 
-Le diagramme suivant montre la répartition des tâches de chaque membre de l'exécutif : 
+Le diagramme suivant montre la répartition des tâches entre les membres de l'exécutif. Ces tâches sont détaillées dans les pages liées ci-haut. 
 
 <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/D%C3%A9partements/Gestion/Repartition_Taches_Directeurs.png" />
