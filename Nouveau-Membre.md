@@ -5,6 +5,24 @@ Liste de choses à faire pour commencer :
 * Demander d'être ajouté à toutes nos plateformes. 
 
 
+## Outils utilisés
+
+* **Communication**
+  * Teams
+* **Gestion des tâches**
+  * Trello
+* **Conception mécanique**
+  * Solidworks
+* **Conception électronique**
+  * Altium Designer
+* **Développement logiciel**
+  * Python
+  * C++
+  * Robot Operating System (ROS)
+  * Linux
+  * GitHub
+
+
 <br>
 <br>
 <br>
