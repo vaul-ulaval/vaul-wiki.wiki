@@ -38,16 +38,16 @@ Le département [[Logiciel]] donne vie aux robots en intégrant différentes lib
 * Linux
 * GitHub
 
-## 3.1. Premiers pas - Sans notions techniques préalables
+## 4.1. Premiers pas - Sans notions techniques préalables
 On vous suggère de vous renseigner sur la robotique mobile et sur le système d'exploitation robotique ROS. Ce sont les deux sujets principaux des activités du groupe. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
 * Écouter les [[Séminaires de robotique mobile]] donnés par des membres du [NORLAB](https://norlab.ulaval.ca/accueil/) et du VAUL;
 * Écouter les vidéos d'introduction à [ROS 2](https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt);
 * Installer la [[Machine virtuelle ROS 2]] du VAUL (Si le département logiciel vous intéresse);
 
-## 3.2. Premiers pas - Avec notions techniques préalables ou acquises
-Vous pouvez rejoindre l'outil de gestion de tâche Trello et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
+## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
+Vous pouvez rejoindre l'outil de gestion de tâche Trello et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
 
-## 3. Structures des ressources
+## 5. Structures des ressources
 - Présentation
   - Gabarit d'un Poster (Affiche Scientifique) [1]
   - Gabarit d'une Présentation
