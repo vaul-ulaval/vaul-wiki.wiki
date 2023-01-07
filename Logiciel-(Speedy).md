@@ -4,5 +4,5 @@
 3. Pour le reste, suivre les étapes sur : https://f1tenth.org/build.html
 
 # Connexion SSH par un autre ordi
-1. Se connecter sur le réseau hotspot (Voir section Accès)
-2. Ouvrir une connexion SSH sur l'IP qui est stické sur la fan du Xavier (Voir section Accès)
+1. Se connecter sur le réseau hotspot ```vaul-f1tenth```
+2. Ouvrir une connexion SSH sur l'IP qui est stické sur la fan du Xavier
