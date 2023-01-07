@@ -19,15 +19,15 @@ Les tâches sont suivies et distribuées sur la plateforme Trello. Il est donc i
 
 ## 2. Départements techniques et outils utilisés
 ### Mécanique
-Le département de [[Mécanique]] utilise des outils de conception assistée par ordinateur et des outils de simulation pour créer et tester les différents systèmes.
+Le département [[Mécanique]] utilise des outils de conception assistée par ordinateur et des outils de simulation pour créer et tester les différents systèmes.
 * Solidworks
 
 ### Électronique
-Le département d'[[Électronique]] design les PCB ou autres composantes électroniques, puis les assemble sur les robots en utilisant plusieurs outils.
+Le département [[Électrique]] design les PCB ou autres composantes électroniques, puis les assemble sur les robots en utilisant plusieurs outils.
 * Altium Designer
 
 ### Logiciel
-Le département de [[Logiciel]] donne vie aux robots en intégrant différentes librairies de robotique et en programmant les algorithmes nécessaires pour la conduite autonome.
+Le département [[Logiciel]] donne vie aux robots en intégrant différentes librairies de robotique et en programmant les algorithmes nécessaires pour la conduite autonome.
 * Python
 * C++
 * Robot Operating System (ROS) [2]
