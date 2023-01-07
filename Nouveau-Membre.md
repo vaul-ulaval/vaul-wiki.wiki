@@ -42,8 +42,8 @@ Le département [[Logiciel]] donne vie aux robots en intégrant différentes lib
 
 ## 4.1. Premiers pas - Sans notions techniques préalables
 On vous suggère de vous renseigner sur la robotique mobile et sur le système d'exploitation robotique ROS. Ce sont les deux sujets principaux des activités du groupe. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
-* Écouter les [[Séminaires de robotique mobile]] donnés par des membres du [NORLAB](https://norlab.ulaval.ca/accueil/) et du VAUL;
-* Écouter les vidéos d'introduction à [ROS 2](https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt);
+* Écouter les [[Séminaires de robotique mobile]];
+* Écouter les vidéos d'[introduction à ROS 2](https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt);
 * Installer la [[Machine virtuelle ROS 2]] du VAUL (Si le département logiciel vous intéresse);
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
