@@ -1,5 +1,33 @@
 ## [Accueil](Home)
 
+## Ressources
+* **[[NOUVEAU MEMBRE]]**
+* **[[Bonnes Pratiques Teams]]**
+* **[[Séminaires de robotique mobile]]**
+
+## Tutoriels
+* **[[Machine virtuelle ROS 2]]**
+* **[[Contribuer au Wiki]]**
+* **[[Modifier le site web]]**
+
+## [[Départements]]
+* **[[Logiciel]]**
+  * [[IA]]
+  * [[ROS]]
+  * [[Simulateurs]]
+* **[[Électrique]]**
+  * [[Câbles ethernet]]
+  * [[Capteurs]]
+* **[[Mécanique]]**
+* **[[Gestion]]**
+  * [[Présidence]]
+  * [[Vice-Présidence]]
+  * [[Trésorerie]]
+  * [[Commandites]]
+  * [[Communications]]
+  * [[Recrutement]]
+  * [[Techniques]]
+
 ## [[Robots]]
 * **[[WEASEL]]** 
   * [[Mécanique|Mécanique (WEASEL)]]
@@ -46,37 +74,9 @@
   </ul> 
 </details> -->
 
-## [[Départements]]
-* **[[Logiciel]]**
-  * [[IA]]
-  * [[ROS]]
-  * [[Simulateurs]]
-* **[[Électrique]]**
-  * [[Câbles ethernet]]
-  * [[Capteurs]]
-* **[[Mécanique]]**
-* **[[Gestion]]**
-  * [[Présidence]]
-  * [[Vice-Présidence]]
-  * [[Trésorerie]]
-  * [[Commandites]]
-  * [[Communications]]
-  * [[Recrutement]]
-  * [[Techniques]]
-
 ## [[Compétitions]]
 * **[[ASC]]**
 * **[[CASPI]]**
 * **[[F1TENTH]]**
 * **[[IARRC]]**
 * **[[IGVC]]**
-
-## Ressources
-* **[[Nouveau membre]]**
-* **[[Bonnes Pratiques Teams]]**
-* **[[Machine virtuelle ROS 2]]**
-* **[[Séminaires de robotique mobile]]**
-
-## Tutoriels
-* **[[Contribuer au Wiki]]**
-* **[[Modifier le site web]]**

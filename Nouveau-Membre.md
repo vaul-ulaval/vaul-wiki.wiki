@@ -5,8 +5,10 @@ Cette page guide un nouveau membre (ou un membre actif qui veut se rafraîchir l
 ### Communication externe
 **S'abonner, aimer et partager** les publications du groupe sur les différentes plateformes nous aide à gagner en visibilité et en crédibilité. Cela vous permet du même coup de réaliser **votre première implication** dans le groupe !
 * [Site Web](https://vaul.fsg.ulaval.ca/)
-* [Instagram](https://www.instagram.com/vehicule_autonome_ul/)
 * [Facebook](https://www.facebook.com/VehiculeAutonomeUL/)
+* [Instagram](https://www.instagram.com/vehicule_autonome_ul/)
+* [Youtube](https://www.youtube.com/channel/UCupAESO37ijNJOWfoxF6GZQ)
+* [LinkedIn](https://www.linkedin.com/company/vaul/mycompany/)
 
 ### Communication interne
 **Rejoindre le groupe teams** est primordial. C'est à cet endroit que toutes les nouvelles et les communications se déroulent. On vous propose un guide des [[Bonnes Pratiques Teams]] pour bien utiliser l'outil.
