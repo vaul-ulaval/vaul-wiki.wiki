@@ -1,3 +1,5 @@
+### Personne occupant ce poste : Tommy Bouchard-Lebrun
+
 ## Échéancier
 Le vice-président prévoit, au début de chaque session, un échéancier des dates importantes des prochains mois. Cet échéancier peut être sous forme de Gantt ou autre, selon les besoins et la motivation de celui-ci. 
 
