@@ -10,7 +10,7 @@
 * **[[Contribuer au Wiki]]**
 * **[[Modifier le site web]]**
 
-## [[Départements]]
+## **Départements**
 * **[[Logiciel]]**
   * [[IA]]
   * [[ROS]]
