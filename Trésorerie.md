@@ -1,4 +1,4 @@
-### Personne occupant ce poste : Personne :( 
+### Qui occupe ce poste : Personne :( 
 
 ## Bilan financier
 L'année financière du VAUL est de mai à mai, chaque année. La réalisation du bilan financier se fait donc à la fin de la session d'hiver. Le bilan financier consiste en une liste exhaustive des dépenses et revenus du club pendant la dernière année. On liste et catégorise toutes les transactions, ce qui permet de mieux planifier le budget de l'année suivante. 
