@@ -36,7 +36,7 @@ Le département [[Électrique]] design les PCB ou autres composantes électroniq
 Le département [[Logiciel]] donne vie aux robots en intégrant différentes librairies de robotique et en programmant les algorithmes nécessaires pour la conduite autonome.
 * Python
 * C++
-* Robot Operating System (ROS) [2]
+* Robot Operating System ([ROS](https://www.ros.org/))
 * Linux
 * GitHub
 
@@ -48,7 +48,3 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
 Vous pouvez rejoindre l'outil de gestion de tâche Trello et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
-
-## Ressources
-[1] L'article (*[Affiche Scientifique: Maximiser l'impact de sa présentation](https://sentinellenord.ulaval.ca/fr/formation/ateliers-de-formation/laffiche-scientifique-maximiser-impact)*)<br/>
-[2] Le Système d'exploitation robotique [ROS](https://www.ros.org/)<br/>
