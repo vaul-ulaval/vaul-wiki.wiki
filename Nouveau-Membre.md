@@ -49,14 +49,6 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
 Vous pouvez rejoindre l'outil de gestion de tâche Trello et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
 
-## 5. Structures des ressources
-- Présentation
-  - Gabarit d'un Poster (Affiche Scientifique) [1]
-  - Gabarit d'une Présentation
-  - Gabarit d'un Résumé
-- Simulation
-- ...
-
 ## Ressources
 [1] L'article (*[Affiche Scientifique: Maximiser l'impact de sa présentation](https://sentinellenord.ulaval.ca/fr/formation/ateliers-de-formation/laffiche-scientifique-maximiser-impact)*)<br/>
 [2] Le Système d'exploitation robotique [ROS](https://www.ros.org/)<br/>
