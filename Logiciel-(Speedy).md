@@ -6,3 +6,7 @@
 # Connexion SSH par un autre ordi
 1. Se connecter sur le réseau hotspot ```vaul-f1tenth```
 2. Ouvrir une connexion SSH avec le user ```vaul-f1tenth``` sur l'IP qui est stické sur la fan du Xavier
+
+# Simulateur
+1. Cloner ce repo : https://github.com/f1tenth/f1tenth_gym_ros
+2. Suivre les étapes du README en fonction de votre environnement
