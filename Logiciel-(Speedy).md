@@ -5,4 +5,4 @@
 
 # Connexion SSH par un autre ordi
 1. Se connecter sur le réseau hotspot ```vaul-f1tenth```
-2. Ouvrir une connexion SSH sur l'IP qui est stické sur la fan du Xavier
+2. Ouvrir une connexion SSH avec le user ```vaul-f1tenth``` sur l'IP qui est stické sur la fan du Xavier
