@@ -11,7 +11,9 @@
 Le véhicule démarre automatiquement au démarrage du jetson grâce à un service systemd nommé ```f1tenth.service```. Ce service appel le script ```~/f1tenth_ws/startup.bash```.
 
 Pour arrêter le véhicule : ```$ sudo systemctl stop f1tenth```
+
 Pour démarrer le véhicule : ```$ sudo systemctl start f1tenth```
+
 Pour redémarrer le véhicule : ```$ sudo systemctl restart f1tenth```
 
 # Simulateur
