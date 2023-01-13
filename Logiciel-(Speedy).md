@@ -19,10 +19,12 @@ Pour redémarrer le véhicule : ```$ sudo systemctl restart f1tenth```
 # Obtenir du réseau sur le jetson
 Le jetson n'a pas de carte wifi, donc pour avoir le réseau, il faut brancher un câble Ethernet à la place du lidar. Ensuite, il faut aller dans les options réseaux et activer l'assignation d'adresse IPv4 automatique car le lidar est sur une adresse statique. À la fin, ne pas oublier de reconfigurer l'assignation d'adresse IPv4 manuelle pour le lidar (Adresse: ```192.168.0.15```, Mask: ```255.255.255.0```, Gateway: ```192.168.0.10```).
 
-Doc : https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html
+[Doc f1tenth](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html)
 
 # Accès git à partir du jetson
 Pour obtenir accès à un repo privé de vaul-ulaval, utiliser cette clé d'accès ```$ cat ~/github_token```
+
+[Pour plus d'info](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
 # Simulateur
 1. Cloner ce repo : https://github.com/f1tenth/f1tenth_gym_ros
