@@ -16,6 +16,11 @@ Pour démarrer le véhicule : ```$ sudo systemctl start f1tenth```
 
 Pour redémarrer le véhicule : ```$ sudo systemctl restart f1tenth```
 
+# Obtenir du réseau sur le jetson
+Le jetson n'a pas de carte wifi, donc pour avoir le réseau, il faut brancher un câble Ethernet à la place du lidar. Ensuite, il faut aller dans les options réseaux et activer l'assignation d'adresse IPv4 automatique car le lidar est sur une adresse statique. À la fin, ne pas oublier de reconfigurer l'assignation d'adresse IPv4 manuelle pour le lidar (Adresse: 192.168.0.15, Mask: 255.255.255.0, Gateway: 192.168.0.10).
+
+Doc : https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html
+
 # Simulateur
 1. Cloner ce repo : https://github.com/f1tenth/f1tenth_gym_ros
 2. Suivre les étapes du README en fonction de votre environnement
