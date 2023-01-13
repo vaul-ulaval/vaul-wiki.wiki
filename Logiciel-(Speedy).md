@@ -7,6 +7,13 @@
 1. Se connecter sur le réseau hotspot ```vaul-f1tenth```
 2. Ouvrir une connexion SSH avec le user ```vaul-f1tenth``` sur l'IP qui est stické sur la fan du Xavier
 
+# Démarrage du véhicule
+Le véhicule démarre automatiquement au démarrage du jetson grâce à un service systemd nommé ```f1tenth.service```. Ce service appel le script ```~/f1tenth_ws/startup.bash```.
+
+Pour arrêter le véhicule : ```$ sudo systemctl stop f1tenth```
+Pour démarrer le véhicule : ```$ sudo systemctl start f1tenth```
+Pour redémarrer le véhicule : ```$ sudo systemctl restart f1tenth```
+
 # Simulateur
 1. Cloner ce repo : https://github.com/f1tenth/f1tenth_gym_ros
 2. Suivre les étapes du README en fonction de votre environnement
