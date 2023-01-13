@@ -21,6 +21,9 @@ Le jetson n'a pas de carte wifi, donc pour avoir le réseau, il faut brancher un
 
 Doc : https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html
 
+# Accès git
+Pour obtenir accès à un repo privé de vaul-ulaval, utiliser cette clé d'accès ```$ cat ~/github_token```
+
 # Simulateur
 1. Cloner ce repo : https://github.com/f1tenth/f1tenth_gym_ros
 2. Suivre les étapes du README en fonction de votre environnement
