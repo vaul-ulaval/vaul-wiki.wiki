@@ -4,7 +4,8 @@
 
 Afin de démarrer le F1TENTH il faut :
 
-* Prendre une batterie disponible dans le placard **inflammable** jaune dans le **workshop**.
+* Prendre une batterie disponible dans le placard **inflammable** jaune dans le **workshop**
+* Brancher le ... aux deux broches de la batterie avant de le brancher au **robot** :
 
 <br/>
 <br/>
@@ -14,8 +15,7 @@ Afin de démarrer le F1TENTH il faut :
 </p>
 <br/>
 
-
-* Brancher le ... aux deux broches de la batterie avant de le brancher au **robot**.
+* Brancher la batterie avec le .. au robot :
 
 Photo
 
@@ -23,7 +23,13 @@ Photo
 
 * Appuyer sur le bouton pour démarrer le power board, une LED rouge devrait s'allumer.
 
-Photo
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1_2.jpg" />
+</p>
+<br/>
 
 ### 3. Se connecter au wifi du F1TENTH
 
