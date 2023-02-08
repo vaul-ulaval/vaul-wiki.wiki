@@ -10,7 +10,7 @@
 
 Afin de démarrer le F1TENTH il faut :
 
-* **Brancher** le - du voltmètre du côté du fil noir de la batterie avant de le brancher au **robot** :
+* **Brancher** le signe moins du **voltmètre** du côté du fil noir de la batterie avant de le brancher au **robot** :
 
 <br/>
 <br/>
