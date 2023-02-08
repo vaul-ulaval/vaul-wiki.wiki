@@ -115,11 +115,6 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 </p>
 <br/>
 
-### 8. Afficher les informations envoyées au robot
-
-* Dans le **terminal** entrer la commande `ros2 topic echo /teleop` 
-* Bouger les **joysticks** pour afficher les informations envoyées au robot concernant la vitesse et la rotaiton des roues
-* Faire **Ctrl + C** pour interrompre la commande
 
 ### ! Ne PAS oublier de remettre la batterie dans le placard une fois terminé !
 
