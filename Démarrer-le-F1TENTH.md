@@ -80,25 +80,23 @@ Te voilà maintenant dans les fichiers du robot F1TENTH.
 
 ### 6. Vérifier les commandes qui tournent sur le robot
 
-* Retourner dans le terminal et lancer `ros2 topic list` pour voir la liste des topics qui tournent actuellement sur le robot.
-Voici actuellement la liste des topics qui devraient pemettre la publication et l'abonnement aux flux de données qui contrôlent le F1TENTH.
+* Retourner dans le terminal et lancer la commande `ros2 topic list`.
+Cette commande affiche actuellement la liste des topics qui pemettent la **publication** et **l'abonnement** aux données qui contrôlent le F1TENTH.
 
 <br/>
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.jpg" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.png" />
 </p>
 <br/>
-
-* 
 
 ### 7. Piloter le robot
 
 Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 
-* Prendre la manette et appuyer sur le bouton mode afin que la LED soit éteinte
-* Maintenir le bouton arrière **LB** afin et utiliser le joystick gauche pour accélerer et le joystick droit pour guider les roues.
+* Prendre la manette et appuyer sur le **bouton** mode afin que la LED soit éteinte
+* Maintenir le bouton arrière **LB** et utiliser le joystick gauche pour accélerer et le joystick droit pour guider les roues.
 
 
 <br/>
@@ -109,6 +107,11 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 </p>
 <br/>
 
+### 8. Afficher les informations envoyées au robot
+
+* Entrer la commande `ros2 run teleop`
+
+Photo
 
 
 
