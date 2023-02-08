@@ -58,7 +58,7 @@ Afin de démarrer le F1TENTH il faut :
 
 ### 5. Ajouter le ssh dans l'éditeur de code
 
-* Ouvrir l'éditeur de code **VS CODE** sur l'ordinateur
+*  Dans le **terminal** entrer la commande `code` pour ouvrir l'éditeur VS CODE
 * Clicker sur l'onglet **Remote** dans le menu à gauche:
 
 <br/>
