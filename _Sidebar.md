@@ -16,10 +16,6 @@
 
 ## **Départements**
 * **[[Logiciel]]**
-  * [[IA]]
-  * [[ROS]]
-  * [[Simulateurs]]
-  * [[Site web]]
 * **[[Électrique]]**
   * [[Câbles ethernet]]
   * [[Capteurs]]
