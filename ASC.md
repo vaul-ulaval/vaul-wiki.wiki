@@ -21,7 +21,7 @@ La compétition américaine de Chasse-Neige Autonome (ASC) a pour but de mettre 
 <br/>
 <br/>
 
-## Regles
+## Règles
 - Déneigement individuelle d’une ligne de neige de 1 x 10 x 0.1 m
 - Déneigement collaborative d’une bande de neige de 4 x 10 x 0.1 m
 - La plateforme doit être totalement autonome lors du déneigement
