@@ -1,6 +1,6 @@
 Cette page guide un nouveau membre (ou un membre actif qui veut se rafraîchir la mémoire) à travers les fondements du VAUL et les premières étapes à réaliser en rejoignant le groupe. Il est important de lire les différentes sections et de s'y référer aussi souvent que nécessaire.
 
-## 0.Rejoindre le GitHub
+## 0. Rejoindre le GitHub
 
 Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wiki/wiki/Techniques) en lui fournissant ton ID GitHub, pour accéder et modifier le wiki.
 
