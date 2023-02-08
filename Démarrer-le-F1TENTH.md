@@ -115,8 +115,7 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 </p>
 <br/>
 
-
-### ! Ne PAS oublier de remettre la batterie dans le placard une fois terminé !
+### _! Ne PAS oublier de remettre la batterie dans le placard une fois terminé !_
 
 
 ### Pour en apprendre plus sur le fonctionnement du robot tu peux découvrir les divers fonctionnalités de ROS en suivant la vidéo : [Introduction à ROS](https://www.youtube.com/watch?v=vAb5SnaJbF0&list=PL125ARjD2GAQM5pfGsJEozWxafsucLw1G&index=3) et suivre d'autres [Séminaires de robotique](https://github.com/vaul-ulaval/vaul-wiki/wiki/S%C3%A9minaires-de-robotique-mobile).
