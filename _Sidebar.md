@@ -10,6 +10,10 @@
 * **[[Contribuer au Wiki]]**
 * **[[Modifier le site web]]**
 
+## [[Robots]]
+* **[[WEASEL]]** 
+* **[[F1TENTH|F1TENTH (Robot)]]**
+
 ## **Départements**
 * **[[Logiciel]]**
   * [[IA]]
@@ -21,10 +25,6 @@
   * [[Capteurs]]
 * **[[Mécanique]]**
 * **[[Gestion]]**
-
-## [[Robots]]
-* **[[WEASEL]]** 
-* **[[F1TENTH|F1TENTH (Robot)]]**
 
 
 <!-- COMMENTED Version for dropdown menu -->
