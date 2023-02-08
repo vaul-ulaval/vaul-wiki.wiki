@@ -1,11 +1,17 @@
 ## Premiers pas
 
+### 0. Prérequis
+
+* Avoir à proximité le **robot** F1TENTH
+* Se procurer une dans le placard inflammable jaune du **workshop** une **batterie** avec le ** ...** 
+* Se procurer la **manette** dont le dessous indique `vaul`
+
 ### 1. Brancher la batterie
 
 Afin de démarrer le F1TENTH il faut :
 
 * Prendre une batterie disponible dans le placard **inflammable** jaune dans le **workshop**
-* Brancher le ... aux deux broches de la batterie avant de le brancher au **robot** :
+* **Brancher** le ... aux deux broches de la batterie avant de le brancher au **robot** :
 
 <br/>
 <br/>
@@ -15,7 +21,7 @@ Afin de démarrer le F1TENTH il faut :
 </p>
 <br/>
 
-* Brancher la batterie avec le .. au robot :
+* **Brancher** la batterie avec le .. au robot :
 
 <br/>
 <br/>
@@ -29,7 +35,7 @@ Afin de démarrer le F1TENTH il faut :
 
 ### 2. Allumer la switch sur le power board
 
-* Appuyer sur le bouton pour démarrer le power board, une LED rouge devrait s'allumer :
+* **Appuyer** sur le bouton pour démarrer le **power board**, une LED rouge devrait s'allumer :
 <br/>
 <br/>
 
@@ -41,19 +47,20 @@ Afin de démarrer le F1TENTH il faut :
 ### 3. Se connecter au wifi du F1TENTH
 
 * Démarrer l'ordinateur du VAUL dans le **workshop**
-* Entrer le mot de passe : `macaroni`
+* Entrer le **mot de passe** : `macaroni`
 * Attendre une minute après avoir démarré la switch pour se connecter au **wifi**
 * Se connecter au réseau **wifi** `vaul-f1tenth` et rentrer le mot de passe `macaroni`.
 
 ### 4. Se connecter au secure shell (ssh)
 
-* Ouvrir un terminal (ctrl + alt + T)
-* Entrer la commande : `ssh vaul-f1tenth@10.42.0.1` et appuyer sur `Enter`
-* Répondre au terminal par le mot de passe du ssh : `vaul`
+* Ouvrir un **terminal** (ctrl + alt + T)
+* **Copier** la commande : `ssh vaul-f1tenth@10.42.0.1`
+* **Coller** la commande (ctrl + shift + V) dans le terminal puis appuyer sur `Enter`
+* Répondre au terminal par le **mot de passe** du ssh : `vaul`
 
 ### 5. Ajouter le ssh dans l'éditeur de code
 
-* Ouvrir VS CODE dans le terminal via la commande : `code`
+* Ouvrir l'éditeur de code **VS CODE** sur l'ordinateur
 * Clicker sur l'onglet **Remote** dans le menu à gauche:
 
 <br/>
@@ -74,13 +81,16 @@ Afin de démarrer le F1TENTH il faut :
 </p>
 <br/>
 
-*Revenir sur l'onglet fichier et sélectionner **Open folders**, appuyer sur `Entrer`
+* Rentrer le **mot de passe** du ssh : `vaul`
+
+* Clicker sur l'onglet **Explorer** et sélectionner **Open folder**, appuyer sur `Entrer`
+* Rentrer à nouveau le **mot de passe** `vaul`
 
 Te voilà maintenant dans les fichiers du robot F1TENTH.
 
 ### 6. Vérifier les commandes qui tournent sur le robot
 
-* Retourner dans le terminal et lancer la commande `ros2 topic list`.
+* Retourner dans le **terminal** et lancer la commande `ros2 topic list`.
 Cette commande affiche actuellement la liste des topics qui pemettent la **publication** et **l'abonnement** aux données qui contrôlent le F1TENTH.
 
 <br/>
@@ -95,8 +105,8 @@ Cette commande affiche actuellement la liste des topics qui pemettent la **publi
 
 Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 
-* Prendre la manette et appuyer sur le **bouton** mode afin que la LED soit éteinte
-* Maintenir le bouton arrière **LB** et utiliser le joystick gauche pour accélerer et le joystick droit pour guider les roues.
+* Prendre la **manette** et appuyer sur le **bouton** mode pour éteindre la LED jaune
+* Maintenir le bouton arrière **LB** et utiliser le **joystick gauche** pour accélerer et le **joystick droit** pour guider les roues.
 
 
 <br/>
