@@ -34,7 +34,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step2.jpg" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step2_0.png" />
 </p>
 <br/>
 
@@ -43,7 +43,7 @@ Afin de démarrer le F1TENTH il faut :
 * Démarrer l'ordinateur du VAUL dans le **workshop**
 * Entrer le mot de passe : `macaroni`
 * Attendre une minute après avoir démarré la switch pour se connecter au **wifi**
-* Se connecter au réseau `vaul-f1tenth` et rentrer le mot de passe `macaroni`.
+* Se connecter au réseau **wifi** `vaul-f1tenth` et rentrer le mot de passe `macaroni`.
 
 ### 4. Se connecter au secure shell (ssh)
 
