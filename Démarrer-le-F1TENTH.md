@@ -6,7 +6,14 @@ Afin de démarrer le F1TENTH il faut :
 
 * Prendre une batterie disponible dans le placard **inflammable** jaune dans le **workshop**.
 
-Photo
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Footer/VAUL_Logo_Cropped.png" />
+</p>
+<br/>
+
 
 * Brancher le ... aux deux broches de la batterie avant de le brancher au **robot**.
 
