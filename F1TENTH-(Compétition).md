@@ -1,4 +1,4 @@
-# Compétition de voitures de courses autonomes (F1TEHNTH)
+# Compétition de voitures de courses autonomes (F1TENTH)
 <br/>
 <br/>
 
