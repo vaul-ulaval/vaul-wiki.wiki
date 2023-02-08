@@ -89,7 +89,7 @@ Te voilà maintenant dans les fichiers du robot F1TENTH.
 ### 6. Vérifier les commandes qui tournent sur le robot
 
 * Retourner dans le **terminal** et lancer la commande `ros2 topic list`.
-Cette commande affiche actuellement la liste des topics qui pemettent la **publication** et **l'abonnement** aux données qui contrôlent le F1TENTH.
+Cette commande affiche actuellement la liste des topics qui permettent la **publication** et **l'abonnement** aux données qui contrôlent le F1TENTH.
 
 <br/>
 <br/>
