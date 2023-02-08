@@ -3,21 +3,20 @@
 ### 0. Prérequis
 
 * Avoir à proximité le **robot** F1TENTH
-* Se procurer une dans le placard inflammable jaune du **workshop** une **batterie** avec le ** ...** 
+* Se procurer une batterie dans le placard inflammable jaune du **workshop** avec le **voltmètre** 
 * Se procurer la **manette** dont le dessous indique `vaul`
 
 ### 1. Brancher la batterie
 
 Afin de démarrer le F1TENTH il faut :
 
-* Prendre une batterie disponible dans le placard **inflammable** jaune dans le **workshop**
-* **Brancher** le ... aux deux broches de la batterie avant de le brancher au **robot** :
+* **Brancher** le - du voltmètre du côté du fil noir de la batterie avant de le brancher au **robot** :
 
 <br/>
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step0.jpg" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step0.jpg" width=750/>
 </p>
 <br/>
 
@@ -27,7 +26,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1_2.jpg" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1_2.jpg" width=750 />
 </p>
 <br/>
 
@@ -40,7 +39,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step2_0.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step2_0.png" width=750 />
 </p>
 <br/>
 
@@ -54,7 +53,7 @@ Afin de démarrer le F1TENTH il faut :
 ### 4. Se connecter au secure shell (ssh)
 
 * Ouvrir un **terminal** (ctrl + alt + T)
-* **Copier** la commande : `ssh vaul-f1tenth@10.42.0.1`
+* **Copier** la commande : `ssh -X vaul-f1tenth@10.42.0.1`
 * **Coller** la commande (ctrl + shift + V) dans le terminal puis appuyer sur `Enter`
 * Répondre au terminal par le **mot de passe** du ssh : `vaul`
 
@@ -67,7 +66,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step4_0.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step4_0.png" width=750 />
 </p>
 <br/>
 
@@ -77,7 +76,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step5_0.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step5_0.png" width=750 />
 </p>
 <br/>
 
@@ -97,7 +96,7 @@ Cette commande affiche actuellement la liste des topics qui pemettent la **publi
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.png" width=750 />
 </p>
 <br/>
 
@@ -113,15 +112,36 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step9_0.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step9_0.png" width=750 />
 </p>
 <br/>
 
 ### 8. Afficher les informations envoyées au robot
 
-* Entrer la commande `ros2 run teleop`
+* Dans le **terminal** entrer la commande `ros2 topic echo /joy` 
+* Bouger les **joysticks** pour afficher les informations envoyées au robot
+* Faire **Ctrl + C** pour interrompre la commande
 
-Photo
+* **Entrer** la commande `rqt_graph` pour **afficher le graphique** de fonctionnement des noeuds et topics en cours
+* Clicker sur **Nodes and topics** :
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step10.jpg" width=750 />
+</p>
+<br/>
+
+* Entrer dans un nouveau **terminal** la commande `ros2 topic echo /teleop` pour voir les informations du joystick envoyé au commandes du robot
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step11.png" width=750 />
+</p>
+<br/>
 
 
 
