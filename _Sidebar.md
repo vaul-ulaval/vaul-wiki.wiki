@@ -67,11 +67,11 @@
 </details> 
 
 <details>
-<summary><b>[[Speedy]]</summary>
+<summary><b>[[F1TENTH]]</summary>
   <ul>
-    <li>[[Mécanique|Mécanique (Speedy)]]</li>
-    <li>[[Électronique|Électronique (Speedy)]]</li>
-    <li>[[Logiciel|Logiciel (Speedy)]]</li>
+    <li>[[Mécanique|Mécanique (F1TENTH)]]</li>
+    <li>[[Électronique|Électronique (F1TENTH)]]</li>
+    <li>[[Logiciel|Logiciel (F1TENTH)]]</li>
   </ul> 
 </details> -->
 
