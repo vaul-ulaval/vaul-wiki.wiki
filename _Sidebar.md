@@ -78,6 +78,6 @@
 ## [[Compétitions]]
 * **[[ASC]]**
 * **[[CASPI]]**
-* **[[F1TENTH]]**
+* **[[F1TENTH|F1TENTH (Compétition)]]**
 * **[[IARRC]]**
 * **[[IGVC]]**
