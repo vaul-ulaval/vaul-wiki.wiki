@@ -10,7 +10,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Footer/VAUL_Logo_Cropped.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1.jpg" />
 </p>
 <br/>
 
@@ -28,7 +28,8 @@ Photo
 ### 3. Se connecter au wifi du F1TENTH
 
 * Démarrer l'ordinateur du VAUL dans le **workshop**.
-* Attendre une minute après avoir démarré la switch pour se connecter au **wifi**.
+* Attendre une minute après avoir démarré la switch pour se connecter au **wifi**
+* Le nom du réseau et le mot de passe se situent sur le robot.
 
 ### 4. Se connecter au secure shell (ssh)
 
@@ -38,7 +39,7 @@ Photo
 
 ### 5. Ajouter le ssh dans l'éditeur de code
 
-* Ouvrir VS CODE via la commande : `code`
+* Ouvrir VS CODE via la commande dans le terminal : `code`
 * Clicker sur l'onglet **Remote** dans le menu à gauche
 * Cliker sur ajouter un ssh et rentrer le ssh :
 
