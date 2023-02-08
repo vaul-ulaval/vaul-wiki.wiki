@@ -16,7 +16,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step0.jpg" width=750/>
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step0.jpg" width=500/>
 </p>
 <br/>
 
@@ -26,7 +26,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1_2.jpg" width=750 />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1_2.jpg" width=500 />
 </p>
 <br/>
 
@@ -39,7 +39,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step2_0.png" width=750 />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step2_0.png" width=600/>
 </p>
 <br/>
 
@@ -66,7 +66,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step4_0.png" width=750 />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step4_0.png" width=500 />
 </p>
 <br/>
 
@@ -76,7 +76,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step5_0.png" width=750 />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step5_0.png" width=1000 />
 </p>
 <br/>
 
@@ -96,7 +96,7 @@ Cette commande affiche actuellement la liste des topics qui pemettent la **publi
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.png" width=750 />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.png" width=500/>
 </p>
 <br/>
 
@@ -118,8 +118,8 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 
 ### 8. Afficher les informations envoyées au robot
 
-* Dans le **terminal** entrer la commande `ros2 topic echo /joy` 
-* Bouger les **joysticks** pour afficher les informations envoyées au robot
+* Dans le **terminal** entrer la commande `ros2 topic echo /teleop` 
+* Bouger les **joysticks** pour afficher les informations envoyées au robot concernant la vitesse et la rotaiton des roues
 * Faire **Ctrl + C** pour interrompre la commande
 
 * **Entrer** la commande `rqt_graph` pour **afficher le graphique** de fonctionnement des noeuds et topics en cours
@@ -131,11 +131,6 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 <p align="center">
   <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step10.jpg" width=750 />
 </p>
-<br/>
-
-* Entrer dans un nouveau **terminal** la commande `ros2 topic echo /teleop` pour voir les informations du joystick envoyé au commandes du robot
-
-<br/>
 <br/>
 
 <p align="center">
