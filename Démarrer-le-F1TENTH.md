@@ -64,7 +64,7 @@ Afin de démarrer le F1TENTH il faut :
 </p>
 <br/>
 
-* Cliker sur ajouter un ssh et rentrer le ssh :
+* Cliker sur **ajouter un ssh** et rentrer le nom du ssh suivant :
 
 <br/>
 <br/>
@@ -74,13 +74,43 @@ Afin de démarrer le F1TENTH il faut :
 </p>
 <br/>
 
-*Revenir sur l'onglet fichier et Sélectionner Open folders, appuyer sur `Entrer`
+*Revenir sur l'onglet fichier et sélectionner **Open folders**, appuyer sur `Entrer`
+
+Te voilà maintenant dans les fichiers du robot F1TENTH.
+
+### 6. Vérifier les commandes qui tournent sur le robot
+
+* Retourner dans le terminal et lancer `ros2 topic list` pour voir la liste des topics qui tournent actuellement sur le robot.
+Voici actuellement la liste des topics qui devraient pemettre la publication et l'abonnement aux flux de données qui contrôlent le F1TENTH.
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step8.jpg" />
+</p>
+<br/>
+
+* 
+
+### 7. Piloter le robot
+
+Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
+
+* Prendre la manette et appuyer sur le bouton mode afin que la LED soit éteinte
+* Maintenir le bouton arrière **LB** afin et utiliser le joystick gauche pour accélerer et le joystick droit pour guider les roues.
+
+
+<br/>
+<br/>
+
+<p align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step9_0.png" />
+</p>
+<br/>
 
 
 
 
 
-
-
-
-### Pour en apprendre plus sur les fonctionnalités de ROS tu peux suivre la vidéo : [Introduction à ROS](https://www.youtube.com/watch?v=vAb5SnaJbF0&list=PL125ARjD2GAQM5pfGsJEozWxafsucLw1G&index=3) et suivre d'autres [Séminaires de robotique](https://github.com/vaul-ulaval/vaul-wiki/wiki/S%C3%A9minaires-de-robotique-mobile).
+### Pour en apprendre plus sur le fonctionnement du robot tu peux découvrir les divers fonctionnalités de ROS en suivant la vidéo : [Introduction à ROS](https://www.youtube.com/watch?v=vAb5SnaJbF0&list=PL125ARjD2GAQM5pfGsJEozWxafsucLw1G&index=3) et suivre d'autres [Séminaires de robotique](https://github.com/vaul-ulaval/vaul-wiki/wiki/S%C3%A9minaires-de-robotique-mobile).
