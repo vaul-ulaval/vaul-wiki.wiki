@@ -17,8 +17,6 @@
 ## **Départements**
 * **[[Logiciel]]**
 * **[[Électrique]]**
-  * [[Câbles ethernet]]
-  * [[Capteurs]]
 * **[[Mécanique]]**
 * **[[Gestion]]**
 
