@@ -10,7 +10,7 @@ Afin de démarrer le F1TENTH il faut :
 <br/>
 
 <p align="center">
-  <img src="" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step1.jpg" />
 </p>
 <br/>
 
