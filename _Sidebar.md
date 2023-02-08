@@ -32,9 +32,6 @@
 ## [[Robots]]
 * **[[WEASEL]]** 
 * **[[F1TENTH|F1TENTH (Robot)]]**
-  * [[Mécanique|Mécanique (F1TENTH)]]
-  * [[Électronique|Électronique (F1TENTH)]]
-  * [[Logiciel|Logiciel (F1TENTH)]]
 
 
 <!-- COMMENTED Version for dropdown menu -->
