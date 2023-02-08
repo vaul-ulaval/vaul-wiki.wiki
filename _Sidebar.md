@@ -31,16 +31,6 @@
 
 ## [[Robots]]
 * **[[WEASEL]]** 
-  * [[Mécanique|Mécanique (WEASEL)]]
-  * [[Électronique|Électronique (WEASEL)]]
-    * [[Alimentation bas niveau|Alimentation bas niveau (WEASEL)]]
-    * [[Alimentation haut niveau|Alimentation haut niveau (WEASEL)]]
-    * [[Systèmes de sécurité|Systèmes de sécurité (WEASEL)]]
-    * [[Contrôle des moteurs|Contrôle des moteurs (WEASEL)]]
-    * [[Ordinateurs embarqués|Contrôle des moteurs (WEASEL)]]
-    * [[Capteurs|Capteurs (WEASEL)]]
-    * [[Réseautage|Réseautage (WEASEL)]]
-  * [[Logiciel|Logiciel (WEASEL)]]
 * **[[F1TENTH|F1TENTH (Robot)]]**
   * [[Mécanique|Mécanique (F1TENTH)]]
   * [[Électronique|Électronique (F1TENTH)]]
