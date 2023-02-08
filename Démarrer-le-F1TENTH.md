@@ -30,7 +30,6 @@ Afin de démarrer le F1TENTH il faut :
 </p>
 <br/>
 
-### ! Ne PAS oublier de remettre la batterie dans le placard une fois terminé !
 
 ### 2. Allumer la switch sur le power board
 
@@ -122,23 +121,7 @@ Finalement l'étape la plus intéressante celle de conduire le F1TENTH.
 * Bouger les **joysticks** pour afficher les informations envoyées au robot concernant la vitesse et la rotaiton des roues
 * Faire **Ctrl + C** pour interrompre la commande
 
-* **Entrer** la commande `rqt_graph` pour **afficher le graphique** de fonctionnement des noeuds et topics en cours
-* Clicker sur **Nodes and topics** :
-
-<br/>
-<br/>
-
-<p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step10.jpg" width=750 />
-</p>
-<br/>
-
-<p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/step11.png" width=750 />
-</p>
-<br/>
-
-
+### ! Ne PAS oublier de remettre la batterie dans le placard une fois terminé !
 
 
 ### Pour en apprendre plus sur le fonctionnement du robot tu peux découvrir les divers fonctionnalités de ROS en suivant la vidéo : [Introduction à ROS](https://www.youtube.com/watch?v=vAb5SnaJbF0&list=PL125ARjD2GAQM5pfGsJEozWxafsucLw1G&index=3) et suivre d'autres [Séminaires de robotique](https://github.com/vaul-ulaval/vaul-wiki/wiki/S%C3%A9minaires-de-robotique-mobile).
