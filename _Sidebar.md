@@ -41,10 +41,10 @@
     * [[Capteurs|Capteurs (WEASEL)]]
     * [[Réseautage|Réseautage (WEASEL)]]
   * [[Logiciel|Logiciel (WEASEL)]]
-* **[[Speedy]]**
-  * [[Mécanique|Mécanique (Speedy)]]
-  * [[Électronique|Électronique (Speedy)]]
-  * [[Logiciel|Logiciel (Speedy)]]
+* **[[F1TENTH]]**
+  * [[Mécanique|Mécanique (F1TENTH)]]
+  * [[Électronique|Électronique (F1TENTH)]]
+  * [[Logiciel|Logiciel (F1TENTH)]]
 
 
 <!-- COMMENTED Version for dropdown menu -->
