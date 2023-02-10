@@ -4,7 +4,7 @@ Cet endroit regroupe toutes les connaissances acquises et documentées par les m
 
 C'est une **base de données collective**. Il est donc primordial que chacun y ajoute ses connaissances et maintienne le wiki à jour. Lisez la section "[[Contribuer au Wiki]]" pour tout savoir sur la bonne façon de contribuer.
 
-Nouveau dans le club ? Consultez la page "[[Nouveau membre]]" pour savoir par où commencer. 
+Nouveau dans le club ? Consultez la page "[[Premiers pas]]" pour savoir par où commencer. 
 <br/>
 <br/>
 
