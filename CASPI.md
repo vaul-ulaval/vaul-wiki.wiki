@@ -23,7 +23,7 @@ Tout comme la compétition américaine de Chasse-Neige Autonome (ASC), la compé
 <br/>
 
 
-## Regles
+## Règles
 - Déneigement d'une bande de neige,
 - Évitement d'obstacle sur une portion de circuit,
 - Détection de cônes bleus avec des numéros,
@@ -31,14 +31,14 @@ Tout comme la compétition américaine de Chasse-Neige Autonome (ASC), la compé
 <br/>
 <br/>
 
-
+<!--
 ## Prix
 - ...
 <br/>
 <br/>
+-->
 
-
-# Résultats
+## Résultats
 - Mai 2020 : Meilleur rapport technique
 <br/>
 <br/>

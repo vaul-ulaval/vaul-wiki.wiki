@@ -4,7 +4,7 @@
 
 <p>
   <img src="https://s3.amazonaws.com/assets.clearpathrobotics.com/wp-content/uploads/2016/08/05104024/bigfoot2_2.jpg" /><br/>
-  Photo credit: Lawrence Tech University IGVC Facebook
+  Photo credit: Lawrence Tech University IGVC (Facebook)
 </p>
 <br/>
 <br/>
@@ -22,7 +22,7 @@ L'IGVC offre une expérience de conception et de construction d'un véhicule aut
 <br/>
 
 
-## Regles
+## Règles
 
 - Configuration du véhicule pour la **Nav**igation **Auto**nome(AutoNav)
   - Inscription des équipes

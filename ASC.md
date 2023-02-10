@@ -29,13 +29,13 @@ La compétition américaine de Chasse-Neige Autonome (ASC) a pour but de mettre 
 <br/>
 
 
-# Prix
+## Prix
 - ...
 <br/>
 <br/>
 
 
-## Resultats
+## Résultats
 
 - Mai 2022 : !er place pour l'épreuve virtuelle
 

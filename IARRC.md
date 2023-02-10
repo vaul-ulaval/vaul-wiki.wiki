@@ -15,7 +15,6 @@ La compétition [IARRC](https://robotracing.wordpress.com/) [1] porte sur les ro
 
 
 ## Objectif
-
 Son objectif est de promouvoir la recherche en technologie de robotique mobile autonome dans une structure stimulante et passionnante, tant pour les concurrents que pour les spectateurs. Il permet également de renforcer les compétences des étudiants en matière de constitution d'équipe et de leadership.
 <br/>
 <br/>
@@ -43,7 +42,7 @@ Son objectif est de promouvoir la recherche en technologie de robotique mobile a
 <br/>
 
 
-## Regles
+## Règles
 - Localisation de véhicules à grande vitesse
 - Contrôle du véhicule à grande vitesse (accélération et freinage) sur différentes surfaces
 - Feu stop et détection de marquage de voie
@@ -61,7 +60,7 @@ Son objectif est de promouvoir la recherche en technologie de robotique mobile a
 <br/>
 
 
-## Resultats
+## Résultats
 - 2018 : 2nd place – $1,000
 <br/>
 <br/>

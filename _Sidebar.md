@@ -50,8 +50,8 @@
 </details> -->
 
 ## [[Compétitions]]
-* **[[ASC]]**
+* **[[F1TENTH (Actuelle)|F1TENTH (Compétition)]]**
+* **[[ASC (Robot WEASEL)|ASC]]**
 * **[[CASPI]]**
-* **[[F1TENTH|F1TENTH (Compétition)]]**
 * **[[IARRC]]**
 * **[[IGVC]]**
