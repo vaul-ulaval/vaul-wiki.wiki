@@ -10,7 +10,7 @@
 * **[[Contribuer au Wiki]]**
 * **[[Modifier le site web]]**
 
-## [[Robots]]
+## Robots
 * **[[WEASEL]]** 
 * **[[F1TENTH|F1TENTH (Robot)]]**
 
