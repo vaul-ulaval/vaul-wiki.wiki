@@ -28,12 +28,12 @@ La compétition américaine de Chasse-Neige Autonome (ASC) a pour but de mettre 
 <br/>
 <br/>
 
-
+<!--
 ## Prix
 - ...
 <br/>
 <br/>
-
+-->
 
 ## Résultats
 
