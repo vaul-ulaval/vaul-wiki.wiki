@@ -1,14 +1,6 @@
 ## [Accueil](Home)
 
-## Ressources
-* **[[NOUVEAU MEMBRE]]**
-* **[[Bonnes Pratiques Teams]]**
-* **[[Séminaires de robotique mobile]]**
-
-## Tutoriels
-* **[[Machine virtuelle ROS 2]]**
-* **[[Contribuer au Wiki]]**
-* **[[Modifier le site web]]**
+* **[[Premiers pas]]**
 
 ## Robots
 * **[[WEASEL]]** 
@@ -55,3 +47,13 @@
 * **[[CASPI]]**
 * **[[IARRC]]**
 * **[[IGVC]]**
+
+
+## Ressources
+* **[[Bonnes Pratiques Teams]]**
+* **[[Séminaires de robotique mobile]]**
+
+## Tutoriels
+* **[[Machine virtuelle ROS 2]]**
+* **[[Contribuer au Wiki]]**
+* **[[Modifier le site web]]**
