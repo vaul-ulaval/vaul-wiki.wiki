@@ -1,6 +1,6 @@
 ## [Accueil](Home)
 
-* **[[Premiers pas]]**
+## [[Premiers pas]]
 
 ## Robots
 * **[[WEASEL]]** 
