@@ -26,6 +26,13 @@ Pour obtenir accès à un repo privé de vaul-ulaval, utiliser cette clé d'acc�
 
 [Pour plus d'info](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
+# Debugging de la manette
+En cas de problèmes avec la manette, voici quelques étapes afin de commencer le débuggage:
+1. S'assurer que la manette soit en mode D (Petite switch sur le côté de la manette)
+2. S'assurer que la lumière verte 'mode' soit éteinte
+3. Regarder que les noeuds ```/joy``` et ```/joy_teleop``` roule bien avec ```ros2 node list```
+4. Appuyer sur le bouton LB (Deadman switch) et bouger les joystick et vérifier que le topic ```/joy_teleop``` recoit des messages avec ```ros2 topic echo /joy_teleop```
+
 # Simulateur
 1. Cloner ce repo : https://github.com/f1tenth/f1tenth_gym_ros
 2. Suivre les étapes du README en fonction de votre environnement
