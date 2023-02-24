@@ -21,11 +21,6 @@ Le jetson n'a pas de carte wifi, donc pour avoir le réseau, il faut brancher un
 
 [Doc f1tenth sur le lidar Ethernet](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html)
 
-# Accès git à partir du jetson
-Pour obtenir accès à un repo privé de vaul-ulaval, utiliser cette clé d'accès ```$ cat ~/github_token```
-
-[Pour plus d'info](https://docs.github.com/en/enterprise-server@3.4/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
-
 # Debugging de la manette
 En cas de problèmes avec la manette, voici quelques étapes afin de commencer le débuggage:
 1. S'assurer que la manette soit en mode D (Petite switch sur le côté de la manette)
