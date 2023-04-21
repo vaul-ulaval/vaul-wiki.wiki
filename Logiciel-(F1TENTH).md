@@ -21,6 +21,11 @@ Le jetson n'a pas de carte wifi, donc pour avoir le réseau, il faut brancher un
 
 [Doc f1tenth sur le lidar Ethernet](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html)
 
+# Configuration de la manette
+Pour configurer la manette, il suffit d'aller modifier son "device_name" dans f1tenth_stack/config/joy_teleop.yaml. Pour trouver le nom du périphérique, le plus simple est de connecter la manette et d'exécuter la commande suivante :
+
+`ros2 run joy joy_enumerate_devices`
+
 # Debugging de la manette
 En cas de problèmes avec la manette, voici quelques étapes afin de commencer le débuggage:
 1. S'assurer que la manette soit en mode D (Petite switch sur le côté de la manette)
