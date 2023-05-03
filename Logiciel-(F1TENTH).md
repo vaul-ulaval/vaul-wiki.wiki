@@ -16,10 +16,9 @@ Pour démarrer le véhicule : ```$ sudo systemctl start f1tenth```
 
 Pour redémarrer le véhicule : ```$ sudo systemctl restart f1tenth```
 
-# Obtenir du réseau sur le jetson
-Le jetson n'a pas de carte wifi, donc pour avoir le réseau, il faut brancher un câble Ethernet à la place du lidar. Ensuite, il faut aller dans les options réseaux et activer l'assignation d'adresse IPv4 automatique car le lidar est sur une adresse statique. À la fin, ne pas oublier de reconfigurer l'assignation d'adresse IPv4 manuelle pour le lidar (Adresse: ```192.168.0.15```, Mask: ```255.255.255.0```, Gateway: ```192.168.0.10```).
+# Accès internet sur le Jetson
 
-[Doc f1tenth sur le lidar Ethernet](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/firmware/firmware_hokuyo10.html)
+Par défaut, la connexion au réseau WiFi vaul_f1tenth devrait vous fournir accès internet via eduroam (à condition d'être à l'université). Pour faire cela, on a utilisé l'application suivante : [https://github.com/lakinduakash/linux-wifi-hotspot](https://github.com/lakinduakash/linux-wifi-hotspot) qui est exécutée par un service Linux au démarrage de l'ordinateur. 
 
 # Configuration de la manette
 Pour configurer la manette, il suffit d'aller modifier son "device_name" dans f1tenth_stack/config/joy_teleop.yaml. Pour trouver le nom du périphérique, le plus simple est de connecter la manette et d'exécuter la commande suivante :
