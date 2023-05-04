@@ -81,7 +81,7 @@ sudo apt install ros-dev-tools
 ```
 ### Step 4: Environment Setup
 ```bash
-source /opt/ros/foxy/setup.bash #source your terminal
+source /opt/ros/foxy/setup.bash
 echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc
 ```
 ### Step 5: Test ROS Installation
