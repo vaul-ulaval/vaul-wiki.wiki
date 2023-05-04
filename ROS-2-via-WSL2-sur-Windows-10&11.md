@@ -134,7 +134,7 @@ git clone https://github.com/f1tenth/f1tenth_gym_ros
 ### Step 3: Update Map Path in sim.yaml
 
 ```bash
-nano $HOME/sim_ws/src/config/sim.yaml
+nano $HOME/sim_ws/src/f1tenth_gym_ros/config/sim.yaml
 ```
 Change the map_path parameter to correct location. I try $HOME and it did not work put an absolute path
 
