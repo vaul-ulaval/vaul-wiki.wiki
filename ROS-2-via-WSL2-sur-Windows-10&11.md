@@ -146,7 +146,7 @@ source /opt/ros/foxy/setup.bash
 sudo apt update
 sudo apt install python3-rosdep2
 rosdep init
-cd sim_ws/
+cd $HOME/sim_ws
 rosdep install -i --from-path src --rosdistro foxy -y
 ```
 ### Step 5: Build the Workspace
