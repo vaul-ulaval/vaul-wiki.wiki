@@ -55,6 +55,6 @@
 
 ## Tutoriels
 * **[[Machine virtuelle ROS 2]]**
-* **[[ROS 2 via WSL2 sur Windows 10&11]]**
+* **[[ROS 2 via WSL2 sur Windows]]**
 * **[[Contribuer au Wiki]]**
 * **[[Modifier le site web]]**
