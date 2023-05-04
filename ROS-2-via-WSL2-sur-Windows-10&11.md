@@ -46,7 +46,6 @@ Windows Subsystem for Linux (WSL) allows you to install a complete Ubuntu termin
 ```bash
 sudo apt update
 sudo apt full-upgrade
-# Press Y when prompted.
 ```
 
 
@@ -58,12 +57,11 @@ Follow these steps to install ROS on your WSL2 Ubuntu 20.04 environment:
 
 ### Step 1: Set Locale
 ```bash
-locale  # check for UTF-8
 sudo apt update && sudo apt install locales
 sudo locale-gen en_US en_US.UTF-8
 sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 export LANG=en_US.UTF-8
-locale  # verify settings
+locale
 ```
 
 ### Step 2: Set Up Repositories
@@ -84,7 +82,7 @@ sudo apt install ros-dev-tools
 ### Step 4: Environment Setup
 ```bash
 source /opt/ros/foxy/setup.bash #source your terminal
-echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc #add it to your bashrc to always be source.
+echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc
 ```
 ### Step 5: Test ROS Installation
 ### Terminal 1, run a C++ talker
