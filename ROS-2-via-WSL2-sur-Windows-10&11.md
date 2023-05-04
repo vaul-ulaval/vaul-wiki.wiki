@@ -44,9 +44,9 @@ Windows Subsystem for Linux (WSL) allows you to install a complete Ubuntu termin
 1. Run the following commands to update your system:
 
 ```bash
-   sudo apt update
-   sudo apt full-upgrade
-   # Press Y when prompted.
+sudo apt update
+sudo apt full-upgrade
+# Press Y when prompted.
 ```
 
 
@@ -170,7 +170,8 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ```
 Check the instruction for driving with the keyboard. Enjoy!
 
-Good to know :
+## Good to know 
+
 [Set up VSCODE](https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode)
 
 [Set up Git](https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
