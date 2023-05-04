@@ -160,7 +160,7 @@ colcon build --symlink-install
 ### Step 6: Source the Workspace in your terminal and add it to .bashrc
 ```bash
 source install/setup.bash
-echo "source /sim_ws/install/setup.bash" >> ~/.bashrc
+echo "source $HOME/sim_ws/install/setup.bash" >> ~/.bashrc
 ```
 
 ## Test run
