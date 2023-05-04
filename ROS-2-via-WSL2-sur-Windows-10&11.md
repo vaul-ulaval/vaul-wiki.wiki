@@ -145,7 +145,11 @@ Change the map_path parameter to correct location. I try $HOME and it did not wo
 source /opt/ros/foxy/setup.bash
 sudo apt update
 sudo apt install python3-rosdep2
+```
+rosdep
+```bash
 rosdep init
+rosdep update
 cd $HOME/sim_ws
 rosdep install -i --from-path src --rosdistro foxy -y
 ```
