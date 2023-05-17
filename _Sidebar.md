@@ -58,3 +58,4 @@
 * **[ROS 2 via WSL2 sur Windows 10&11](https://github.com/vaul-ulaval/vaul-wiki/wiki/ROS-2-via-WSL2-sur-Windows-10&11)**
 * **[[Contribuer au Wiki]]**
 * **[[Modifier le site web]]**
+* **[[Installation Manette Logitech avec Jetson]]**
