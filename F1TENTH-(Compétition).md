@@ -50,6 +50,11 @@ Les courses se déroulent dans un environnement intérieur, sur une surface plan
 <br/>
 <br/>
 
+
+## Éditions participés
+
+* [[ICRA Londres 2023]]
+
 ## Ressources
 [1] [La course F1/10ième de robots autonomes (F1TENTH)](https://f1tenth.org/)
 
