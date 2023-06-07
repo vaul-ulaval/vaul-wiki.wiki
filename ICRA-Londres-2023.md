@@ -16,7 +16,10 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 * Corriger le problème d'inversion de l'odométrie directement sur le robot (Voir [ici](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/driving/drive_calib_odom.html#calibrating-the-steering-and-odometry))
 * Améliorer la loop de génération des racelines, ce serait bien de générer les racelines directement sur le robot pour éviter les transferts inutiles
 * Regarder plus en détails les paramètres de la génération de racelines
+* Se développer un outil pour pouvoir manipuler manuellement nos racelines (position des points + vitesse)
 * Utiliser le même repo git autant sur le bolide qu'en simulation (Pour chaque algo/stratégie, avoir un launch file pour la simulation et un pour le vrai bolide)
 * Solidifier notre processus de debugging par exemple avec l'utilisation de rviz/foxglove avec des rosbags. (Voir [ici](https://www.youtube.com/watch?v=_RB63z6lUEE))
 * Pour avoir une localisation plus solide, il serait intéressant d'explorer la possibilité d'utiliser un filtre de Kalman
+* Implémenter un MAP controller au lieu du pure pursuit (Voir [ici](https://github.com/ETH-PBL/MAP-Controller))
+* Se créer un repo git avec des fonctions utils qui reviennent souvent (Setup de params, calcul index->rad/rad->index, visualisation de waypoints, etc.)
 
