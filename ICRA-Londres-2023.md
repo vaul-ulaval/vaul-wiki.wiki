@@ -22,4 +22,8 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 * Pour avoir une localisation plus solide, il serait intéressant d'explorer la possibilité d'utiliser un filtre de Kalman
 * Implémenter un MAP controller au lieu du pure pursuit (Voir [ici](https://github.com/ETH-PBL/MAP-Controller))
 * Se créer un repo git avec des fonctions utils qui reviennent souvent (Setup de params, calcul index->rad/rad->index, visualisation de waypoints, etc.)
+* Utiliser des pneus qui sont mieux adaptés à la piste
+* Positionner le centre de gravité le plus bas possible
+* Prévoir un support à gopro
+* Utiliser des suspensions plus dures
 
