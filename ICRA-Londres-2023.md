@@ -7,7 +7,7 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 
 * La majorité des équipes apportent leur propre équipement réseau, ce qui cause donc beaucoup d'interférence dans la pièce. On a eu beaucoup de difficultés avec le réseau car il était difficile de lancer des commandes sur le robot, les transferts étaient lent et il était impossible de lancer rviz. 
 * Une de nos erreurs les plus coûteuses a été une erreur de signe entre l'odométrie en simulation et sur le bolide. **Ne plus jamais faire des inversements de signes à même le code !**. 
-* Les règlements sur le site web de la compétition semble beaucoup plus stricts que dans la réalité. Par exemple, il était écrit : "The teams need to demonstrate that they are able to compete in a time trial on the map without any obstacles as well as finish the laps without collision on the same map with obstacles that are unknown prior to run time". La partie d'évitement d'obstacle inconnu n'a jamais été testée (Beaucoup d'équipes roulait des pure pursuit sans aucun évitement d'obstacles)
+* Les règlements sur le site web de la compétition semble beaucoup plus stricts que dans la réalité. La partie d'évitement d'obstacle n'a jamais été testée (Beaucoup d'équipes n'avait aucun évitement d'obstacles)
 * Lors des périodes de pratique, toutes les équipes sont sur la piste en même temps, il faut donc être prêts à réparer le bolide à tout moment, car les accidents sont fréquents
 * On peut créer plus d'une équipe provenant du même lab/école
 * Pendant les head-to-head, chaque véhicule démarre à un endroit différent sur la piste
@@ -24,7 +24,7 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 * Regarder plus en détails les paramètres de la génération de racelines
 * Corriger le problème d'inversion de l'odométrie à la source (Voir [ici](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/driving/drive_calib_odom.html#calibrating-the-steering-and-odometry))
 * Utiliser un filtre de Kalman pour améliorer l'odométrie (Fusion IMU + VESC)
-* Améliorer le suivi de trajectoire. 
+* Améliorer le suivi de trajectoire
     * Option 1 : Utiliser un contrôleur IT-MPC ou MPPI
     * Option 2 : Implémenter le MAP controller de ETH Zurich (Voir [ici](https://github.com/ETH-PBL/MAP-Controller))
 * Utiliser des pneus qui sont mieux adaptés à la piste
