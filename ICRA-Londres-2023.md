@@ -41,6 +41,6 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 * Utiliser le même repo git autant sur le bolide qu'en simulation (Pour chaque algo/stratégie, avoir un launch file pour la simulation et un pour le vrai bolide)
 * Solidifier notre processus de débogage par exemple avec l'utilisation de rviz/foxglove avec des rosbags. (Voir [ici](https://www.youtube.com/watch?v=_RB63z6lUEE))
 * Se créer un repo git avec des fonctions utils qui reviennent souvent (Setup de params, calcul index->rad/rad->index, visualisation de waypoints, etc.)
-
+* Coque de protection ou roll-cage pour protéger les capteurs
 
 
