@@ -32,6 +32,8 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 * Utiliser des suspensions plus dures
 * Prévoir un support à GoPro ou une façon simple d'enregistrer avec la caméra embarquée
 * Prévoir des pièces de rechange pour tout ce qui pourrait casser
+* Faire une checklist de quoi faire sur place et désigner des responsables
+* Faire une checklist du matériel à emmener
 
 # Nice to have
 
