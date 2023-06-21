@@ -20,7 +20,7 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 * Avoir un setup réseau plus solide avec un routeur et des solutions de rechange 
 * Vérifier l'utilisation des différentes bandes Wi-Fi et sélectionner le meilleur canal sur le routeur
 * Cartographier la piste hors ligne en enregistrant des Rosbags dès le début
-* Améliorer l'efficacité du processus de génération des racelines (direct sur le robot ?)
+* Améliorer l'efficacité du processus de génération des racelines (direct sur le robot ? dossier partagé ?)
 * Regarder plus en détails les paramètres de la génération de racelines
 * Corriger le problème d'inversion de l'odométrie à la source (Voir [ici](https://f1tenth.readthedocs.io/en/foxy_test/getting_started/driving/drive_calib_odom.html#calibrating-the-steering-and-odometry))
 * Utiliser un filtre de Kalman pour améliorer l'odométrie (Fusion IMU + VESC)
