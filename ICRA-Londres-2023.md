@@ -35,7 +35,7 @@ Défaite en quart de finale contre l'équipe PUT-PPI
 
 # Nice to have
 
-* Prévoir un écran externe pour déboguer sur le robot
+* Prévoir un écran externe pour déboguer sur le robot ([exemples?](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-1.htm))
 * Installer une switch ethernet pour pouvoir se brancher sur le robot sans débrancher le lidar
 * Développer un outil pour pouvoir manipuler manuellement nos racelines (position des points + vitesse)
 * Utiliser le même repo git autant sur le bolide qu'en simulation (Pour chaque algo/stratégie, avoir un launch file pour la simulation et un pour le vrai bolide)
