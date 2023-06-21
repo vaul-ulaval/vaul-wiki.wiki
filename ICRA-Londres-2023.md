@@ -3,7 +3,7 @@ Placement des qualifications : 5ème
 
 Défaite en quart de finale contre l'équipe PUT-PPI
 
-# Leçons apprises et piste
+# Leçons apprises
 
 * La majorité des équipes apportent leur propre équipement réseau, ce qui cause donc beaucoup d'interférence dans la pièce. On a eu beaucoup de difficultés avec le réseau car il était difficile de lancer des commandes sur le robot, les transferts étaient lent et il était impossible de lancer rviz. 
 * Une de nos erreurs les plus coûteuses a été une erreur de signe entre l'odométrie en simulation et sur le bolide. **Ne plus jamais faire des inversements de signes à même le code !**. 
