@@ -9,6 +9,21 @@ Le budget annuel sert à planifier les fonds nécessaires au bon roulement du pr
 Des exemples de budgets annuels sont disponibles dans le SharePoint [ici](https://ulavaldti.sharepoint.com/:f:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Finances/Budgets?csf=1&web=1&e=gT65Kb).
 
 ## Demandes de financement à l'Université Laval
+Chaque année, plusieurs instances de l'Université nous offrent du financement facile, à condition d'en faire la demande. Il est de la responsabilité du trésorier de faire les démarches nécessaires afin d'obtenir ce financement. 
+  * [Programme d'appui aux projets étudiants (PAPE)](https://www.fsg.ulaval.ca/espace-facultaire/etudiants-actuels/organisation-et-tenue-dactivites-etudiantes) : 
+    * Date limite : 15 novembre de chaque année
+    * Requis : Soumettre un dossier de candidature (voir lien ci-dessus).
+    * Montant habituel : 2000-2500 $ (Demander plus)
 
+  * [CADEUL](https://cadeul.com/service-subventions) :
+    * Date limite : Aucune (demander à la session d'automne)
+    * Requis : Remplir la demande de subvention (voir lien ci-dessus)
+    * Montant habituel : 1000 $ (Demander plus)
+
+  * [AESGUL](https://www.aesgul.com/documents) : 
+    * Date limite : Aucune (demander à la session d'automne)
+    * Requis : Remplir la demande de subvention (voir lien ci-dessus)
+    * Montant habituel : 2000 $ (Demander plus)
 
 ## Achat de matériel
+Les achats de matériel doivent être autorisés par le trésorier, qui peut soit laisser quelqu'un passer la commande, puis rembourser la dépense, ou procéder à l'achat directement. 
