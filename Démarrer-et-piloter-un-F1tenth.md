@@ -1,7 +1,8 @@
 ## Démarrer un F1tenth
 
-Pré-requis:
+**Pré-requis:**
 * [[Démarrer le routeur et  se connecter sur un bolide|Utilisation du réseau avec les F1tenth]]
+
 
 1. Une fois connecté via SSH sur un bolide, faites les commandes suivantes
 ```bash
