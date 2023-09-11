@@ -19,6 +19,7 @@ cd f1tenth_ws
 
 Pour contrôler le F1tenth, démarrer la mannette correspondante avec le # du F1tenth démarré.
 
+
 Boutons:
 * `B`: Deadman switch (Toujours enfoncer ce bouton pour pouvoir piloter le bolide, aussitôt qu'il n'est plus enfoncé, tout est arrêté)
 * `RB`: Avancer
