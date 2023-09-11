@@ -23,4 +23,4 @@ Nous utilisons un routeur qui créé un réseau local avec les deux bolides et u
 4. Utiliser cette adresse IP pour se ssh dessus. Par exemple `ssh vaul-f1tenth@192.168.1.217` (Le mot de passe est écris sur le sticker)
 
 ## Suite
-Bien connecter sur le véhicule? [[Pilotons le|Démarrer et piloter un F1tenth]]!
+Bien connecter sur le véhicule? [[Démarrons le|Démarrer et piloter un F1tenth]]!
