@@ -21,3 +21,6 @@ Nous utilisons un routeur qui créé un réseau local avec les deux bolides et u
 2. Mettre la batterie dans le bolide (Et attendre quelque temps pour qu'il démarre et setup son réseau comme il faut)
 3. Regarder le sticker sur le robot pour avoir son adresse IP
 4. Utiliser cette adresse IP pour se ssh dessus. Par exemple `ssh vaul-f1tenth@192.168.1.217` (Le mot de passe est écris sur le sticker)
+
+## Suite
+Bien connecter sur le véhicule? [[Pilotons le|Démarrer et piloter un F1tenth]]!
