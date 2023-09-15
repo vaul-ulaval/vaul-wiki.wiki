@@ -20,8 +20,8 @@ rviz2
 2. Se place sur le frame `map`
 3. Ajouter by topic `/map`
 4. Arrêter et relancer la commande pour lancer la carto sur le robot (Sinon rviz n'affichera pas la map)
-5. Faire rouler le robot lentement autour de la piste (La map pdevrait update en temps réel sur rviz)
-7. Une fois satisfait, sur le panel slam_toolbox, sauvegarder la map sur le nas `/mnt/nas/maps/<map-name>.pgm`
+5. Faire rouler le robot lentement autour de la piste (La map devrait update en temps réel sur rviz)
+7. Une fois satisfait, sur le panel slam_toolbox, sauvegarder la map sur le nas `/mnt/nas/maps/<map-name>`
 
 ## 2. Génération de racelines
 TODO
