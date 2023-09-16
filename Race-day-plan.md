@@ -1,5 +1,9 @@
 # Race day plan
 
+Avant de suivre le plan, vous devriez être familier avec les sujets suivants:
+- [[Utilisation du réseau avec les F1tenth]]
+- [[Démarrer et piloter un F1tenth]]
+
 ## 1. Cartographier la piste
 ### Étapes sur le bolide
 ```bash
