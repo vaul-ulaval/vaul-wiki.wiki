@@ -38,6 +38,7 @@ sudo mount -t cifs //192.168.1.106/f1tenth /mnt/nas # Mounter le NAS sur le file
 ```
 2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
 ```bash
+sudo apt-get install python3.7-tk
 source ./venv/bin/activate # Activer l'environnement virtuel python
 cd wrappers
 python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm
