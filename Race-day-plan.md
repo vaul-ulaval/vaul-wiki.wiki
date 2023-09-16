@@ -28,7 +28,17 @@ rviz2
 7. Une fois satisfait, sur le panel slam_toolbox, sauvegarder la map sur le nas `/mnt/nas/maps/<map-name>`
 
 ## 2. Génération de racelines
-TODO
+1. Mounter le NAS sur votre ordi
+```bash
+sudo apt install cifs-utils # Si ce n'est pas déjà fait
+sudo mount -t cifs //192.168.1.106/f1tenth /mnt/nas # Mounter le NAS sur le filesystem de ton ordi
+```
+2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
+```bash
+source ./venv/bin/activate # Activer l'environnement virtuel python
+python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm
+python gen-raceline.py --track-path /mnt/nas/maps/<map-name>.csv
+```
 
 ## 3. Tuning du pure_pursuit
 TODO
