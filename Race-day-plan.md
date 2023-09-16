@@ -28,6 +28,8 @@ rviz2
 7. Une fois satisfait, sur le panel slam_toolbox, sauvegarder la map sur le nas `/mnt/nas/maps/<map-name>`
 
 ## 2. Génération de racelines
+
+### Étapes sur votre poste
 1. Mounter le NAS sur votre ordi
 ```bash
 sudo apt install cifs-utils # Si ce n'est pas déjà fait
@@ -40,7 +42,14 @@ cd wrappers
 python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm
 python gen-raceline.py --track-path /mnt/nas/maps/<map-name>.csv
 ```
-*Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'. Sinon éditer l'image dans Gimp ou modifier le thresold en passant le paramètre `python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm --thresold 0.6` *
+Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'. Sinon éditer l'image dans Gimp ou modifier le thresold en passant le paramètre `python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm --thresold 0.6`
+
+### Étapes sur le bolide
+Effectuer ces étapes uniquement si on veut l'utiliser sur le robot
+1. cd ~/f1tenth_ws/src/control/pure_pursuit/racelines/
+2. cp /mnt/nas/maps/<map-name>.raceline .
+3. sudo ln -s <map-name>.raceline current.raceline # Créé un lien pour que pure_pursuit utilise la map dans le futur
+
 
 ## 3. Tuning du pure_pursuit
 TODO
