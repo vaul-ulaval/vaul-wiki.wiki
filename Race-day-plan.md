@@ -48,10 +48,11 @@ Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'
 
 ### Étapes sur le bolide
 Effectuer ces étapes uniquement si on veut l'utiliser sur le robot
-1. cd ~/f1tenth_ws/src/control/pure_pursuit/racelines/
-2. cp /mnt/nas/maps/<map-name>.raceline .
-3. sudo ln -s <map-name>.raceline current.raceline # Créé un lien pour que pure_pursuit utilise la map dans le futur
-
+```bash
+cd ~/f1tenth_ws/src/control/pure_pursuit/racelines/
+cp /mnt/nas/maps/<map-name>.raceline .
+sudo ln -s <map-name>.raceline current.raceline # Créé un lien pour que pure_pursuit utilise la map dans le futur
+```
 
 ## 3. Tuning du pure_pursuit
 TODO
