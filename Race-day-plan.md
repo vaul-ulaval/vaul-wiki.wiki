@@ -39,6 +39,7 @@ source ./venv/bin/activate # Activer l'environnement virtuel python
 python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm
 python gen-raceline.py --track-path /mnt/nas/maps/<map-name>.csv
 ```
+*Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'. Sinon éditer l'image dans Gimp ou modifier le thresold en passant le paramètre `python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm --thresold 0.6` *
 
 ## 3. Tuning du pure_pursuit
 TODO
