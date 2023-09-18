@@ -4,6 +4,9 @@ Avant de suivre le plan, vous devriez être familier avec les sujets suivants:
 - [[Utilisation du réseau avec les F1tenth]]
 - [[Démarrer et piloter un F1tenth]]
 
+> **Warning** 
+> La méthode pour démarrer le bolide a changé récemment voir [[Démarrer et piloter un F1tenth]] pour les détails
+
 ## 1. Cartographier la piste
 ### Étapes sur le bolide
 ```bash
