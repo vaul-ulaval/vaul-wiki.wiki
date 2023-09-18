@@ -3,17 +3,13 @@
 **Pré-requis:**
 * [[Démarrer le routeur et  se connecter sur un bolide|Utilisation du réseau avec les F1tenth]]
 
+> [!IMPORTANT]  
+> La méthode pour démarrer le bolide a changé récemment, le fichier `~/vaul-f1tenth/f1tenth_ws/startup.bash` est exécuté automatiquement par un service systemctl. Plus besoin de le démarrer à bras
 
-1. Une fois connecté via SSH sur un bolide, faites les commandes suivantes
-```bash
-cd f1tenth_ws
-./startup.bash 
-```
-2. Afin de vérifier que tout est démarrer, faire `screen -r startup` (Valider qu'il n'y a pas de messages d'erreurs)
-* Note: Pour sortir du screen, faire `Ctrl+a` suivi de `d` 
-
-## Arrêter un F1tenth
-1. Sortir du screen de startup (Si ce n'est pas déjà fait) et faire `killall screen`.
+1. Ouvrir la manette avec le numéro correspondant au numéro du bolide
+2. Mettre la batterie dans le bolide
+3. Se ssh sur le bolide (Voir pré-requis pour voir comment)
+4. Une fois connecté via SSH sur un bolide, afin de vérifier que tout est démarré, faire `sudo systemctl status -l f1tenth.service` (Valider qu'il n'y a pas de messages d'erreurs)
 
 ## Contrôles avec la manette du F1tenth
 
