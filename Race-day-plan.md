@@ -15,7 +15,7 @@ ros2 launch slam_toolbox online_async_launch.py  params_file:=/home/vaul-f1tenth
 
 ### Étapes sur votre poste:
 ```bash
-export ROS_DOMAIN_ID=9
+export ROS_DOMAIN_ID=<numéro du domain id> # 8 pour le robot #1 et 9 pour le #2
 rviz2
 ```
 
