@@ -13,4 +13,9 @@ Ce que nous allons faire :
 ## Flasher Jetpack
 Pour flasher le Jetson, le plus simple est d'utiliser le [NVIDIA SDK Manager](https://developer.nvidia.com/sdk-manager). 
   1. Se connecter à son compte NVIDIA Developper (ou en créer un).
-  2. 
+  2. Pour mettre le Jetson en mode Recovery, court-circuiter les pins FC-REC et GND du header sous le SOC. (Voir image ou [lien](https://www.waveshare.com/wiki/JETSON-ORIN-NX-16G-DEV-KIT)). 
+  3. Brancher un câble micro-USB entre le Jetson et l'ordinateur, puis branchez l'alimentation. 
+  4. Si tout va bien, vous devriez voir votre module connecté dans NVIDIA SDK Manager.
+  5. Le SDK Manager devrait ressembler à ça : 
+
+**IMAGE**
