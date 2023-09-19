@@ -36,7 +36,7 @@ Pour flasher le Jetson, le plus simple est d'utiliser le [NVIDIA SDK Manager](ht
 Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranchez le court-circuit du mode Recovery et le câble micro-USB, puis débranchez et rebranchez l'alimentation. L'ordinateur devrait démarrer normalement, suivez les étapes de mise en route initiale d'Ubuntu. Quelques étapes à faire : 
   - Mettre le power mode au maximum (MAXN) dans le menu en haut à droite. 
   - Configurer le réseau Wi-Fi pour que le F1TENTH soit connecté à internet.
-  - Installer quelques outils logiciels de base avec le script suivant : *TODO: SCRIPTS*
+  - Installer quelques outils logiciels de base avec le script suivant : **TODO: SCRIPTS**
 
 *N.B.: Le script fourni installera également les SDK Components qui n'auraient pas été installés pendant le flash.*
 
@@ -48,5 +48,7 @@ Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranc
 Dans le cas du Jetson Orin NX, on a pu installer directement Jetpack sur le disque SSD (avec l'option NVMe). Par contre, avec le Xavier NX, on a dû transférer le système de fichier pour que le Jetson boot depuis le SSD. Pour le faire, utilisez le script fourni dans le repo suivant : [https://github.com/vaul-ulaval/sbts-boot-from-SSD](https://github.com/vaul-ulaval/sbts-boot-from-SSD).
 
 
+## Installation de ROS (Foxy)
 
+Pour installer ROS, on procède via `apt install`. On ne prend pas la version `-desktop` pour éviter les conflits et d'avoir trop de packages inutiles. Les instructions sont données ici : [Installation ROS Foxy](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html). Pour vous simplifier la vie, un script réalisant l'installation complète est disponible ici : **TODO: SCRIPT**.
 
