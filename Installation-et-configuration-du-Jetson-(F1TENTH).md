@@ -52,3 +52,5 @@ Dans le cas du Jetson Orin NX, on a pu installer directement Jetpack sur le disq
 
 Pour installer ROS, on procède via `apt install`. On ne prend pas la version `-desktop` pour éviter les conflits et d'avoir trop de packages inutiles. Les instructions sont données ici : [Installation ROS Foxy](https://docs.ros.org/en/foxy/Installation/Ubuntu-Install-Debians.html). Pour vous simplifier la vie, un script réalisant l'installation complète est disponible ici : **TODO: SCRIPT**.
 
+
+
