@@ -1,8 +1,9 @@
 N.B. Cette page a été rédigée lors de la mise en route d'un Jetson Orin NX. Ces étapes peuvent s'appliquer à d'autres modules Jetson à condition de s'assurer de prendre des versions compatibles des différents logiciels. 
 
 Ce que nous allons faire : 
-  - Flasher Jetpack 5.1.1 (Linux 35.3.1) sur le Jetson
-  - Transférer le bootfs sur le disque SSD
+  - Flasher Jetpack 5.1.2 (Linux 35.4.1) sur le Jetson
+  - Transférer le bootfs sur le disque SSD (si nécessaire)
+  - Installer les logiciels de base sur le PC
   - Installer ROS Foxy
   - Définir des règles udev pour le VESC
   - Configurer le réseau ethernet pour le lidar
@@ -32,12 +33,24 @@ Pour flasher le Jetson, le plus simple est d'utiliser le [NVIDIA SDK Manager](ht
 
 ## Démarrer le Jetson
 
-Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranchez le court-circuit du mode Recovery et le câble micro-USB, puis débranchez et rebranchez l'alimentation. L'ordinateur devrait démarrer normalement, suivez les étapes de mise en route initiale d'Ubuntu. Quelques étapes à faire, peut importe l'ordre :+1: 
+Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranchez le court-circuit du mode Recovery et le câble micro-USB, puis débranchez et rebranchez l'alimentation. L'ordinateur devrait démarrer normalement, suivez les étapes de mise en route initiale d'Ubuntu. Quelques étapes à faire : 
   - Mettre le power mode au maximum (MAXN) dans le menu en haut à droite. 
   - Configurer le réseau Wi-Fi pour que le F1TENTH soit connecté à internet.
+  - Installer quelques outils logiciels de base avec le script suivant : *TODO: SCRIPTS*
 
-## Installer les SDK Components
-*Faire cette étape seulement si l'installation des SDK Components par le SDK Manager n'a pas fonctionné.
+
+## Transférer le système de fichier sur le SSD (Optionnel)
+
+*Faire cette étape seulement si le système de fichier ne s'est pas installé dans le disque SSD.* 
+
+Dans le cas du Jetson Orin NX, on a pu installer directement Jetpack sur le disque SSD (avec l'option NVMe). Par contre, avec le Xavier NX, on a dû transférer le système de fichier pour que le Jetson boot depuis le SSD. Pour le faire, utilisez le script fourni dans le repo suivant : [https://github.com/vaul-ulaval/sbts-boot-from-SSD](https://github.com/vaul-ulaval/sbts-boot-from-SSD).
+
+
+## Installer les SDK Components (Optionnel)
+
+*Faire cette étape seulement si l'installation des SDK Components par le SDK Manager n'a pas fonctionné.*
+
+
 
 
 
