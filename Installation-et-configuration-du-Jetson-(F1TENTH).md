@@ -38,18 +38,14 @@ Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranc
   - Configurer le réseau Wi-Fi pour que le F1TENTH soit connecté à internet.
   - Installer quelques outils logiciels de base avec le script suivant : *TODO: SCRIPTS*
 
+*N.B.: Le script fourni installera également les SDK Components qui n'auraient pas été installés pendant le flash.*
+
 
 ## Transférer le système de fichier sur le SSD (Optionnel)
 
 **Faire cette étape seulement si le système de fichier ne s'est pas installé dans le disque SSD.**
 
 Dans le cas du Jetson Orin NX, on a pu installer directement Jetpack sur le disque SSD (avec l'option NVMe). Par contre, avec le Xavier NX, on a dû transférer le système de fichier pour que le Jetson boot depuis le SSD. Pour le faire, utilisez le script fourni dans le repo suivant : [https://github.com/vaul-ulaval/sbts-boot-from-SSD](https://github.com/vaul-ulaval/sbts-boot-from-SSD).
-
-
-## Installer les SDK Components (Optionnel)
-
-*Faire cette étape seulement si l'installation des SDK Components par le SDK Manager n'a pas fonctionné.*
-
 
 
 
