@@ -1,4 +1,4 @@
-N.B. Cette page a été rédigée lors de la mise en route d'un Jetson Orin NX. Ces étapes peuvent s'appliquer à d'autres modules Jetson à condition de s'assurer de prendre des versions compatibles des différents logiciels. 
+*N.B. Cette page a été rédigée lors de la mise en route d'un Jetson Orin NX. Ces étapes peuvent s'appliquer à d'autres modules Jetson à condition de s'assurer de prendre des versions compatibles des différents logiciels.*
 
 Ce que nous allons faire : 
   - Flasher Jetpack 5.1.2 (Linux 35.4.1) sur le Jetson
@@ -41,7 +41,7 @@ Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranc
 
 ## Transférer le système de fichier sur le SSD (Optionnel)
 
-*Faire cette étape seulement si le système de fichier ne s'est pas installé dans le disque SSD.* 
+**Faire cette étape seulement si le système de fichier ne s'est pas installé dans le disque SSD.**
 
 Dans le cas du Jetson Orin NX, on a pu installer directement Jetpack sur le disque SSD (avec l'option NVMe). Par contre, avec le Xavier NX, on a dû transférer le système de fichier pour que le Jetson boot depuis le SSD. Pour le faire, utilisez le script fourni dans le repo suivant : [https://github.com/vaul-ulaval/sbts-boot-from-SSD](https://github.com/vaul-ulaval/sbts-boot-from-SSD).
 
