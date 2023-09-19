@@ -14,8 +14,23 @@ Ce que nous allons faire :
 Pour flasher le Jetson, le plus simple est d'utiliser le [NVIDIA SDK Manager](https://developer.nvidia.com/sdk-manager). 
   1. Se connecter à son compte NVIDIA Developper (ou en créer un).
   2. Pour mettre le Jetson en mode Recovery, court-circuiter les pins FC-REC et GND du header sous le SOC. (Voir image ou [lien](https://www.waveshare.com/wiki/JETSON-ORIN-NX-16G-DEV-KIT)). 
-  3. Brancher un câble micro-USB entre le Jetson et l'ordinateur, puis branchez l'alimentation. 
-  4. Si tout va bien, vous devriez voir votre module connecté dans NVIDIA SDK Manager.
-  5. Le SDK Manager devrait ressembler à ça : 
 
 **IMAGE**
+
+  3. Brancher un câble micro-USB entre le Jetson et l'ordinateur, puis branchez l'alimentation. 
+  4. Si tout va bien, vous devriez voir votre module connecté dans NVIDIA SDK Manager.
+  5. Étape 1 devrait ressembler à ça : (Si c'est le cas, appuyez sur "Continuer") 
+
+**IMAGE**
+
+  6. À l'étape 2, sélectionnez les packages à installer (laisser par défaut), cochez la case "Accept" et appuyez sur "Continue". Le téléchargement prend un certain temps, puis une fenêtre apparait pour flasher le Jetson. Important, sélectionnez les mêmes paramètres que ci-dessous :  
+
+**IMAGE**
+
+  7. Par la suite, une autre fenêtre demandant d'installer les SDK Components apparaît, si cela fonctionne, tant mieux, sinon on les installera par la suite. 
+
+
+## Démarrer le Jetson
+
+Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranchez le court-circuit du mode Recovery et le câble micro-USB, puis débranchez et rebranchez l'alimentation. L'ordinateur devrait démarrer normalement, suivez les étapes de mise en route initiale d'Ubuntu. 
+
