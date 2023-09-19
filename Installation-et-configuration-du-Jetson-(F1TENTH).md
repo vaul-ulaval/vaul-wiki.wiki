@@ -32,5 +32,12 @@ Pour flasher le Jetson, le plus simple est d'utiliser le [NVIDIA SDK Manager](ht
 
 ## Démarrer le Jetson
 
-Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranchez le court-circuit du mode Recovery et le câble micro-USB, puis débranchez et rebranchez l'alimentation. L'ordinateur devrait démarrer normalement, suivez les étapes de mise en route initiale d'Ubuntu. 
+Branchez maintenant un écran, un clavier et une souris dans le Jetson. Débranchez le court-circuit du mode Recovery et le câble micro-USB, puis débranchez et rebranchez l'alimentation. L'ordinateur devrait démarrer normalement, suivez les étapes de mise en route initiale d'Ubuntu. Quelques étapes à faire, peut importe l'ordre :+1: 
+  - Mettre le power mode au maximum (MAXN) dans le menu en haut à droite. 
+  - Configurer le réseau Wi-Fi pour que le F1TENTH soit connecté à internet.
+
+## Installer les SDK Components
+*Faire cette étape seulement si l'installation des SDK Components par le SDK Manager n'a pas fonctionné.
+
+
 
