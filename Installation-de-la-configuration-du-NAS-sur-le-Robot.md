@@ -37,11 +37,11 @@ English version follow
     while [ $retries -lt $max_retries ]; do
       ping -c 1 -I wlan0 -w 1 192.168.1.10 >/dev/null 2>&1
       if [ "$?" == "0" ]; then
-        mkdir mnt/nas
+        mkdir /mnt/nas
         mount -t cifs //192.168.1.10/f1tenth /mnt/nas -o user=vaul,password=macaroni,uid=1000,gid=1000
         exit 0 
       fi
-      sleep 60
+      sleep 10
       ((retries++))
     done
     
