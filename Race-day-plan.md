@@ -22,12 +22,11 @@ rviz2
 ```
 
 ### Étapes sur rviz
-1. Aller dans panels>add new panel et ajouter le panel de slam_toolbox (S'il n'est pas là, installer le package de slam_toolbox pour rviz).
-2. Se place sur le frame `map`
-3. Ajouter by topic `/map`
-4. Arrêter et relancer la commande pour lancer la carto sur le robot (Sinon rviz n'affichera pas la map)
-5. Faire rouler le robot lentement autour de la piste (La map devrait update en temps réel sur rviz)
-7. Une fois satisfait, sur le panel slam_toolbox, sauvegarder la map sur le nas `/mnt/nas/maps/<map-name>`
+1. Se placer sur le frame `map`
+2. Ajouter by topic `/map`
+3. Si rviz n'affiche pas la maps, arrêter et relancer la commande pour lancer la carto sur le robot
+4. Faire rouler le robot lentement autour de la piste (La map devrait update en temps réel sur rviz)
+5. Une fois satisfait, faire `~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>`
 
 ## 2. Génération de racelines
 
@@ -36,7 +35,8 @@ rviz2
 ```bash
 sudo apt install cifs-utils # Si ce n'est pas déjà fait
 sudo mkdir -p /mnt/nas
-sudo mount -t cifs //192.168.1.10/f1tenth /mnt/nas -o gid=$(id -g),uid=$(id -u) # Mounter le NAS sur le filesystem de votre ordi
+# Mounter le NAS sur le filesystem de votre ordi
+sudo mount -t cifs //192.168.1.10/f1tenth /mnt/nas -o gid=$(id -g),uid=$(id -u) 
 ```
 2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
 ```bash
