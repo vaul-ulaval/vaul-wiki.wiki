@@ -51,6 +51,7 @@
 
 ## Ressources
 * **[[Bonnes Pratiques Teams]]**
+* **[[Bonnes Pratiques Trello]]**
 * **[[Séminaires de robotique mobile]]**
 * **[[Vidéos pertinentes]]**
 
