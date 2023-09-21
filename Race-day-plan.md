@@ -8,10 +8,9 @@ Avant de suivre le plan, vous devriez être familier avec les sujets suivants:
 > La méthode pour démarrer le bolide a changé récemment voir [[Démarrer et piloter un F1tenth]] pour les détails
 
 ## 1. Cartographier la piste
+S'assurer que le bolide est démarré et qu'on peut le contrôler avec la manette
 ### Étapes sur le bolide
 ```bash
-cd ~/f1tenth_ws
-./startup.bash
 ros2 launch vaul_f1tenth_system mapping.launch.py
 ```
 
