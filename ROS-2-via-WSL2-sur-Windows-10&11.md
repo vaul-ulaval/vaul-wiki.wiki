@@ -149,7 +149,7 @@ sudo apt install python3-rosdep2
 rosdep
 ```bash
 rosdep init
-rosdep update
+rosdep update --rosdistro=foxy
 cd $HOME/sim_ws
 rosdep install -i --from-path src --rosdistro foxy -y
 ```
