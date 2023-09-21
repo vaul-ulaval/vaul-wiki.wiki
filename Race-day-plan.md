@@ -37,7 +37,7 @@ rviz2
 ```bash
 sudo apt install cifs-utils # Si ce n'est pas déjà fait
 sudo mkdir -p /mnt/nas
-sudo mount -t cifs //192.168.1.106/f1tenth /mnt/nas -o gid=$(id -g),uid=$(id -u) # Mounter le NAS sur le filesystem de votre ordi
+sudo mount -t cifs //192.168.1.10/f1tenth /mnt/nas -o gid=$(id -g),uid=$(id -u) # Mounter le NAS sur le filesystem de votre ordi
 ```
 2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
 ```bash
