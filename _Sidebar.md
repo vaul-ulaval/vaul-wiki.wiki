@@ -52,6 +52,7 @@
 ## Ressources
 * **[[Bonnes Pratiques Teams]]**
 * **[[Séminaires de robotique mobile]]**
+* **[[Vidéos pertinentes]]**
 
 ## Tutoriels
 * **[[Machine virtuelle ROS 2]]**
