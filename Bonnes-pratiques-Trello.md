@@ -3,6 +3,9 @@
 ### 1. Avant de Travailler sur un vehicule ou autre tâches:
    - **Connectez-vous à Trello**.
    - **Dirigez-vous** vers l'onglet "Activité".
+![](https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/D%C3%A9partements/Gestion/Screenshot_20230921_150354_Chrome.jpg)
+![](https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/D%C3%A9partements/Gestion/Screenshot_20230921_150428_Chrome.jpg)
+![](https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/D%C3%A9partements/Gestion/Screenshot_20230921_150439_Chrome.jpg)
 
 ### 2. Mise à Jour et Orientation:
    - **Vérifiez** quelles activités ont été mises à jour récemment.
