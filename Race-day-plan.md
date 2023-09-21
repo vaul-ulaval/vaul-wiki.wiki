@@ -12,8 +12,7 @@ Avant de suivre le plan, vous devriez être familier avec les sujets suivants:
 ```bash
 cd ~/f1tenth_ws
 ./startup.bash
-cd /mnt/nas/maps
-ros2 launch slam_toolbox online_async_launch.py  params_file:=/home/vaul-f1tenth/f1tenth_ws/src/main/vaul_f1tenth_system/config/f1tenth_online_async.yaml
+ros2 launch vaul_f1tenth_system mapping.launch.py
 ```
 
 ### Étapes sur votre poste:
