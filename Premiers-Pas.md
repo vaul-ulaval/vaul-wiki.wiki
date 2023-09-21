@@ -20,6 +20,7 @@ Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wi
 
 ### Gestion de tâches
 **Rejoindre l'outil de gestion de tâches** permet de se voir assigner ses pemières tâches ou de suivre l'avancement des différents projets. La plateforme Trello est dédiée à la gestion des tâches du groupe dans son ensemble.
+* [[Bonnes Pratiques Trello]]
 * [Trello](https://trello.com/w/vaul3)
 
 ## 2. Gestion et administration
