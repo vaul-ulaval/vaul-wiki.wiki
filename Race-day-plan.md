@@ -25,7 +25,10 @@ rviz2
 2. Ajouter by topic `/map`
 3. Si rviz n'affiche pas la maps, arrêter et relancer la commande pour lancer la carto sur le robot
 4. Faire rouler le robot lentement autour de la piste (La map devrait update en temps réel sur rviz)
-5. Une fois satisfait, faire `~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>`
+5. Une fois satisfait, faire
+```bash
+~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>
+```
 
 ## 2. Génération de racelines
 
