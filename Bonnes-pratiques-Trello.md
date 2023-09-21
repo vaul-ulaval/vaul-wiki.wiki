@@ -23,7 +23,7 @@
 ### Séance de travail infructueuse:
 Il se peut que certaines séances de travail ne donnent pas les résultats attendus. Si cela se produit:
    - **Interagissez** sur Trello.
-   - **Ajoutez** un bref commentaire sur la carte Trello et sur le canal de support.
+   - **Ajoutez** un bref commentaire sur la carte Trello et sur le [canal de support](https://teams.microsoft.com/l/message/19:1fc809990adf465dad0d38a5d08a45ac@thread.tacv2/1695329471079?groupId=f91a2ad6-a5ef-4e18-9b12-c1f6e06c60fb&parentMessageId=1695329471079&tenantId=56778bd5-6a3f-4bd3-a265-93163e4d5bfe).
    - **Liez** votre post de support sur Trello.
    - **Indiquez** tout problème ou incompréhension pour aider l'équipe à identifier les blocages ou manques.
 
