@@ -51,11 +51,16 @@ python gen-raceline.py --track-path /mnt/nas/maps/<map-name>.csv
 Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'. Sinon éditer l'image dans Gimp ou modifier le thresold en passant le paramètre `python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm --thresold 0.6`
 
 ### Étapes sur le bolide
-Effectuer ces étapes uniquement si on veut l'utiliser sur le robot
+Effectuer ces étapes uniquement si on veut utiliser la map sur le robot
 ```bash
-cd ~/f1tenth_ws/src/control/pure_pursuit/racelines/
-cp /mnt/nas/maps/<map-name>.raceline .
-sudo ln -s <map-name>.raceline current.raceline # Créé un lien pour que pure_pursuit utilise la map dans le futur
+# Créé un lien pour que pure_pursuit utilise la map dans le futur
+cp /mnt/nas/maps/<map-name>.raceline ~/f1tenth_ws/src/control/pure_pursuit/racelines/
+sudo ln -s <map-name>.raceline current.raceline 
+
+# Créé un lien pour que particle_filter utilise la map dans le futur
+```bash
+cd /mnt/nas/maps/<map-name>.yaml ~/f1tenth_ws/src/localization/particle_filter/maps/
+sudo ln -s <map-name>.yaml current.yaml
 ```
 
 ## 3. Tuning du pure_pursuit
