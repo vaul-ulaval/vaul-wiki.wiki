@@ -7,7 +7,7 @@
 > La méthode pour démarrer le bolide a changé récemment, le fichier `~/vaul-f1tenth/f1tenth_ws/startup.bash` est exécuté automatiquement par un service systemctl. Plus besoin de le démarrer à bras
 
 1. Ouvrir la manette avec le numéro correspondant au numéro du bolide
-2. Mettre la batterie dans le bolide
+2. Mettre la batterie dans le bolide (NE PAS OUBLIER LE BEEP BEEP)
 3. Se ssh sur le bolide (Voir pré-requis pour voir comment)
 4. Une fois connecté via SSH sur un bolide, afin de vérifier que tout est démarré, faire `sudo systemctl status -l f1tenth.service` (Valider qu'il n'y a pas de messages d'erreurs)
 5. Essayer de piloter le bolide (Voir les contrôles ci-bas)
