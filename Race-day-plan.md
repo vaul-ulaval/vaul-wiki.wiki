@@ -15,17 +15,15 @@ ros2 launch vaul_f1tenth_system mapping.launch.py
 ```
 
 ### Étapes sur votre poste:
-```bash
-export ROS_DOMAIN_ID=<numéro du domain id> # 8 pour le robot #1 et 9 pour le #2
-rviz2
-```
+1. Télécharger [FoxGlove Studio](https://foxglove.dev/download)
+2. Lancer FoxGlove
+3. Cliquer sur Open connection>Ros bridge et changer "localhost" pour l'adresse Ip du robot (Exemple pour le robot 2: "ws://192.168.102:8765")
+4. Cliquer sur le frame 3D
+5. Cliquer sur le petit oeil à côté du `/map` pour afficher la map
+6. Faire rouler le robot lentement autour de la piste (La map devrait update en temps réel sur rviz)
 
-### Étapes sur rviz
-1. Se placer sur le frame `map`
-2. Ajouter by topic `/map`
-3. Si rviz n'affiche pas la maps, arrêter et relancer la commande pour lancer la carto sur le robot
-4. Faire rouler le robot lentement autour de la piste (La map devrait update en temps réel sur rviz)
-5. Une fois satisfait, faire
+### Étape sur le bolide
+Une fois que la map est complète, retourner sur le terminal du bolide et faire
 ```bash
 ~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>
 ```
