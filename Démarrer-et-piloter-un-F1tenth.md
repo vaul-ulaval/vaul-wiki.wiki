@@ -13,6 +13,10 @@
 5. Une fois connecté via SSH sur un bolide, afin de vérifier que tout est démarré, faire `sudo systemctl status -l f1tenth.service` (Valider qu'il n'y a pas de messages d'erreurs)
 6. Essayer de piloter le bolide (Voir les contrôles ci-bas)
 
+## Troubleshooting
+
+1. Si jamais la manette ne fonctionne pas, faire `ls /dev/input`. Si vous ne voyez pas `by-id`, changez le dongle de la manette de port
+
 ## Contrôles avec la manette du F1tenth
 
 Pour contrôler le F1tenth, démarrer la mannette correspondante avec le # du F1tenth démarré.
