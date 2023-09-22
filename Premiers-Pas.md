@@ -50,6 +50,7 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 * Écouter les [[Séminaires de robotique mobile]];
 * Écouter les vidéos d'[introduction à ROS 2](https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt);
 * Installer la [[Machine virtuelle ROS 2]] du VAUL (Si le département logiciel vous intéresse);
+* Voir les [[Vidéos pertinentes]]
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
 Vous pouvez rejoindre l'outil de gestion de tâche Trello et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
