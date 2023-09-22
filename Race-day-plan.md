@@ -58,7 +58,6 @@ cp /mnt/nas/maps/<map-name>.raceline ~/f1tenth_ws/src/control/pure_pursuit/racel
 sudo ln -s <map-name>.raceline current.raceline 
 
 # Créé un lien pour que particle_filter utilise la map dans le futur
-```bash
 cd /mnt/nas/maps/<map-name>.yaml ~/f1tenth_ws/src/localization/particle_filter/maps/
 sudo ln -s <map-name>.yaml current.yaml
 ```
