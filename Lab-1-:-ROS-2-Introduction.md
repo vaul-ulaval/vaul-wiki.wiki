@@ -60,3 +60,6 @@ ros2 node info relay
 ```
 
 **VIII. Terminé**
+
+Labo adapté des labo de [f1tenth_labs_openrepo](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab1)
+Vous pouvez essayer de répondre [aux questions du lab](https://github.com/f1tenth/f1tenth_labs_openrepo/blob/main/f1tenth_lab1/SUBMISSION.md)
