@@ -1,3 +1,7 @@
+Introduction :
+
+Ce laboratoire est basé sur les travaux du projet [f1tenth_labs_openrepo](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab1). L'objectif principal est de s'immerger dans l'utilisation de ROS 2, mais directement sur une plateforme Ubuntu, sans avoir recours à Docker.
+
 ### **Lab 1 : ROS 2 introduction**
 **Objectifs d'apprentissage :**
 - Comprendre le workflow ROS 2
@@ -59,7 +63,6 @@ ros2 node info talker
 ros2 node info relay
 ```
 
-**VIII. Terminé**
+**VIII. Tester vos connaissances**
 
-Labo adapté des labo de [f1tenth_labs_openrepo](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab1)
-Vous pouvez essayer de répondre [aux questions du lab](https://github.com/f1tenth/f1tenth_labs_openrepo/blob/main/f1tenth_lab1/SUBMISSION.md)
+Après avoir terminé les étapes du laboratoire, veuillez consulter et répondre (sans soumettre) [aux questions fournies ici](https://github.com/f1tenth/f1tenth_labs_openrepo/blob/main/f1tenth_lab1/SUBMISSION.md). Ces questions sont conçues pour évaluer votre compréhension des sujets abordés dans ce laboratoire.
