@@ -38,4 +38,6 @@ Pour tester votre nœud, lancez la simulation et utilisez l'outil de réinitiali
 
 1. Vous pouvez mettre en œuvre ce nœud en C++ ou en Python. Un package [squelette est fourni](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab2/safety_node) que vous pouvez utiliser. Développez directement dans votre workspace de votre simulation.
 
-### VI. Tester sur le robot avec l'aide d'un membres du VAUL avec de l'expérience.
+### VI. Tester
+
+Demander à un membre plus expérimenté du VAUL pour tester votre solution sur le robot.
