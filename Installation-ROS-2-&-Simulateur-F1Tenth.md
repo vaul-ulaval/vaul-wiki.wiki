@@ -36,7 +36,8 @@ echo "source /opt/ros/foxy/setup.bash" >> ~/.bashrc
 ```bash
 ros2 run demo_nodes_cpp talker
 ```
-### Windows key - Search for : Ubuntu 20.04 - Open another session
+### Windows WSL2 User - Windows key - Search for : Ubuntu 20.04 - Open another session
+### Ubuntu or in the virtual machine - Open another terminal - crtl+alt+t
 ```bash
 ros2 run demo_nodes_py listener
 ```
