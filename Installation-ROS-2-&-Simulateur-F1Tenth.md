@@ -41,11 +41,7 @@ ros2 run demo_nodes_cpp talker
 ```bash
 ros2 run demo_nodes_py listener
 ```
-### Alternative via Terminal or Powershell for entrypoint
-```bash
-wsl -d Ubuntu-20.04
-ros2 run demo_nodes_py listener
-```
+
 You should see the talker saying that it’s Publishing messages and the listener saying I heard those messages. This verifies both the C++ and Python APIs are working properly. Hooray!
 
 ## [Installation of F1TENTH Gym environment](https://github.com/f1tenth/f1tenth_gym)
