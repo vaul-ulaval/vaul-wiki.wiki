@@ -4,7 +4,6 @@
 Introduction :
 
 Ce laboratoire est basé sur les travaux du projet [f1tenth_labs_openrepo](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab2).
----
 
 **I. Objectifs d'apprentissage**
 - Utilisation du message LaserScan dans ROS 2.
