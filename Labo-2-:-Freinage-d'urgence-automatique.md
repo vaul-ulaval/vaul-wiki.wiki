@@ -33,6 +33,8 @@ Pour tester votre nœud, lancez la simulation et utilisez l'outil de réinitiali
 - Odometry : `/ego_racecar/odom`
 - AckermannDriveStamped : `/drive`
 
-**V. Implentation **
+**V. Implentation**
 
 1. Vous pouvez mettre en œuvre ce nœud en C++ ou en Python. Un package [squelette est fourni](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab2/safety_node) que vous pouvez utiliser. Développez directement dans votre workspace de votre simulation.
+
+**VIII. Tester sur le robot avec l'aide d'un membres du VAUL avec de l'expérience**
