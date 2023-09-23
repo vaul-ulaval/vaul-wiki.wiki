@@ -1,6 +1,8 @@
 ### Introduction :
 
-Ce laboratoire est basé sur les travaux du projet [f1tenth_labs_openrepo](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab1). L'objectif principal est de s'immerger dans l'utilisation de ROS 2, mais directement sur une plateforme Ubuntu, sans avoir recours à Docker.
+Ce laboratoire est basé sur les travaux du projet [f1tenth_labs_openrepo](https://github.com/f1tenth/f1tenth_labs_openrepo/tree/main/f1tenth_lab1).
+
+L'objectif principal est de s'immerger dans l'utilisation de ROS 2, mais directement sur une plateforme Ubuntu, sans avoir recours à Docker.
 
 ### I. **Objectifs d'apprentissage :**
 - Comprendre le workflow ROS 2
