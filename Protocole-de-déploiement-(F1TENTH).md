@@ -34,7 +34,7 @@ Dans RViz, vous pouvez voir le point cloud en cliquant sur *Add* (en bas à gauc
 Avant de faire la carte, s'assurer que le bolide est démarré et qu'on peut le contrôler avec la manette.
 ### Étapes sur le bolide (dans le terminal SSH)
 ```bash
-ros2 launch vaul_f1tenth_system mapping.launch.py
+~/f1tenth_ws/scripts/mapping.bash
 ```
 
 ### Étapes sur votre poste:
@@ -44,7 +44,7 @@ ros2 launch vaul_f1tenth_system mapping.launch.py
 4. Valider que la carte est cohérente (vous pouvez faire plusieurs tours de pistes)
 
 ### Étape sur le bolide
-Une fois que la carte est complète, retourner sur le terminal SSH du bolide et faire
+Une fois que la carte est complète, retournez sur le terminal SSH du bolide et faire
 ```bash
 ~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>
 ```
