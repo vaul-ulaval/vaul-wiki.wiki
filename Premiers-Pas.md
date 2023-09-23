@@ -49,7 +49,10 @@ Le département [[Logiciel]] donne vie aux robots en intégrant différentes lib
 On vous suggère de vous renseigner sur la robotique mobile et sur le système d'exploitation robotique ROS. Ce sont les deux sujets principaux des activités du groupe. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
 * Écouter les [[Séminaires de robotique mobile]];
 * Écouter les vidéos d'[introduction à ROS 2](https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt);
-* Installer la [[Machine virtuelle ROS 2]] du VAUL (Si le département logiciel vous intéresse);
+* (Si le département logiciel vous intéresse);
+* * (AVANCÉ) Installer Ubuntu 20 sur votre ordinateur et ensuite [[Installation ROS 2 & Simulateur F1Tenth]];
+* * (INTERMÉDIAIRE) Dans Windows 10 ou 11, installer [[WSL2 sur Windows 10&11]] et ensuite [[Installation ROS 2 & Simulateur F1Tenth]]; 
+* * (DÉBUTANT) Installer la [[Machine virtuelle ROS 2]] du VAUL;
 * Voir les [[Vidéos pertinentes]]
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
