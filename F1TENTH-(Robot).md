@@ -4,6 +4,7 @@
 * [[Logiciel|Logiciel (F1TENTH)]]
     * [[Utilisation du réseau|Utilisation du réseau avec les F1tenth]]
     * [[Démarrer et piloter un F1tenth|Démarrer et piloter un F1tenth]]
+    * [[Odométrie du robot|Odométrie (F1TENTH)]]
 * [[Protocole de déploiement|Protocole de déploiement (F1TENTH)]]
 
 # Introduction
