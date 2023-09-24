@@ -40,6 +40,6 @@ joy_teleop_node:
 Ce paramètre ajuste l'angle maximal de rotation (steering angle) des roues tel que commandé par la manette. Mettre la valeur en radians mesurée précédemment. 
 
 
-## Centralle inertielle
+## Centrale inertielle
 
 Le VESC possède également une centrale inertielle (IMU) intégrée. Celle-ci permet de mesurer des accélérations linéaires et des vitesses angulaires. Pour l'instant, l'IMU n'est pas utilisée dans les estimations d'odométrie, mais il serait pertinent de combiner ses mesures avec l'odométrie du moteur dans le futur. 
