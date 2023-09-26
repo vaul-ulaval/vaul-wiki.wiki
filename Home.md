@@ -2,7 +2,7 @@
 
 Cet endroit regroupe toutes les connaissances acquises et documentées par les membres du club depuis sa création. Naviguez dans les onglets à droite pour trouver l'information recherchée ou faites une recherche directement dans la barre en haut à gauche.
 
-C'est une **base de données collective**. Il est donc primordial que chacun y ajoute ses connaissances et maintienne le wiki à jour. Lisez la section "[[Contribuer au Wiki]]" pour tout savoir sur la bonne façon de contribuer.
+C'est une **base de données collective et dynamique**. Il est donc primordial que chacun y ajoute ses connaissances et maintienne le wiki à jour. Lisez la section "[[Contribuer au Wiki]]" pour tout savoir sur la bonne façon de contribuer. N'hésitez pas à ajouter/modifier des pages si vous trouvez des informations erronées ou manquantes.
 
 Nouveau dans le club ? Consultez la page "[[Premiers pas]]" pour savoir par où commencer. 
 <br/>
