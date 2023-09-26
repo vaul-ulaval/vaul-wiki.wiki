@@ -3,7 +3,7 @@
 ## [[Premiers pas]]
 
 ## **[[F1TENTH|F1TENTH (Robot)]]**
-* **[[Protocole de déploiement (F1TENTH)|Protocole de déploiement (F1TENTH)]]**
+* **[[Protocole de déploiement|Protocole de déploiement (F1TENTH)]]**
 * **[[Configuration réseau|Utilisation du réseau avec les F1tenth]]**
 * **[[Démarrage rapide|Démarrer et piloter un F1tenth]]**
 * **[[Odométrie du robot|Odométrie (F1TENTH)]]**
