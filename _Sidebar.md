@@ -3,12 +3,15 @@
 ## [[Premiers pas]]
 
 ## **[[F1TENTH|F1TENTH (Robot)]]**
-* **[[WEASEL]]** 
-* **[[F1TENTH|F1TENTH (Robot)]]**
+* **[[Protocole de déploiement (F1TENTH)|Protocole de déploiement (F1TENTH)]]**
+* **[[Configuration réseau|Utilisation du réseau avec les F1tenth]]**
+* **[[Démarrage rapide|Démarrer et piloter un F1tenth]]**
+* **[[Odométrie du robot|Odométrie (F1TENTH)]]**
 
 ## * **[[WEASEL]]** 
-* **[[Mécanique|Mécanique (WEASEL)]]
-* **[[Mécanique|Mécanique (WEASEL)]]
+* **[[Mécanique|Mécanique (WEASEL)]]**
+* **[[Électronique|Électronique (WEASEL)]]**
+* **[[Logiciel|Logiciel (WEASEL)]]**
 
 ## **Départements**
 * **[[Logiciel]]**
