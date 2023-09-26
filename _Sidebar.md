@@ -8,7 +8,7 @@
 * **[[Démarrage rapide|Démarrer et piloter un F1tenth]]**
 * **[[Odométrie du robot|Odométrie (F1TENTH)]]**
 
-## * **[[WEASEL]]** 
+## **[[WEASEL]]** 
 * **[[Mécanique|Mécanique (WEASEL)]]**
 * **[[Électronique|Électronique (WEASEL)]]**
 * **[[Logiciel|Logiciel (WEASEL)]]**
