@@ -34,7 +34,7 @@
 * **[[Bonnes Pratiques Trello]]**
 * **[[Séminaires de robotique mobile]]**
 * **[[Vidéos pertinentes]]**
-* **[[Problèmes connus]**
+* **[[Problèmes connus]]**
 
 ## Tutoriels
 * **[[Contribuer au Wiki]]**
