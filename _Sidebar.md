@@ -7,6 +7,7 @@
 * **[[Configuration réseau|Utilisation du réseau avec les F1tenth]]**
 * **[[Démarrage rapide|Démarrer et piloter un F1tenth]]**
 * **[[Odométrie du robot|Odométrie (F1TENTH)]]**
+* **[[Mécanique du véhicule|Mécanique (F1TENTH)]]**
 
 ## **[[WEASEL]]** 
 * **[[Mécanique|Mécanique (WEASEL)]]**
