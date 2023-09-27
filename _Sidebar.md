@@ -21,34 +21,6 @@
 * **[[Gestion]]**
 
 
-<!-- COMMENTED Version for dropdown menu -->
-<!-- <details class="tab">
-<summary><b>[[WEASEL]]</summary>
-  <ul>
-    <li>[[Mécanique|Mécanique (WEASEL)]]</li>
-    <li>[[Électronique|Électronique (WEASEL)]]</li>
-    <ul>
-      <li>[[Alimentation bas niveau|Alimentation bas niveau (WEASEL)]]</li>
-      <li>[[Alimentation haut niveau|Alimentation haut niveau (WEASEL)]]</li>
-      <li>[[Systèmes de sécurité|Systèmes de sécurité (WEASEL)]]</li>
-      <li>[[Contrôle des moteurs|Contrôle des moteurs (WEASEL)]]</li>
-      <li>[[Ordinateurs embarqués|Contrôle des moteurs (WEASEL)]]</li>
-      <li>[[Capteurs|Capteurs (WEASEL)]]</li>
-      <li>[[Réseautage|Réseautage (WEASEL)]]</li>
-    </ul> 
-    <li>[[Logiciel|Logiciel (WEASEL)]]</li>
-  </ul>
-</details> 
-
-<details>
-<summary><b>[[F1TENTH]]</summary>
-  <ul>
-    <li>[[Mécanique|Mécanique (F1TENTH)]]</li>
-    <li>[[Électronique|Électronique (F1TENTH)]]</li>
-    <li>[[Logiciel|Logiciel (F1TENTH)]]</li>
-  </ul> 
-</details> -->
-
 ## [[Compétitions]]
 * **[[F1TENTH (Actuelle)|F1TENTH (Compétition)]]**
 * **[[ASC (Robot WEASEL)|ASC]]**
@@ -62,6 +34,7 @@
 * **[[Bonnes Pratiques Trello]]**
 * **[[Séminaires de robotique mobile]]**
 * **[[Vidéos pertinentes]]**
+* **[[Problèmes connus]**
 
 ## Tutoriels
 * **[[Contribuer au Wiki]]**
