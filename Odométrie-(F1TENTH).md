@@ -24,7 +24,11 @@ Ces paramètres sont utilisés pour convertir une commande ackermann (donc, spee
 
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/25142624/87fa73b9-10c4-414d-8302-814acda96e1b)
 
-La procédure consiste à aligner le robot avec les tuiles du plancher, puis à marquer le centre des roues arrière avec un morceau de tape. On fait faire un demi-tour au robot en mettant le joystick de steering au maximum. On marque à nouveau le centre des roues arrière avec un tape, puis on mesure la distance entre les 2 tapes (donc, le diamètre de rotation minimal du robot). À partir du modèle cinématique bicyclette, on peut calculer l'angle de steering maximal du robot avec la relation `angle = arctan(L / R)`, avec L = 32.4 cm, la distance entre les roues avant et arrière du robot et R = D/2, soit le diamètre mesuré divisé par 2. Le `steering_angle_to_servo_gain` est calculé en prenant l'intervalle réel de la plage du servomoteur de direction (0.4) divisé par l'angle maximal mesuré. On met la valeur négative pour respecter la convention de ROS. 
+La procédure consiste à aligner le robot avec les tuiles du plancher, puis à marquer le centre des roues arrière avec un morceau de tape. On fait faire un demi-tour au robot en mettant le joystick de steering au maximum. On marque à nouveau le centre des roues arrière avec un tape, puis on mesure la distance entre les 2 tapes (donc, le diamètre de rotation minimal du robot). À partir du modèle cinématique bicyclette, on peut calculer l'angle de steering maximal du robot avec la relation suivante : 
+
+```angle = -0.4 / arctan(L / R)```
+
+avec L = 32.4 cm, la distance entre les roues avant et arrière du robot et R = D/2, soit le diamètre mesuré divisé par 2. Le 0.4 vient de l'intervalle réel de la plage du servomoteur de direction (0.4) calculé préalablement. On met la valeur négative pour respecter la convention de ROS. 
 
   4. Ajuster le `speed_to_erpm_gain` en ouvrant RViz affichant l'odométrie (flèches rouges), puis en faisant tourner le robot d'un demi-tour. Mettez RViz en vue de dessus pour bien voir les déplacements. Ajuster le paramètre de sorte que le robot effectue bien un demi-tour dans RViz. Par la même occasion, vérifiez que le diamètre de rotation correspond bien à ce que vous aviez mesuré en (2). *Petit truc : les carrés de la grille de base dans RViz mesurent 1 mètre.*
 
