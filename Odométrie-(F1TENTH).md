@@ -14,11 +14,11 @@ Le moteur du F1TENTH possède des capteurs à effet hall intégrés, qui permett
     speed_to_erpm_offset: 0.0
 
 --> steering_angle_to_servo_gain: -0.909 # -0.909 for RENEGADE (#1) / -1.0 for BLITZ (#2)
---> steering_angle_to_servo_offset: 0.48  # 0.48 for RENEGADE (#1) / 0.505 for BLITZ (#2)
+    steering_angle_to_servo_offset: 0.5
 ```
 
 Ces paramètres sont utilisés pour convertir une commande ackermann (donc, speed en m/s et steering en rad) vers une commande reconnue par le VESC (speed en ERPM et steering entre 0 et 1). On a déterminé empiriquement que l'intervalle réel permettant de contrôler l'orientation des roues dans le VESC est de 0.1 à 0.9. Étapes de calibration à faire : 
-  1. Ajuster le `steering_angle_to_servo_offset` itérativement afin que le robot roule en ligne droite si aucune rotation n'est demandée. 
+  1. Avec le robot Ajuster mécaniquement l'angle de braquage des roues en laissant `steering_angle_to_servo_offset` à 0.5. 
   2. Ajuster le `steering_angle_to_servo_gain` en trouvant l'angle de rotation maximal du robot. Pour ce faire, on utilise un modèle bicyclette, tel que présenté ici : 
 
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/25142624/87fa73b9-10c4-414d-8302-814acda96e1b)
