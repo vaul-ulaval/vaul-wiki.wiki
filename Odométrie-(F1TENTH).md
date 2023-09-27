@@ -26,7 +26,7 @@ Ces paramètres sont utilisés pour convertir une commande ackermann (donc, spee
 
 La procédure consiste à aligner le robot avec les tuiles du plancher, puis à marquer le centre des roues arrière avec un morceau de tape. On fait faire un demi-tour au robot en mettant le joystick de steering au maximum. On marque à nouveau le centre des roues arrière avec un tape, puis on mesure la distance entre les 2 tapes (donc, le diamètre de rotation minimal du robot). À partir du modèle cinématique bicyclette, on peut calculer l'angle de steering maximal du robot avec la relation suivante : 
 
-```angle = -0.4 / arctan(L / R)```
+```steering_angle_to_servo_gain = -0.4 / arctan(L / R)```
 
 avec L = 32.4 cm, la distance entre les roues avant et arrière du robot et R = D/2, soit le diamètre mesuré divisé par 2. Le 0.4 vient de l'intervalle réel de la plage du servomoteur de direction (0.4) calculé préalablement. On met la valeur négative pour respecter la convention de ROS. 
 
