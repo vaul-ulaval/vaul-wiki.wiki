@@ -78,7 +78,7 @@ sudo ln -s <map-name>.raceline current.raceline
 
 
 # Créé un lien pour que particle_filter utilise la map dans le futur
-cd /mnt/nas/maps/<map-name>.yaml ~/f1tenth_ws/src/main/vaul_f1tenth_system/maps/
+cp /mnt/nas/maps/<map-name>.yaml ~/f1tenth_ws/src/main/vaul_f1tenth_system/maps/
 sudo ln -s <map-name>.yaml current.yaml
 ```
 
