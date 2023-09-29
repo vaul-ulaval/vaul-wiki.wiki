@@ -72,15 +72,10 @@ Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'
 ### Étapes sur le bolide
 Effectuer ces étapes uniquement si on veut utiliser la map sur le robot
 ```bash
-# Créé un lien pour que pure_pursuit utilise la map dans le futur
-cp /mnt/nas/maps/<map-name>.raceline ~/f1tenth_ws/src/main/vaul_f1tenth_system/racelines/
-sudo ln -s <map-name>.raceline current.raceline 
-
-
-# Créé un lien pour que particle_filter utilise la map dans le futur
-cp /mnt/nas/maps/<map-name>.yaml ~/f1tenth_ws/src/main/vaul_f1tenth_system/maps/
-sudo ln -s <map-name>.yaml current.yaml
+~/f1tenth_ws/scripts/copy_map.bash
 ```
 
 ## 4. RACE ! 
-TODO
+```bash
+~/f1tenth_ws/scripts/race_mode.bash
+```
