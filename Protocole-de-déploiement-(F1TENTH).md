@@ -78,5 +78,6 @@ Le script demande le nom de la carte à utiliser (**la carte originale, non-_gim
 
 ## 4. RACE ! 
 ```bash
-~/f1tenth_ws/scripts/race_mode.bash
+~/f1tenth_ws/scripts/race_mode.bash <velocity_percentage>
 ```
+Le paramètre `velocity_percentage` est optionnel, mais permet de changer directement la pourcentage de vitesse du robot en pure pursuit.
