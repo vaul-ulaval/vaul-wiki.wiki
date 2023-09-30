@@ -74,6 +74,7 @@ Effectuer ces étapes uniquement si on veut utiliser la map sur le robot
 ```bash
 ~/f1tenth_ws/scripts/copy_map.bash
 ```
+Le script demande le nom de la carte à utiliser (**la carte originale, non-_gimpée_**) sans extension, puis le nom de la raceline à utiliser, sans extension. Ces fichiers doivent être dans le NAS. 
 
 ## 4. RACE ! 
 ```bash
