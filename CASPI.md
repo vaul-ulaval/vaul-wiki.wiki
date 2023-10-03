@@ -126,13 +126,13 @@ Tout comme la compétition américaine de Chasse-Neige Autonome (ASC), la compé
 <br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_bd1.png" /><br/>
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_bd2.png" /><br/>
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_dataset1.png" /><br/>
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_dataset2.png" /><br/>
   Figure: Model YoloV3 & Base de données COCO et Cônes de signalisation
 </p><br/>
 
 <p align="center">
-  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_bd3.png" />
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/CASPI/caspi_perception_detection_camera_dataset3.png" />
   Figure: Model ResNet34 & Jeu de données de panneaux allemands (GTRSB) et de panneaux de signalisation Québecois
 </p><br/>
 
