@@ -16,9 +16,9 @@ Une fois que c'est fait, suivez l'un des guides suivants :
   - MacOS : [How to Install and Dual Boot Linux on Your Mac](https://www.makeuseof.com/tag/install-linux-macbook-pro/)
 
 
-## Option 2 : WSL2 (Windows 10/11 seulement)
+## Option 2 : WSL2 (Intermédiaire - Windows 10/11 seulement)
 
-Windows Subsystem for Linux (WSL) est un environnement Linux intégré à Windows, ce qui permet aux deux systèmes d'exploitation de cohabiter et évite de devoir constamment redémarrer pour changer entre Windows et Linux. L'installation est très simple : 
+Windows Subsystem for Linux (WSL) est un environnement Linux intégré à Windows, ce qui permet aux deux systèmes d'exploitation de cohabiter et évite de devoir constamment redémarrer pour changer entre Windows et Linux. Étapes à suivre : 
 
   1. Faire toutes les mises à jour dans Windows Update.
   2. Activer la fonctionnalité WSL : 
@@ -32,7 +32,7 @@ En cas d'erreur suite à l'installation de WSL2, veuillez vous référer à la [
 Des ressources supplémentaires de configuration sont disponibles [ici](https://learn.microsoft.com/en-us/windows/wsl/setup/environment?source=recommendations).
 
 
-## Option 3 : Machine virtuelle 
+## Option 3 : Machine virtuelle (Débutant)
 
 Une machine virtuelle Ubuntu 20.04 est aussi disponible dans le sharepoint en suivant [ce lien](https://ulavaldti.sharepoint.com/:u:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Logiciel/Machine%20Virtuelle%20ROS/Ubuntu%2020.04.zip?csf=1&web=1&e=EjW0Q5). Pour l'utiliser, vous devez installer VMWare : 
   - Sur Windows -> [VMWare Workstation Player](https://www.vmware.com/ca/products/workstation-player.html)
@@ -47,6 +47,7 @@ Au premier démarrage de la machine virtuelle, **VMware** vous demande si vous a
 * Le mot de passe est `vaul`
 
 Voilà! Votre machine virtuelle est maintenant prête à être utlisée! 🎉
+
 
 ## Option 4 : Docker 
 
