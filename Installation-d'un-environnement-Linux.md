@@ -34,4 +34,21 @@ Des ressources supplémentaires de configuration sont disponibles [ici](https://
 
 ## Option 3 : Machine virtuelle 
 
-Une machine virtuelle Ubuntu 20.04 est aussi disponible
+Une machine virtuelle Ubuntu 20.04 est aussi disponible dans le sharepoint en suivant [ce lien](https://ulavaldti.sharepoint.com/:u:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Logiciel/Machine%20Virtuelle%20ROS/Ubuntu%2020.04.zip?csf=1&web=1&e=EjW0Q5). Pour l'utiliser, vous devez installer VMWare : 
+  - Sur Windows -> [VMWare Workstation Player](https://www.vmware.com/ca/products/workstation-player.html)
+  - Sur Max -> [VMWare Fusion Player](https://customerconnect.vmware.com/en/evalcenter?p=fusion-player-personal-13)
+  > Note : Vous devrez cependant vous [créer un compte](https://customerconnect.vmware.com/account-registration) avant de pouvoir procéder au téléchargement.
+
+Une fois que vous avez téléchargé et décompressé la machine virtuelle et que **VMware** est installé, il suffit de cliquer sur `Open a Virtual Machine` dans **VMware** et de choisir le fichier `Ubuntu_20.04.vmx` qui se trouve dans le dossier `Ubuntu 20.04`. Avant de lancer la machine virtuelle, modifiez le nombre de processeurs et la quantité de mémoire vive que vous souhaitez donner à votre machine virtuelle en cliquant sur `Edit virtual machine settings`. En fonction des ressources disponibles sur votre machine hôte, donnez la moitié du nombre de processeurs et de la mémoire vive de celle-ci.
+
+Au premier démarrage de la machine virtuelle, **VMware** vous demande si vous avez `déplacée (I moved it)` ou `copiée (I copied it)` celle-ci, veuillez choisir l'option `I copied it`.
+
+* Le nom d'utilisateur est `VAUL`
+* Le mot de passe est `vaul`
+
+Voilà! Votre machine virtuelle est maintenant prête à être utlisée! 🎉
+
+## Option 4 : Docker 
+
+** TODO **
+
