@@ -51,7 +51,7 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 * Écouter les vidéos d'[introduction à ROS 2](https://www.youtube.com/playlist?list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt);
 * (Si le département logiciel vous intéresse);
 * * (AVANCÉ) Installer Ubuntu 20 sur votre ordinateur et ensuite [[Installation ROS 2 & Simulateur F1Tenth]];
-* * (INTERMÉDIAIRE) Dans Windows 10 ou 11, installer [[WSL2 sur Windows 10&11]] et ensuite [[Installation ROS 2 & Simulateur F1Tenth]]; 
+* * (INTERMÉDIAIRE) Dans Windows 10 ou 11, suivre [[Installation d'un environnement Linux]] et ensuite [[Installation ROS 2 & Simulateur F1Tenth]]; 
 * * (DÉBUTANT) Installer la [[Machine virtuelle ROS 2]] du VAUL;
 * Voir les [[Vidéos pertinentes]]
 
