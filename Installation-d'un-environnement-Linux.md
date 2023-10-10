@@ -2,7 +2,7 @@
 
 Les outils utilisés sur les robots, notamment le Robot Operating System (ROS) et le simulateur F1TENTH, sont basés sur le système d'exploitation Linux. Afin de garantir le fonctionnement de ces outils sur votre machine, veuillez suivre les instructions suivantes afin d'installer Linux sur votre ordinateur. Pour une brève introduction, voici une [courte vidéo](https://youtu.be/zA3vmx0GaO8) décrivant ce qu'est Linux.
 
-On vous offre différentes options d'installations, vous choisirez votre préféré en fonction de votre ordinateur. L'option 1 est la plus fiable si vous avez **au moins 60-80 GB** d'espace libre sur votre disque dur et êtes prêt à tenter l'expérience Linux à fond. L'option 2 est la plus simple si vous êtes sur Windows et préférez y rester. 
+On vous offre différentes options d'installations, vous choisirez votre préféré en fonction de votre ordinateur. L'option 1 est la plus fiable si vous avez **au moins 60-80 GB** d'espace libre sur votre disque dur et êtes prêt à tenter l'expérience Linux à fond. L'option 2 est pratique si vous êtes sur Windows et préférez y rester. L'option 3 est la plus simple, mais demande beaucoup de ressources à l'ordinateur. 
 
 ## Option 1 : Dual Boot (Avancé)
 
@@ -26,30 +26,12 @@ Windows Subsystem for Linux (WSL) est un environnement Linux intégré à Window
     - Cocher 'Sous-système Windows pour Linux' et 'Virtual Machine Platform'
     - Redémarrer l'ordinateur
   3. Ouvrir le Microsoft Store, chercher 'WSL' et installer 'Windows Subsystem for Linux' et 'Ubuntu 20.04'.
-  4. Démarrer le programme Ubuntu 20.04.
+  4. Démarrer le programme Ubuntu 20.04 et choisir un nom d'utilisateur et mot de passe.
 
-En cas d'erreur suite à l'installation de WSL2, veuillez vous référer à la [page suivante](https://learn.microsoft.com/fr-fr/windows/wsl/troubleshooting).
+En cas d'erreur suite à l'installation de WSL2, veuillez vous référer à la [page suivante](https://learn.microsoft.com/fr-fr/windows/wsl/troubleshooting). 
+Des ressources supplémentaires de configuration sont disponibles [ici](https://learn.microsoft.com/en-us/windows/wsl/setup/environment?source=recommendations).
 
-## Configuration
 
-### Step 1: Configure Ubuntu
+## Option 3 : Machine virtuelle 
 
-1. Open the Ubuntu app and wait for the initial setup to complete.
-2. Create a username and password (this does not need to match your Windows user credentials).
-
-### Step 2: Update Ubuntu
-
-1. Run the following commands to update your system:
-
-```bash
-sudo apt update
-sudo apt full-upgrade
-```
-
-## Good to know 
-
-[Set up VSCODE](https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode)
-
-[Set up Git](https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-git)
-
-Don't forget to read the other [additional information on WSL development environment](https://learn.microsoft.com/en-us/windows/wsl/setup/environment?source=recommendations). The link is here for your be able to configure your personnal preference and to learn the basic of linux environment in a windows user POV approch.
+Une machine virtuelle Ubuntu 20.04 est aussi disponible
