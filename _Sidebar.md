@@ -38,7 +38,6 @@
 
 ## Tutoriels
 * **[[Contribuer au Wiki]]**
-* **[[Machine virtuelle ROS 2]]**
 * **[[Installation d'un environnement Linux]]**
 * **[[Installation ROS 2 & Simulateur F1Tenth]]**
 * **[[Modifier le site web]]**
