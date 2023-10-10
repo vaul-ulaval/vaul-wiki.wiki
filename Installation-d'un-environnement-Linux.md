@@ -23,7 +23,7 @@ Windows Subsystem for Linux (WSL) est un environnement Linux intégré à Window
   1. Faire toutes les mises à jour dans Windows Update.
   2. Activer la fonctionnalité WSL : 
     - Ouvrir Panneau de configuration > Programmes > Activer ou désactiver des fonctionnalités Windows
-    - Cocher 'Sous-système Windows pour Linux'
+    - Cocher 'Sous-système Windows pour Linux' et 'Virtual Machine Platform'
     - Redémarrer l'ordinateur
   3. Ouvrir le Microsoft Store, chercher 'WSL' et installer 'Windows Subsystem for Linux' et 'Ubuntu 20.04'.
   4. Démarrer le programme Ubuntu 20.04.
