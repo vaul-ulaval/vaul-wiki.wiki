@@ -39,7 +39,7 @@
 ## Tutoriels
 * **[[Contribuer au Wiki]]**
 * **[[Machine virtuelle ROS 2]]**
-* **[[WSL2 sur Windows 10&11]]**
+* **[[Installation d'un environnement Linux]]**
 * **[[Installation ROS 2 & Simulateur F1Tenth]]**
 * **[[Modifier le site web]]**
 * **[[Installation Manette Logitech avec Jetson]]**
