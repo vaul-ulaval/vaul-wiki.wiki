@@ -19,7 +19,7 @@ L'ajustement mécanique est très important pour garantir la stabilité et la te
 
 Todo : Ajouter le lien vers le CAD
 
-## Spécifications mécanique générales
+## Spécifications mécaniques générales
 
 * Masse : 8,5 lbs (3,86 kg)
 * Longueur : 0,54 m
@@ -32,12 +32,12 @@ Todo : Ajouter le lien vers le CAD
 * Batterie : Lithium Phosphate 5 000 mAh 50C
 * Torque = 2,06 Nm
 * Coefficient de frottement µs : 
-
-  | µs  | Surface         |
-  |-----|-----------------|
-  | 0.57| Bois            |
-  | 0.52| Ciment          |
-  | 0.59| IROS event floor|
+  
+| µs  | Surface         |
+|-----|-----------------|
+| 0.57| Bois            |
+| 0.52| Ciment          |
+| 0.59| IROS event floor|
 
 Todo : Spring and shocks specs
 
