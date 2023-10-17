@@ -12,7 +12,8 @@ L'ajustement mécanique est très important pour garantir la stabilité et la te
 - [Traxxas RC Suspension Tuning Guide: Part 4 Sway Bars and Tuning Tips](https://traxxas.com/news/suspension-tuning-guide-part4)
 
 ## CAD du véhicule
-![image](https://github.com/vaul-ulaval/vaul-wiki/assets/147538386/b8505675-878e-4430-ad3c-1b202a1fb565)
+![image](https://github.com/vaul-ulaval/vaul-wiki/assets/147538386/9794dadf-358b-4b36-88ca-cbc818a544e7)
+
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/147538386/365781c0-b00c-4aa4-803e-94ba2bbf23aa)
 
 
