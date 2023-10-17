@@ -21,32 +21,23 @@ Todo : Ajouter le lien vers le CAD
 
 ## Spécifications mécanique générales
 
-Masse : 8,5 lbs (3,86 kg)
+* Masse : 8,5 lbs (3,86 kg)
+* Longueur : 0,54 m
+* Largeur : 0,29 
+* Hauteur : 0,32 m
+* Vitesse de pointe : 55,8 km/h (15,5 m/s)
+* Pneus avants : Contact Rally 103 mm (35 shore)
+* Pneus arrières : Contact Rally 103 mm (25 shore) 
+* Moteur : EZRUN 3652 SD G3 Motor (3300 KV) 
+* Batterie : Lithium Phosphate 5 000 mAh 50C
+* Torque = 2,06 Nm
+* Coefficient de frottement µs : 
 
-Longueur : 0,54 m
-
-Largeur : 0,29 m
-
-Hauteur : 0,32 m
-
-Vitesse de pointe : 55,8 km/h (15,5 m/s)
-
-Pneus avants : Contact Rally 103 mm (35 shore)
-
-Pneus arrières : Contact Rally 103 mm (25 shore) 
-
-Moteur : EZRUN 3652 SD G3 Motor (3300 KV) 
-
-Batterie : Lithium Phosphate 5 000 mAh 50C
-
-Torque = 2,06 Nm
-
-Coefficient de frottement µs 
-| µs  | Surface         |
-|-----|-----------------|
-| 0.57| Bois            |
-| 0.52| Ciment          |
-| 0.59| IROS event floor|
+  | µs  | Surface         |
+  |-----|-----------------|
+  | 0.57| Bois            |
+  | 0.52| Ciment          |
+  | 0.59| IROS event floor|
 
 Todo : Spring and shocks specs
 
