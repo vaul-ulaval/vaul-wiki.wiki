@@ -17,7 +17,7 @@ L'ajustement mécanique est très important pour garantir la stabilité et la te
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/147538386/365781c0-b00c-4aa4-803e-94ba2bbf23aa)
 
 
-Todo : Ajouter le lien vers le CAD
+[Lien pour le CAD](https://ulavaldti.sharepoint.com/:u:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/M%C3%A9canique/Racecar/F1th%20octobre%202023.zip?csf=1&web=1&e=mGOhwd)
 
 ## Spécifications mécaniques générales
 
