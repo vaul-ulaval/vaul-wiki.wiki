@@ -2,7 +2,7 @@ Cette page guide un nouveau membre (ou un membre actif qui veut se rafraîchir l
 
 ## 0. Rejoindre le GitHub
 
-Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wiki/wiki/Techniques) en lui fournissant ton ID GitHub, pour accéder et modifier le wiki.
+Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wiki/wiki/Techniques) en lui fournissant ton `username` GitHub pour accéder et modifier le wiki.
 
 ## 1. Plateformes utilisées
 
@@ -15,7 +15,7 @@ Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wi
 * [LinkedIn](https://www.linkedin.com/company/vaul/mycompany/)
 
 ### Communication interne
-**Rejoindre le groupe teams** est primordial. C'est à cet endroit que toutes les nouvelles et les communications se déroulent. On vous propose un guide des [[Bonnes Pratiques Teams]] pour bien utiliser l'outil.
+**Rejoindre le groupe Teams** est primordial. C'est à cet endroit que toutes les nouvelles et les communications se déroulent. On vous propose un guide des [[Bonnes Pratiques Teams]] pour bien utiliser l'outil.
 * [Teams](https://teams.microsoft.com/l/team/19%3a67c70bbfde604e6a834aff1fad56ec09%40thread.tacv2/conversations?groupId=f91a2ad6-a5ef-4e18-9b12-c1f6e06c60fb&tenantId=56778bd5-6a3f-4bd3-a265-93163e4d5bfe)
 
 ### Gestion de tâches
