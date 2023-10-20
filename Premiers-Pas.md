@@ -16,12 +16,12 @@ Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wi
 
 ### Communication interne
 **Rejoindre le groupe Teams** est primordial. C'est à cet endroit que toutes les nouvelles et les communications se déroulent. On vous propose un guide des [[Bonnes Pratiques Teams]] pour bien utiliser l'outil.
-* [Teams](https://teams.microsoft.com/l/team/19%3a67c70bbfde604e6a834aff1fad56ec09%40thread.tacv2/conversations?groupId=f91a2ad6-a5ef-4e18-9b12-c1f6e06c60fb&tenantId=56778bd5-6a3f-4bd3-a265-93163e4d5bfe)
+* [Rejoindre Teams](https://teams.microsoft.com/l/team/19%3a67c70bbfde604e6a834aff1fad56ec09%40thread.tacv2/conversations?groupId=f91a2ad6-a5ef-4e18-9b12-c1f6e06c60fb&tenantId=56778bd5-6a3f-4bd3-a265-93163e4d5bfe)
 
 ### Gestion de tâches
 **Rejoindre l'outil de gestion de tâches** permet de se voir assigner ses premières tâches ou de suivre l'avancement des différents projets. La plateforme Trello est dédiée à la gestion des tâches du groupe dans son ensemble.
 * [[Bonnes Pratiques Trello]]
-* [Trello](https://trello.com/invite/vaul3/27ee1f2b86be69bbbce3659440dee84c)
+* [Rejoindre Trello](https://trello.com/invite/vaul3/27ee1f2b86be69bbbce3659440dee84c)
 
 ## 2. Gestion et administration
 La structure de [[Gestion]] du groupe permet, un peu à l'image d'une entreprise, d'établir et de diviser les tâches nécessaires à son fonctionnement.
