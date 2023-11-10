@@ -95,7 +95,7 @@ rosdep
 rosdep init
 rosdep update --include-eol-distros
 cd $HOME/sim_ws
-rosdep install -i --from-path src --rosdistro foxy -y
+rosdep install -i --from-path src --rosdistro foxy -y -r
 ```
 ### Step 5: Build the Workspace
 ```bash
