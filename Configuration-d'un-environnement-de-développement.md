@@ -62,14 +62,12 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 
 ### Création d'un workspace de développement
 
-Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/athackst/vscode_ros2_workspace) et en suivant les instructions de la section *`How to use this template`*:
+Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy) et en suivant les instructions à partir de la section *`How to use this template`*:
 
->  ***Attention*** :warning:  
-> Il est important de cochez la case *`Include all branches`* à l'étape de création du répertoire.  
-> Nous vous suggérons également de nommez votre répertoire `f1tenth_dev_ws` et de le rendre `Private`.  
-> Arrêtez-vous à l'étape *`Open it in vscode`*, puis revenez ensuite ici.
+>  ***Attention***  
+> Nous vous suggérons également de nommez votre répertoire `f1tenth_dev_ws` et de le rendre `Private`.
 
-Après avoir cloné votre répertoire et avant de l'ouvrir dans *`vscode`*, changez la branche de celui-ci pour *`foxy`* ou *`foxy-nvidia`* dépendamment si votre machine possède ou non un GPU *`nvidia`*.
+<!-- Après avoir cloné votre répertoire et avant de l'ouvrir dans *`vscode`*, changez la branche de celui-ci pour *`foxy`* ou *`foxy-nvidia`* dépendamment si votre machine possède ou non un GPU *`nvidia`*.
 
 > ***Note***  
 > Même si votre machine possède un GPU *`nvidia`*, il n'est pas obligatoire d'utiliser la branche *`foxy-nvidia`*.
@@ -175,12 +173,11 @@ RUN echo "if [ -f /opt/ros/${ROS_DISTRO}/setup.bash ]; then source /opt/ros/${RO
 	},
 	"postCreateCommand": "rosdep install --rosdistro ${ROS_DISTRO} --from-paths src --ignore-src -qy"
 }
-```
+``` -->
 
 ### Utilisation du workspace de développement
 
-Vous pouvez maintenant ouvrir votre workspace avec *`vscode`*.
-Pour ce faire, suivez les instructions [suivantes](https://github.com/athackst/vscode_ros2_workspace/tree/foxy#open-it-in-vscode)
+Voilà! Vous pouvez maintenant prêt à développer dans votre nouvel environnement ROS! :tada:
 
 > ***Note***  
 > Si vous avez des problèmes, vous pouvez consulter les sections [FAQ](https://github.com/athackst/vscode_ros2_workspace/tree/foxy#faq) et [Error handling for GPU acceleration](https://github.com/athackst/vscode_ros2_workspace/tree/foxy-nvidia#error-handling-for-gpu-acceleration) pour vous dépanner.
@@ -295,15 +292,16 @@ RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc \
 
 ### Pour en savoir plus...
 
-- https://containers.dev/
-- https://containers.dev/implementors/spec/
-- https://containers.dev/features
-- https://containers.dev/templates
-- https://code.visualstudio.com/docs/devcontainers/containers
-- https://code.visualstudio.com/docs/devcontainers/tutorial
-- https://code.visualstudio.com/docs/devcontainers/create-dev-container
+- https://dev.to/koheikawata/devcontainer-for-ros2-project-31ng
+- https://docs.ros.org/en/foxy/How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container.html
 - https://www.allisonthackston.com/articles/vscode-docker-ros2
 - https://github.com/athackst/vscode_ros2_workspace
 - https://github.com/athackst/dockerfiles
+- https://code.visualstudio.com/docs/devcontainers/containers
+- https://code.visualstudio.com/docs/devcontainers/tutorial
+- https://code.visualstudio.com/docs/devcontainers/create-dev-container
+- https://containers.dev/implementors/spec/
+- https://containers.dev/features
+- https://containers.dev/templates
 
 https://github.com/vaul-ulaval/vaul-wiki.wiki.git
