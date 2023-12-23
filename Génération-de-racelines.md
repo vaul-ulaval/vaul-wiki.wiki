@@ -5,7 +5,7 @@ Il y a beaucoup de paramètres avec lesquels on peut jouer pour générer une ra
 ## Stepsize options
 Ces options seront toujours à changer en fonction de la piste puisqu'ils servent à fine-tuner l'interpolation afin d'avoir des splines qui représente le plus possible la piste sans trop que l'optimisation soit longue. Il faut tuner ces paramètres avant de tuner quoi que ce soit d'autres.
 
-`stepsize_prep (m)`: C'est pour l'interpolation linéaire qui est réalisé **avant** l'optimisation. Parmi tous les points qu'on passe en entré, les points seront interpolés linéairement à chaque stepsize_prep. Plus c'est bas, plus c'est précis (Et lent!).
+`stepsize_prep (m)`: C'est pour l'interpolation linéaire qui est réalisé **avant** l'optimisation. Parmi tous les points qu'on passe en entrée, les points seront interpolés linéairement à chaque stepsize_prep. Plus c'est bas, plus c'est précis (Et lent!).
 
 `stepsize_reg (m)`: C'est pour l'interpolation de splines qui est réalisé **pendant** l'optimisation. C'est ce paramètre qui a le plus d'impact sur le temps que ca prend à optimiser. Plus c'est bas, plus c'est précis (Et lent!).
 
