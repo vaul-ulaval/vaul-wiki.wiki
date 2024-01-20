@@ -62,7 +62,7 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 
 ### 2.4 Création d'un workspace de développement
 
-Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy) et en suivant les instructions à partir de la section *`How to use this template`*:
+Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy) et en suivant les instructions à partir de la section [How to use this template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy#how-to-use-this-template):
 
 >  ***Attention***  
 > Nous vous suggérons également de nommez votre répertoire `f1tenth_dev_ws` et de le rendre `Private`.
