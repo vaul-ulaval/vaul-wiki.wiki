@@ -32,14 +32,14 @@ Voici les étapes à suivre:
 
 Cette étape  va vous permettre d'avoir un environnement de développement complet dans un conteneur *`Docker`* à même *`vscode`*.
 
-### Installation de Visual Studio Code (vscode)
+### 2.1 Installation de Visual Studio Code (vscode)
 
 La première étape consiste à installer *`vscode`* sur votre machine.
 Pour ce faire, suivez le lien suivant et installer la version qui correspond à votre système.
 
 https://code.visualstudio.com/#alt-downloads
 
-### Installation de Docker
+### 2.2 Installation de Docker
 
 La deuxième étape consiste à installer *`Docker`* sur votre machine.
 Pour ce faire, utilisez le lien correspondant à votre système.
@@ -53,14 +53,14 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 > Assurez-vous d'avoir les exigences système avant l'installation.
 
 
-### Installation des extensions dans *`vscode`*
+### 2.3 Installation des extensions dans *`vscode`*
 
 À partir de l'onglet *`Extensions`* de *`vscode`*, installez les extensions suivantes:
 
 - *`Docker`*
 - *`Dev Containers`*
 
-### Création d'un workspace de développement
+### 2.4 Création d'un workspace de développement
 
 Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy) et en suivant les instructions à partir de la section *`How to use this template`*:
 
@@ -175,7 +175,7 @@ RUN echo "if [ -f /opt/ros/${ROS_DISTRO}/setup.bash ]; then source /opt/ros/${RO
 }
 ``` -->
 
-### Utilisation du workspace de développement
+### 2.5 Utilisation du workspace de développement
 
 Voilà! Vous pouvez maintenant prêt à développer dans votre nouvel environnement ROS! :tada:
 
