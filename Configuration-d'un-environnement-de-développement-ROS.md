@@ -177,7 +177,7 @@ RUN echo "if [ -f /opt/ros/${ROS_DISTRO}/setup.bash ]; then source /opt/ros/${RO
 
 ### 2.5 Utilisation du workspace de développement
 
-Voilà! Vous pouvez maintenant prêt à développer dans votre nouvel environnement ROS! :tada:
+Voilà! Vous êtes maintenant prêt à développer dans votre nouvel environnement ROS! :tada:
 
 > ***Note***  
 > Si vous avez des problèmes, vous pouvez consulter les sections [FAQ](https://github.com/athackst/vscode_ros2_workspace/tree/foxy#faq) et [Error handling for GPU acceleration](https://github.com/athackst/vscode_ros2_workspace/tree/foxy-nvidia#error-handling-for-gpu-acceleration) pour vous dépanner.
