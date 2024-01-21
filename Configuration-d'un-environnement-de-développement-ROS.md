@@ -303,5 +303,3 @@ RUN echo "source /opt/ros/${ROS_DISTRO}/setup.bash" >> ~/.bashrc \
 - https://containers.dev/implementors/spec/
 - https://containers.dev/features
 - https://containers.dev/templates
-
-https://github.com/vaul-ulaval/vaul-wiki.wiki.git
