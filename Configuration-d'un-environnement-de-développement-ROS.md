@@ -24,7 +24,7 @@ Voici les étapes à suivre:
 	- Chercher `Terminal` et installer `Windows Terminal`
 1. Démarrer `Ubuntu 20.04` et choisir un nom d'utilisateur et un mot de passe
 
-> **Note**  
+> :spiral_notepad: **Note**  
 > En cas d'erreur suite à l'installation de WSL2, veuillez vous référer à la [page suivante](https://learn.microsoft.com/fr-fr/windows/wsl/troubleshooting).  
 > Des ressources supplémentaires de configuration sont également disponibles [ici](https://learn.microsoft.com/en-us/windows/wsl/setup/environment?source=recommendations).
 
@@ -49,7 +49,7 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 - [Install Docker Desktop on Mac](https://docs.docker.com/desktop/install/mac-install/)
 - [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
 
-> **Note**  
+> :spiral_notepad: **Note**  
 > Assurez-vous d'avoir les exigences système avant l'installation.
 
 
@@ -64,12 +64,12 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 
 Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy) et en suivant les instructions à partir de la section [How to use this template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy#how-to-use-this-template):
 
->  ***Attention***  
+> :warning: ***Attention***  
 > Nous vous suggérons également de nommez votre répertoire `f1tenth_dev_ws` et de le rendre `Private`.
 
 <!-- Après avoir cloné votre répertoire et avant de l'ouvrir dans *`vscode`*, changez la branche de celui-ci pour *`foxy`* ou *`foxy-nvidia`* dépendamment si votre machine possède ou non un GPU *`nvidia`*.
 
-> ***Note***  
+> :spiral_notepad: ***Note***  
 > Même si votre machine possède un GPU *`nvidia`*, il n'est pas obligatoire d'utiliser la branche *`foxy-nvidia`*.
 
 Vous allez ensuite apporter certaines modifications aux deux fichiers qui se trouvent dans le dossier `.devcontainer`:
@@ -179,7 +179,7 @@ RUN echo "if [ -f /opt/ros/${ROS_DISTRO}/setup.bash ]; then source /opt/ros/${RO
 
 Voilà! Vous êtes maintenant prêt à développer dans votre nouvel environnement ROS! :tada:
 
-> ***Note***  
+> :spiral_notepad: ***Note***  
 > Si vous avez des problèmes, vous pouvez consulter les sections [FAQ](https://github.com/athackst/vscode_ros2_workspace/tree/foxy#faq) et [Error handling for GPU acceleration](https://github.com/athackst/vscode_ros2_workspace/tree/foxy-nvidia#error-handling-for-gpu-acceleration) pour vous dépanner.
 
 <!-- `devcontainer.json`
