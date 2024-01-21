@@ -25,8 +25,8 @@ Voici les étapes à suivre:
 1. Démarrer `Ubuntu 20.04` et choisir un nom d'utilisateur et un mot de passe
 
 > :spiral_notepad: **Note**  
-> En cas d'erreur suite à l'installation de WSL2, veuillez vous référer à la [page suivante](https://learn.microsoft.com/fr-fr/windows/wsl/troubleshooting).  
-> Des ressources supplémentaires de configuration sont également disponibles [ici](https://learn.microsoft.com/en-us/windows/wsl/setup/environment?source=recommendations).
+> * En cas d'erreur suite à l'installation de WSL2, veuillez vous référer à la [page suivante](https://learn.microsoft.com/fr-fr/windows/wsl/troubleshooting).  
+> * Des ressources supplémentaires de configuration sont également disponibles [ici](https://learn.microsoft.com/en-us/windows/wsl/setup/environment?source=recommendations).
 
 ## 2. Configuration de l'environnement de développement
 
@@ -50,7 +50,7 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 - [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
 
 > :spiral_notepad: **Note**  
-> Assurez-vous d'avoir les exigences système avant l'installation.
+> * Assurez-vous d'avoir les exigences système avant l'installation.
 
 
 ### 2.3 Installation des extensions dans *`vscode`*
@@ -64,8 +64,8 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 
 Vous allez maintenant créer votre propre répertoire, qui servira de workspace, à partir de ce [template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy) et en suivant les instructions à partir de la section [How to use this template](https://github.com/vaul-ulaval/vscode_ros2_workspace/tree/vaul-foxy#how-to-use-this-template):
 
-> :warning: ***Attention***  
-> Nous vous suggérons également de nommez votre répertoire `f1tenth_dev_ws` et de le rendre `Private`.
+> :warning: ***Attention!***  
+> * Nous vous suggérons également de nommez votre répertoire `f1tenth_dev_ws` et de le rendre `Private`.
 
 <!-- Après avoir cloné votre répertoire et avant de l'ouvrir dans *`vscode`*, changez la branche de celui-ci pour *`foxy`* ou *`foxy-nvidia`* dépendamment si votre machine possède ou non un GPU *`nvidia`*.
 
@@ -180,7 +180,7 @@ RUN echo "if [ -f /opt/ros/${ROS_DISTRO}/setup.bash ]; then source /opt/ros/${RO
 Voilà! Vous êtes maintenant prêt à développer dans votre nouvel environnement ROS! :tada:
 
 > :spiral_notepad: ***Note***  
-> Si vous avez des problèmes, vous pouvez consulter les sections [FAQ](https://github.com/athackst/vscode_ros2_workspace/tree/foxy#faq) et [Error handling for GPU acceleration](https://github.com/athackst/vscode_ros2_workspace/tree/foxy-nvidia#error-handling-for-gpu-acceleration) pour vous dépanner.
+> * Si vous avez des problèmes, vous pouvez consulter les sections [FAQ](https://github.com/athackst/vscode_ros2_workspace/tree/foxy#faq) et [Error handling for GPU acceleration](https://github.com/athackst/vscode_ros2_workspace/tree/foxy-nvidia#error-handling-for-gpu-acceleration) pour vous dépanner.
 
 <!-- `devcontainer.json`
 ```json
