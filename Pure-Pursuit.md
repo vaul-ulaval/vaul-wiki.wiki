@@ -1,3 +1,5 @@
+# En bref
+Le pure pursuit est un algorithme de contrôle à haute vitesse. Le principe est simple, il permet au robot de suivre une ligne de course de manière très précise. Cette ligne de course est en fait une liste de waypoint. À chaque itération, l'algorithme choisi un waypoint devant le robot de manière stratégique et oriente le robot dans cette direction.
 # Implémentation du VAUL
 ## Documentation des fonctions
 ### `update_parameters`
