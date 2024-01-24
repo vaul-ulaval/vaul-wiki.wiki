@@ -8,7 +8,7 @@ Cette lecture du cours F1TENTH explique très bien le fonctionnement de l'algori
 # Implémentation du VAUL
 ## Choix de design
 L'algorithme [pure pursuit](https://github.com/vaul-ulaval/pure_pursuit) du VAUL dépend de 2 noeuds:
-1. Le waypoint_publisher_node qui s'occupe de charger la liste de waypoints en mémoire et la publier sur un topic.
+1. Le [waypoint_publisher_node](https://github.com/vaul-ulaval/waypoint_publisher_node) qui s'occupe de charger la liste de waypoints en mémoire et la publier sur un topic.
 2. Le [pure_pursuit](https://github.com/vaul-ulaval/pure_pursuit) qui contient la logique de contrôle.
 
 
