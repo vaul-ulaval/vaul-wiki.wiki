@@ -23,24 +23,38 @@ Pour utiliser le pure pursuit, il est nécessaire de faire une carte de l'enviro
 
 ## Documentation des fonctions
 
-### `update_parameters`
-Mets à jour périodiquement tous les paramètres du noeud.
-
-### `publish_message`
-Publie une commande de vitesse et d'angle de direction sur le topic drive.
-De plus, elle s'assure que l'angle de direction est contenu dans une intervalle raisonable.
-
-### `get_velocity`
-Récupère la vitesse du goal point et la multiplie par le `velocity_percentage`.
-
-### `visualize_goal`
-Visualise le goal point dans Rviz et foxglove
+### `to_radians`, `to_degrees` et `p2pdist`
+C'est 3 fonctions utilitaires.
 
 ### `get_waypoint`
 Récupère le waypoint qui est le plus près du `lookahead_distance`. Cette opération se fait en 2 temps:
 1. On trouve le waypoint le plus près du robot.
 2. On itère vers l'avant jusqu'à ce que l'on trouve le waypoint qui se rapproche le plus de la distance `lookahead_distance` du robot.
 
-### `to_radians`, `to_degrees` et `p2pdist`
-### `to_radians`, `to_degrees` et `p2pdist`
-C'est 3 fonctions utilitaires.
+### `quat_to_rot`
+Permet de convertir un quaternion en une matrice de rotation.
+
+### `transformandinterp_waypoint`
+Permet de transformer un waypoint du référenciel monde vers le référenciel du robot.
+
+### `pid_controller`
+Permet de calculer le `steering_angle` depuis le goal point selon les maths décrite plus haut. La fonction applique aussi un pid à l'angle pour une conduite plus fluide.
+
+### `get_velocity`
+Récupère la vitesse du goal point et la multiplie par le `velocity_percentage`.
+
+### `publish_message`
+Publie une commande de vitesse et d'angle de direction sur le topic drive.
+De plus, elle s'assure que l'angle de direction est contenu dans une intervalle raisonable.
+
+### `odom_callback`
+Permet la mise à jour de la raceline.
+
+### `waypoints_callback`
+C'est la fonction qui est appelée à chaque fois que la position du robot change. C'est ici qu'on calcule le steering_angle et la vitesse à envoyer comme commande au robot.
+
+### `visualize_goal`
+Visualise le goal point dans Rviz et foxglove.
+
+### `update_parameters`
+Mets à jour périodiquement tous les paramètres du noeud.
