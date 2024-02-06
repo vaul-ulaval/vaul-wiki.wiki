@@ -15,15 +15,13 @@
 
 ## Troubleshooting
 
-1. Si jamais la manette ne fonctionne pas, faire `ls /dev/input`. Si vous ne voyez pas `by-id`, changez le dongle de la manette de port
+Si jamais la manette ne fonctionne pas, faire `ls /dev/input`. Si vous ne voyez pas `by-id`, debrancher/rebrancher la clé USB de la manette ou la changer de port USB. La clé USB devrait clignoter.
 
 ## Contrôles avec la manette du F1tenth
 
 Pour contrôler le F1tenth, démarrer la mannette correspondante avec le # du F1tenth démarré.
 
 
-Boutons:
-* `B`: Deadman switch (Toujours enfoncer ce bouton pour pouvoir piloter le bolide, aussitôt qu'il n'est plus enfoncé, tout est arrêté)
-* `RB`: Avancer
-* `LB`: Reculer
-* `Joystick gauche`: Faire tourner les roues
+Contrôles :
+
+<img style="float: center;" src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/controller_map.001.png" width=900px />
