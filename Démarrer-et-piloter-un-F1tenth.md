@@ -15,7 +15,9 @@
 
 ## Troubleshooting
 
-Si jamais la manette ne fonctionne pas, faire `ls /dev/input`. Si vous ne voyez pas `by-id`, debrancher/rebrancher la clé USB de la manette ou la changer de port USB. La clé USB devrait clignoter.
+1. Si jamais la manette ne fonctionne pas, faire `ls /dev/input`. Si vous ne voyez pas `by-id`, debrancher/rebrancher la clé USB de la manette ou la changer de port USB. La clé USB devrait clignoter.
+2. Malgré tout si la manette est connecté mais que le robot n'avance pas faire `ros2 topic echo /joy` et tester les boutons de la manette pour vérifier que les messages sont bien publiés.
+3. Si jamais rien ne marche tenter un redémarrage `sudo reboot`.
 
 ## Contrôles avec la manette du F1tenth
 
@@ -24,4 +26,4 @@ Pour contrôler le F1tenth, démarrer la mannette correspondante avec le # du F1
 
 Contrôles :
 
-<img style="float: center;" src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/controller_map.001.png" width=900px />
+<img style="float: center;" src="https://github.com/vaul-ulaval/vaul-wiki/blob/main/Images/Robots/F1TENTH/controller_map.001.png" width=800px />
