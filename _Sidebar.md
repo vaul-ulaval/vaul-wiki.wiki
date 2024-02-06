@@ -13,7 +13,7 @@
 
 * **[[Odométrie du robot|Odométrie (F1TENTH)]]**
 * **[[Mécanique du véhicule|Mécanique (F1TENTH)]]**
-* **[[Logiciel du véhicule|Mécanique (F1TENTH)]]**
+* **[[Logiciel du véhicule|Logiciel (F1TENTH)]]**
 
 ## **[[WEASEL]]** 
 * **[[Mécanique|Mécanique (WEASEL)]]**
