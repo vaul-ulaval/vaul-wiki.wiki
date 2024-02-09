@@ -1,0 +1,15 @@
+## Matériel à apporter en déploiement F1TENTH 
+
+* 2 x F1TENTH
+* 4 x Batteries
+* Chargeur de batteries
+* 2 x Battery checker
+* 5-6 Rouleaux de carton
+* Duck Tape
+* Boîte réseau
+* Moniteurs
+* Rallonges électriques
+* 2x Power bar
+* Speaker bluetooth
+* Piles AA de rechange
+* Tournevis électrique
