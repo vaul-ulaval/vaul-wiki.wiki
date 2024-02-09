@@ -1,5 +1,7 @@
 Cette page présente les étapes à suivre lors d'un déploiement du robot.
 
+**Assurez-vous d'apporter tout le matériel sur la [[Checklist déploiement|Checklist déploiement (F1TENTH)]] !!**
+
 ## Préalables 
 Avant de commencer : 
 1. Brancher le router et le NAS (voir [[Utilisation du réseau avec les F1tenth]])
