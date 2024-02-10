@@ -50,7 +50,7 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 * Écouter les [[Séminaires de robotique mobile]];
 * Écouter les autres [[Vidéos pertinentes]]
 * Si le département logiciel vous intéresse : 
-* * [[Installation d'un environnement Linux]]
+* * [[Configuration d'un environnement de développement ROS]]
 * * [[Installation ROS 2 & Simulateur F1Tenth]]
 
 
