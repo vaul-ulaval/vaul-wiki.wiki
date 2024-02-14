@@ -3,9 +3,6 @@
 **Pré-requis:**
 * [[Démarrer le routeur et  se connecter sur un bolide|Utilisation du réseau avec les F1tenth]]
 
-> **Warning** 
-> La méthode pour démarrer le bolide a changé récemment, le fichier `~/vaul-f1tenth/f1tenth_ws/startup.bash` est exécuté automatiquement par un service systemctl. Plus besoin de le démarrer à bras
-
 1. Ouvrir la manette avec le numéro correspondant au numéro du bolide
 2. Mettre la batterie dans le bolide (NE PAS OUBLIER LE BEEP BEEP)
 3. Flipper la switch sur le power board (Un LED rouge devrait allumer)
