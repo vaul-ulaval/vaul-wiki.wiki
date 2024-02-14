@@ -59,7 +59,7 @@ Une fois que la carte est complète, retournez sur le terminal SSH du bolide et 
 sudo apt install cifs-utils # Si ce n'est pas déjà fait
 sudo mkdir -p /mnt/nas
 # Mounter le NAS sur le filesystem de votre ordi
-sudo mount -t cifs //192.168.1.10/f1tenth /mnt/nas -o gid=$(id -g),uid=$(id -u) 
+sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),vers=1.0,user=<user>,pass=<passwors>
 ```
 2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
 ```bash
