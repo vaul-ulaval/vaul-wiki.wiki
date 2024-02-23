@@ -45,12 +45,6 @@ Avant de faire la carte, s'assurer que le bolide est démarré et qu'on peut le 
 3. Maintenir le bouton "A" de la manette pour faire rouler le robot lentement autour de la piste
 4. Valider que la carte est cohérente (vous pouvez faire plusieurs tours de pistes)
 
-### Étape sur le bolide
-Une fois que la carte est complète, retournez sur le terminal SSH du bolide et faire
-```bash
-~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>
-```
-
 ## 3. Génération de racelines
 
 ### Étapes sur votre poste
@@ -61,6 +55,13 @@ sudo mkdir -p /mnt/nas
 # Mounter le NAS sur le filesystem de votre ordi
 sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),vers=1.0,user=<user>,pass=<password>
 ```
+
+### Étape sur le bolide
+Une fois que la carte est complète, retournez sur le terminal SSH du bolide et faire
+```bash
+~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>
+```
+
 2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
 ```bash
 # S'assurer d'avoir suivi l'installation dans le README.md du repo 
