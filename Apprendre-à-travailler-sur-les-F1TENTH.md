@@ -94,5 +94,4 @@ Avant de passer à la prochaine étape, vous devriez:
 
 Vous savez maintenant comment déployer un F1TENTH, félicitations! Gardez un oeil sur le channel Général sur le Teams et lors du prochain déploiement, vous pourrez peut-être mettre vos connaissances à l'épreuve!
 
-Voici le tutoriel de rappel qu'on peut consulter à chaque déploiement pour se rafraîchir la mémoire [[Protocole de déploiement (F1TENTH)
-]]
+Voici le tutoriel de rappel qu'on peut consulter à chaque déploiement pour se rafraîchir la mémoire [[Protocole de déploiement (F1TENTH)]]
