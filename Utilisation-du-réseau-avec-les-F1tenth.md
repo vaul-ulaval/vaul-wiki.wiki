@@ -22,6 +22,52 @@ Nous utilisons un routeur qui créé un réseau local avec les deux bolides et u
 3. Regarder le sticker sur le robot pour avoir son adresse IP
 4. Utiliser cette adresse IP pour se ssh dessus. Par exemple `ssh vaul-f1tenth@192.168.1.101` (Le mot de passe est écrit sur le sticker)
 
+## Se connecter sur le NAS
+
+Sur Windows, il est possible d'aller sur l'explorateur de fichier dans Network et le réseau détectera automatiquement le stockage NAS.
+
+Sur Linux, il faut "mount" le stockage avant d'y avoir accès. Voici comment:
+```bash
+sudo apt install cifs-utils # Si ce n'est pas déjà fait
+sudo mkdir -p /mnt/nas
+# Mounter le NAS sur le filesystem de votre ordi
+sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),vers=1.0,user=<user>,pass=<password>
+``` 
+
+## Création de clés SSH
+
+Pour se connecter sur les robots, il faut toujours taper la commande ssh avec le nom d'utilisateur et l'IP et entrer le mot de passe. Afin d'accélérer le processus et de permettre de se connecter sans mot de passe, nous allons créer des clés SSH.
+
+Sur votre poste (Dans un terminal WSL sur vous êtes sur Windows), effectuer la commande suivante pour générer une clé SSH:
+```bash
+ssh-keygen -f ~/.ssh/f1tenth -N ""                                                                                                    
+```
+
+Ensuite, démarrer les deux véhicules (Voir [[Démarrer et piloter un F1tenth]]). Une fois les deux véhicules démarrés, faire les commandes suivantes:
+```bash
+ssh-copy-id -i ~/.ssh/f1tenth.pub vaul-f1tenth@192.168.1.101
+ssh-copy-id -i ~/.ssh/f1tenth.pub vaul-f1tenth@192.168.1.102
+```
+
+Par la suite, on va créer une configuration SSH pour automatiquement utiliser ces clés. Dans l'éditeur de votre choix, ouvrir `~/.ssh/config` et y mettre ces lignes (Par exemple: `nano ~/.ssh/config`):
+```bash
+Host blitz
+  HostName 192.168.1.102
+  User vaul-f1tenth
+  IdentityFile ~/.ssh/f1tenth
+
+Host renegade
+  HostName 192.168.1.101
+  User vaul-f1tenth
+  IdentityFile ~/.ssh/f1tenth
+```
+
+Finalement, on vérifie que notre configuration fonctionne. Normalement les commandes suivantes devraient fonctionner sans demander de mot de passe:
+```bash
+ssh blitz
+ssh renegade
+```
+
 ## Suite
 Bien connecter sur le véhicule? [[Démarrons le|Démarrer et piloter un F1tenth]]!
 
