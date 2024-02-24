@@ -38,7 +38,7 @@ sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),
 
 Pour se connecter sur les robots, il faut toujours taper la commande ssh avec le nom d'utilisateur et l'IP et entrer le mot de passe. Afin d'accélérer le processus et de permettre de se connecter sans mot de passe, nous allons créer des clés SSH.
 
-Sur votre poste (Dans un terminal WSL sur vous êtes sur Windows), effectuer la commande suivante pour générer une clé SSH:
+Sur votre poste (Dans un terminal WSL si vous êtes sur Windows), effectuer la commande suivante pour générer une clé SSH:
 ```bash
 ssh-keygen -f ~/.ssh/f1tenth -N ""                                                                                                    
 ```
