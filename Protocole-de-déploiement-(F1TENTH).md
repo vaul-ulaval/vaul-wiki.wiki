@@ -4,83 +4,71 @@ Cette page présente les étapes à suivre lors d'un déploiement du robot.
 
 ## Préalables 
 Avant de commencer : 
-1. Brancher le router et le NAS (voir [[Utilisation du réseau avec les F1tenth]])
-2. Allumer le robot et valider qu'il fonctionne avec la manette (voir [[Utilisation du réseau avec les F1tenth]])
-3. Connecter votre ordinateur au réseau Wi-Fi de router (vaul-router)
-4. Installer [Foxglove Studio](https://foxglove.dev/download) ou avoir RViz fonctionnel sur Linux
-5. Monter une piste de course
-
-> **Warning** 
-> La méthode pour démarrer le bolide a changé récemment voir [[Démarrer et piloter un F1tenth]] pour les détails
+1. Brancher le routeur et le NAS et s'assurer d'avoir bien fait vos clés SSH (voir [[Utilisation du réseau avec les F1tenth]])
+2. S'assurer d'avoir bien accès aux fichiers partagés du NAS (voir [[Utilisation du réseau avec les F1tenth]])
+3. Allumer le robot et valider qu'il fonctionne avec la manette (voir [[Utilisation du réseau avec les F1tenth]])
+4. Connecter votre ordinateur au réseau Wi-Fi de router (`vaul-router_5G`)
+5. Installer [Foxglove Studio](https://foxglove.dev/download)
+6. S'assurer d'avoir le GUI de génération de racelines sur votre poste (voir [[Génération de raceline (F1TENTH)]])
+7. Monter une piste de course
 
 ## 1. Connexion au robot et visualisation
 Pour se connecter au robot, ouvrir un terminal sur votre ordinateur et exécuter : 
 ```bash
-ssh vaul-f1tenth@<ip-robot>
+ssh blitz # Pour le robot 2
+ssh renegade # Pour le robot 1
 ```
-> Note: l'adresse IP est écrite sur chaque robot.
 
 Pour visualiser le nuage de points, ouvrir Foxglove et cliquer sur *Open Connection* > *Rosbridge* et changer "localhost" pour l'adresse IP du robot. 
-> Exemple pour le robot 2: "ws://192.168.102:9090")
+> Note: l'adresse IP est écrite sur chaque robot.
+> Exemple pour le robot 2: "ws://192.168.102:9090"
  
-Cliquer ensuite sur le panel 3D au centre, puis dans le panneau de gauche, activer la visualisation du point cloud en cliquant sur l'oeil près du topic \scan. 
+Cliquer ensuite sur le panel 3D au centre, puis dans le panneau de gauche, activer la visualisation du point cloud en cliquant sur l'oeil près du topic /scan. 
 
-**Alternativement**, vous pouvez visualiser avec RViz (si vous êtes sur Linux) en exécutant: 
-```bash
-rviz2
-```
-Dans RViz, vous pouvez voir le point cloud en cliquant sur *Add* (en bas à gauche), onglet *By Topic* et sélectionnez \scan.
-> Suggestion : sauvegardez vos config RViz ou Foxglove pour sauver du temps la prochaine fois. Des configs préfaites seront bientôt disponibles dans un repo près de chez vous.
+Une fois que vous êtes capable de visualiser le nuage de points, vous pouvez aller chercher les configurations Foxglove déjà faites sur le NAS. Dans Foxglove, en haut à droite cliquer sur Layout>Import from file... Puis, aller chercher les trois layouts sur le NAS (`/mnt/nas/foxglove/`). Voici une description globale des trois layouts:
+
+f1tenth: Layout de base avec la carte pour suivre le robot sur celle-ci et voir les laps/temps
+f1tenth-debug: Affichage de plusieurs graphiques pour voir en temps réels plein de valeurs sur le robot pour débugger des problèmes (i.e vitesse, accélérations, steering, etc.)
+f1tenth-performance: Affichage de plusieurs graphiques utiles pour quantifier la performance sur une ligne de course (i.e erreur latérale moyenne, erreur de vitesse moyenne, erreur d'accélération moyenne, etc.)
 
 ## 2. Cartographie de la piste
+
 Avant de faire la carte, s'assurer que le bolide est démarré et qu'on peut le contrôler avec la manette.
+
 ### Étapes sur le bolide (dans le terminal SSH)
 ```bash
 ~/f1tenth_ws/scripts/mapping.bash
 ```
 
 ### Étapes sur votre poste:
-1. Ouvrir FoxGlove ou RViz
-2. Ajouter le topic \map à la visualisation (vous devriez voir la carte apparaître)
+1. Ouvrir FoxGlove
+2. Sélectionner le layout `f1tenth`
 3. Maintenir le bouton "A" de la manette pour faire rouler le robot lentement autour de la piste
 4. Valider que la carte est cohérente (vous pouvez faire plusieurs tours de pistes)
+
+### Étapes sur le bolide (dans le terminal SSH)
+
+Une fois que la map dans Foxglove semble belle, on doit sauvegarder celle-ci sur le NAS:
+```bash
+# N'oubliez pas de changer les champs entre <> dans les commandes ci-dessous!
+mkdir -p /mnt/nas/workspaces/<date>/maps
+~/f1tenth_ws/scripts/save_map.bash /mnt/nas/workspaces/<date>/maps/<nom de la map> # 
+```
 
 ## 3. Génération de racelines
 
 ### Étapes sur votre poste
-1. Mounter le NAS sur votre ordi
-```bash
-sudo apt install cifs-utils # Si ce n'est pas déjà fait
-sudo mkdir -p /mnt/nas
-# Mounter le NAS sur le filesystem de votre ordi
-sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),vers=1.0,user=<user>,pass=<password>
-```
 
-### Étape sur le bolide
-Une fois que la carte est complète, retournez sur le terminal SSH du bolide et faire
-```bash
-~/f1tenth_ws/scripts/save_map.bash /mnt/nas/maps/<map-name>
-```
+Assurez vous d'avoir accès au NAS sur votre poste. Si ce n'est pas le cas, voir [[Utilisation du réseau avec les F1tenth]]
 
-2. Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
+Aller dans le dossier avec le repo de génération de raceline sur votre ordi (https://github.com/vaul-ulaval/f1tenth-raceline-optim)
 ```bash
 # S'assurer d'avoir suivi l'installation dans le README.md du repo 
 source ./.venv/bin/activate # Activer l'environnement virtuel python
-cd wrappers
-python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm
-python gen-raceline.py --track-path /mnt/nas/maps/<map-name>.csv
+python main.py
 ```
-Note: S'assurer que la deuxième commande, le graphique n'ai pas de 'hairy line'. Sinon éditer l'image dans Gimp ou modifier le thresold en passant le paramètre `python gen-centerline.py --map-path /mnt/nas/maps/<map-name>.pgm --thresold 0.6`
-
-### Étapes sur le bolide
-Effectuer ces étapes uniquement si on veut utiliser la map sur le robot
-```bash
-~/f1tenth_ws/scripts/copy_map.bash
-```
-Le script demande le nom de la carte à utiliser (**la carte originale, non-_gimpée_**) sans extension, puis le nom de la raceline à utiliser, sans extension. Ces fichiers doivent être dans le NAS. 
 
 ## 4. RACE ! 
 ```bash
-~/f1tenth_ws/scripts/race_mode.bash <velocity_percentage>
+~/f1tenth_ws/scripts/race_mode.bash
 ```
-Le paramètre `velocity_percentage` est optionnel, mais permet de changer directement la pourcentage de vitesse du robot en pure pursuit.
