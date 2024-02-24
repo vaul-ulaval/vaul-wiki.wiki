@@ -31,6 +31,7 @@ Avant de passer à la prochaine étape, vous devriez:
 - Savoir comment démarrer le routeur et le Raspberry Pi dans la boîte réseau
 - Connaître les adresses IP des robots (Ou savoir comment les retrouver)
 - Savoir comment vous SSH sur les deux robots
+- Avoir créé vos clés SSH pour vous connecter sur les robots sans mot de passe
 - Savoir ce qu'est un NAS et comment y déposer/chercher des fichiers (Autant à partir d'un véhicule que de votre poste)
 
 ## Visualisation avec Foxglove Studio
