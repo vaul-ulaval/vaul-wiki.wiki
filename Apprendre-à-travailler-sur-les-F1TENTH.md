@@ -88,7 +88,7 @@ Pour ce faire, lire [[TODO]]
 Avant de passer à la prochaine étape, vous devriez:
 - Savoir comment démarrer l'algorithme pour suivre la ligne de course
 - Savoir comment localiser le véhicule sur Foxglove
-- Savoir comment visualiser les performances d'une ligne de course
+- Savoir comment visualiser les performances d'une ligne de course sur Foxglove
 
 ## Déploiement
 
