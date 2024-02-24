@@ -6,7 +6,7 @@ Cette page présente les étapes à suivre lors d'un déploiement du robot.
 Avant de commencer : 
 1. Brancher le routeur et le NAS et s'assurer d'avoir bien fait vos clés SSH (voir [[Utilisation du réseau avec les F1tenth]])
 2. S'assurer d'avoir bien accès aux fichiers partagés du NAS (voir [[Utilisation du réseau avec les F1tenth]])
-3. Allumer le robot et valider qu'il fonctionne avec la manette (voir [[Utilisation du réseau avec les F1tenth]])
+3. Allumer le robot et valider qu'il fonctionne avec la manette (voir [[Démarrer et piloter un F1tenth]])
 4. Connecter votre ordinateur au réseau Wi-Fi de router (`vaul-router_5G`)
 5. Installer [Foxglove Studio](https://foxglove.dev/download)
 6. S'assurer d'avoir le GUI de génération de racelines sur votre poste (voir [[Génération de raceline (F1TENTH)]])
