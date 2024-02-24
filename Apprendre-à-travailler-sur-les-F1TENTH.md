@@ -21,7 +21,7 @@ Avant de passer à la prochaine étape, vous devriez:
 - Savoir comment mettre une batterie dans un véhicule et le démarrer
 - Savoir comment téléopérer le véhicule avec la manette
 
-## Comprendre le setup réseauun
+## Comprendre le setup réseau
 
 Ensuite, il est primordial de comprendre comment notre setup réseau fonctionne afin de pouvoir vous connecter sur les robots pour travailler
 
