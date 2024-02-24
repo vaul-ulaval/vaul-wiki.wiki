@@ -11,7 +11,7 @@ Nous utilisons un routeur qui créé un réseau local avec les deux bolides et u
 1. Trouver la boîte à outil noir avec le routeur et le Raspberry Pi dedans
 2. Brancher les deux prises d'alimentation
 3. Appuyer sur le bouton power derrière le routeur et allumer la switch sur le fil d'alimentation du Raspberry Pi
-4. À partir de votre ordinateur, se connecter sur le réseau wifi `vaul-router_5G` (Le mot de passe est le même que sur l'ancien access point)
+4. À partir de votre ordinateur, se connecter sur le réseau wifi `vaul-router_5G` (Le mot de passe est le même que sur l'ordi du VAUL)
 5. Pour vérifier que le routeur fonctionne, aller sur http://192.168.1.1 et se connecter avec le user `vaul` et le même mot de passe que le réseau wifi
 6. Vérifier que vous avez bien accès à Internet quand vous êtes branché sur le wifi du routeur
 
