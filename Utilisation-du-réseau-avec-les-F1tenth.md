@@ -69,9 +69,6 @@ ssh blitz
 ssh renegade
 ```
 
-## Suite
-Bien connecter sur le véhicule? [[Démarrons le|Démarrer et piloter un F1tenth]]!
-
 ## Archive (Hotspot) 
 Avant l'achat du routeur, les 2 bolides généraient un hotspot réseau avec [linux-wifi-hotspot](https://github.com/lakinduakash/linux-wifi-hotspot). Cela permettait de créer un point d'accès depuis le F1TENTH, en plus d'être connecté à internet. Par contre, la puissance du réseau est beaucoup plus faible qu'avec le routeur et ce n'est pas viable en compétition. Pour activer/désactiver le hotspot, il faut faire : 
 
