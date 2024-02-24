@@ -8,7 +8,7 @@ Afin d'alléger les tutoriels, toutes les commandes dans les tutoriels sont des 
 - Linux: Dépendemment de votre distribution Linux, les commandes `sudo apt-get install` devront être remplacés par le package manager de votre distribution
 - Mac: Les commandes `sudo apt-get install` devront être remplacés par `brew` et parfois le nom de certains packages peut différer. (Une simple recherche google devrait vous guider vers le bon package)
 
-## Démarrer un téléopérer un f1tenth
+## Démarrer et téléopérer un f1tenth
 
 Pour débuter, il faut apprendre à travailler avec des batteries LiPo et comment démarrer un véhicule.
 
@@ -21,7 +21,7 @@ Avant de passer à la prochaine étape, vous devriez:
 - Savoir comment mettre une batterie dans un véhicule et le démarrer
 - Savoir comment téléopérer le véhicule avec la manette
 
-## Comprendre le setup réseau
+## Comprendre le setup réseauun
 
 Ensuite, il est primordial de comprendre comment notre setup réseau fonctionne afin de pouvoir vous connecter sur les robots pour travailler
 
@@ -89,3 +89,10 @@ Avant de passer à la prochaine étape, vous devriez:
 - Savoir comment démarrer l'algorithme pour suivre la ligne de course
 - Savoir comment localiser le véhicule sur Foxglove
 - Savoir comment visualiser les performances d'une ligne de course
+
+## Déploiement
+
+Vous savez maintenant comment déployer un F1TENTH, félicitations! Gardez un oeil sur le channel Général sur le Teams et lors du prochain déploiement, vous pourrez peut-être mettre vos connaissances à l'épreuve!
+
+Voici le tutoriel de rappel qu'on peut consulter à chaque déploiement pour se rafraîchir la mémoire [[Protocole de déploiement (F1TENTH)
+]]
