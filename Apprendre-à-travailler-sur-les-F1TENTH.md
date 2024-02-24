@@ -1,4 +1,4 @@
-L'obectif de ce tutoriel est de vous amener à sortir de la simulation et d'être capable de travailler sur les vrais F1TENTH. Vous pouvez utiliser ce tutoriel comme feuille de route afin de vous assurer de bien comprendre chaque étape. Toutes ces étapes peuvent être réalisé dans le local du VAUL et lorsque vous aurez terminé, vous saurez comment déployer un F1TENTH de A à Z!
+L'objectif de ce tutoriel est de vous amener à sortir de la simulation et d'être capable de travailler sur les vrais F1TENTH. Vous pouvez utiliser ce tutoriel comme feuille de route afin de vous assurer de bien comprendre chaque étape. Toutes ces étapes peuvent être réalisé dans le local du VAUL et lorsque vous aurez terminé, vous saurez comment déployer un F1TENTH de A à Z!
 
 ## Prendre en considération votre système d'exploitation
 
@@ -30,7 +30,7 @@ Pour ce faire, lire [[Utilisation du réseau avec les F1tenth]]
 Avant de passer à la prochaine étape, vous devriez:
 - Savoir comment démarrer le routeur et le Raspberry Pi dans la boîte réseau
 - Connaître les adresses IP des robots (Ou savoir comment les retrouver)
-- Savoir comment vous SSH sur les deux robots
+- Savoir comment utiliser, d'un poste distant, les deux robots via SSH.
 - Avoir créé vos clés SSH pour vous connecter sur les robots sans mot de passe
 - Savoir ce qu'est un NAS et comment y déposer/chercher des fichiers (Autant à partir d'un véhicule que de votre poste)
 
