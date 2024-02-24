@@ -40,6 +40,7 @@ Pour se connecter sur les robots, il faut toujours taper la commande ssh avec le
 
 Sur votre poste (Dans un terminal WSL si vous êtes sur Windows), effectuer la commande suivante pour générer une clé SSH:
 ```bash
+sudo apt install openssh-client # Si ce n'est pas déjà fait
 ssh-keygen -f ~/.ssh/f1tenth -N ""                                                                                                    
 ```
 
