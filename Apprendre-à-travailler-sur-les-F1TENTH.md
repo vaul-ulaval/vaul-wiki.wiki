@@ -8,7 +8,7 @@ Afin d'alléger les tutoriels, toutes les commandes dans les tutoriels sont des 
 - Linux: Dépendemment de votre distribution Linux, les commandes `sudo apt-get install` devront être remplacés par le package manager de votre distribution
 - Mac: Les commandes `sudo apt-get install` devront être remplacés par `brew` et parfois le nom de certains packages peut différer. (Une simple recherche google devrait vous guider vers le bon package)
 
-## Démarrer et téléopérer un f1tenth
+## Démarrer et téléopérer un F1TENTH
 
 Pour débuter, il faut apprendre à travailler avec des batteries LiPo et comment démarrer un véhicule.
 
