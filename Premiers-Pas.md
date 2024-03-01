@@ -51,7 +51,7 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 * Écouter les autres [[Vidéos pertinentes]]
 * Si le département logiciel vous intéresse : 
 * * [[Configuration d'un environnement de développement]]
-* * [[Installation ROS 2 & Simulateur F1Tenth]]
+* * [[Installation du simulateur F1TENTH]]
 
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
