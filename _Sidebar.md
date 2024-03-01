@@ -44,7 +44,7 @@
 
 ## Tutoriels
 * **[[Contribuer au Wiki]]**
-* **[[Configuration d'un environnement de développement ROS]]**
+* **[[Configuration d'un environnement de développement]]**
 * **[[Installation ROS 2 & Simulateur F1Tenth]]**
 * **[[Modifier le site web]]**
 * **[[Installation Manette Logitech avec Jetson]]**
