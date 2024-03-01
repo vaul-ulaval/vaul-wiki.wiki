@@ -29,7 +29,7 @@ Voici les étapes à suivre:
 
 ## 2. Configuration de l'environnement de développement
 
-Cette étape  va vous permettre d'avoir un environnement de développement complet dans un conteneur *`Docker`* à même *`vscode`*.
+Cette étape va vous permettre d'avoir un environnement de développement complet dans un conteneur *`Docker`* à même *`vscode`*.
 
 ### 2.1 Installation de Visual Studio Code (vscode)
 
@@ -51,13 +51,20 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 > :spiral_notepad: **Note**  
 > * Assurez-vous d'avoir les exigences système avant l'installation.
 
-
 ### 2.3 Installation des extensions dans *`vscode`*
 
 À partir de l'onglet *`Extensions`* de *`vscode`*, installez les extensions suivantes:
 
 - *`Docker`*
 - *`Dev Containers`*
+
+### 2.4 Configuration d'une clé SSH Github
+
+Pour contribuer sur des dépôts Github depuis votre ordinateur, vous devez maintenant avoir configuré une clé SSH. Suivez les sections suivantes :
+
+* [Générer une clé SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key)
+* [Ajouter une clé SSH au `ssh-agent`](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=mac#adding-your-ssh-key-to-the-ssh-agent)
+* [Ajouter la clé à votre compte Github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#adding-a-new-ssh-key-to-your-account)
 
 ### Pour en savoir plus...
 
