@@ -76,4 +76,6 @@ Pour ce faire, utilisez le lien correspondant à votre système.
 
 ## Prochaines étapes 
 
-Voilà! Vous êtes maintenant prêt à la prochaine étape et [[Installer le simulateur F1TENTH]]! :tada:
+Voilà! Vous êtes maintenant prêt à la prochaine étape et installer le simulateur F1TENTH! :tada:
+
+Par ici -> [[Installation du simulateur F1TENTH]]
