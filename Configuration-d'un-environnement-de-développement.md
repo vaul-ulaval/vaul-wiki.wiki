@@ -66,6 +66,10 @@ Pour contribuer sur des dépôts Github depuis votre ordinateur, vous devez main
 * [Ajouter une clé SSH au `ssh-agent`](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=mac#adding-your-ssh-key-to-the-ssh-agent)
 * [Ajouter la clé à votre compte Github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#adding-a-new-ssh-key-to-your-account)
 
+## Installation de Foxglove Studio
+
+On utilise Foxglove Studio pour visualiser ce qui se passe sur le robot. Pour l'installer, suivez le lien suivant : [https://foxglove.dev/download](https://foxglove.dev/download)
+
 ## Prochaines étapes 
 
 Voilà! Vous êtes maintenant prêt à la prochaine étape et installer le simulateur F1TENTH! :tada:
