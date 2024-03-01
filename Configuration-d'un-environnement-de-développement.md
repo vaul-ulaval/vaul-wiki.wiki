@@ -1,10 +1,11 @@
 ## Objectif
 
 Les outils utilisés sur les robots, notamment le Robot Operating System (ROS) et le simulateur F1TENTH, sont basés sur le système d'exploitation Linux.
-Afin de garantir le fonctionnement de ces outils sur votre machine, nous vous avons préparez un tutoriel vous permettant d'avoir un environnement de développement fonctionnel sans avoir à installer ROS ainsi que le simulateur sur votre machine.
+Afin de garantir le fonctionnement de ces outils sur votre machine, nous vous avons préparé un tutoriel vous permettant d'avoir un environnement de développement fonctionnel sans avoir à installer ROS ainsi que le simulateur sur votre machine.
 
+**Sur MacOS et Linux, passez directement à l'étape 2**
 
-## 1. Configuration de WSL2 (Windows 10/11 seulement)
+## 1. Installation de WSL2 (Windows 10/11 seulement)
 
 Cette étape va vous permettre d'utiliser Linux directement à partir de Windows.
 En effet, Windows Subsystem for Linux (WSL) est un environnement Linux intégré à Windows, ce qui permet aux deux systèmes d'exploitation de cohabiter et d'éviter de devoir constamment redémarrer pour changer entre les deux.
