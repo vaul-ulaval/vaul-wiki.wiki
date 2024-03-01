@@ -6,6 +6,8 @@ Ce tutoriel vous accompagnera dans l'installation du simulateur F1TENTH. Le VAUL
 
 Assurez-vous d'avoir configuré votre environnement de développement en suivant le tutoriel suivant -> [[Configuration d'un environnement de développement]].
 
+Également, sur Windows et Mac, vous devez toujours lancer l'application Docker Desktop avant de lancer le simulateur. 
+
 ## Installation
 
 1. Cloner le dépôt Github avec la commande suivante :
