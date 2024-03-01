@@ -66,7 +66,13 @@ Pour contribuer sur des dépôts Github depuis votre ordinateur, vous devez main
 * [Ajouter une clé SSH au `ssh-agent`](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent?platform=mac#adding-your-ssh-key-to-the-ssh-agent)
 * [Ajouter la clé à votre compte Github](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#adding-a-new-ssh-key-to-your-account)
 
-### Pour en savoir plus...
+## Prochaines étapes 
+
+Voilà! Vous êtes maintenant prêt à la prochaine étape et installer le simulateur F1TENTH! :tada:
+
+Par ici -> [[Installation du simulateur F1TENTH]]
+
+## Pour en savoir plus...
 
 - https://dev.to/koheikawata/devcontainer-for-ros2-project-31ng
 - https://docs.ros.org/en/foxy/How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container.html
@@ -79,10 +85,3 @@ Pour contribuer sur des dépôts Github depuis votre ordinateur, vous devez main
 - https://containers.dev/implementors/spec/
 - https://containers.dev/features
 - https://containers.dev/templates
-
-
-## Prochaines étapes 
-
-Voilà! Vous êtes maintenant prêt à la prochaine étape et installer le simulateur F1TENTH! :tada:
-
-Par ici -> [[Installation du simulateur F1TENTH]]
