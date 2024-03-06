@@ -51,7 +51,7 @@ Avant de faire la carte, s'assurer que le bolide est démarré et qu'on peut le 
 Une fois que la map dans Foxglove semble belle, on doit sauvegarder celle-ci sur le NAS:
 ```bash
 # N'oubliez pas de changer les champs entre <> dans les commandes ci-dessous!
-mkdir -p /mnt/nas/workspaces/<date>/maps
+sudo mkdir -p /mnt/nas/workspaces/<date>/maps
 ~/f1tenth_ws/scripts/save_map.bash /mnt/nas/workspaces/<date>/maps/<nom de la map> # 
 ```
 
