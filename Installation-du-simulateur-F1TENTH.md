@@ -48,9 +48,11 @@ ros2 launch vaul_f1tenth_system simulator.launch.py
 
 1. Ouvrir Foxglove Studio > Open connection > Rosbridge > Open.
 
-2. Cliquer sur Layout > Import from file et importer le layout dans src/main/vaul_f1tenth_system/visualization/foxglove.json
+1. Cliquer sur Layout > Import from file et importer le layout dans src/main/vaul_f1tenth_system/visualization/foxglove.json
 
-3. Vous devriez voir apparaître la voiture, le scan lidar et la piste de course. 
+1. Vous devriez voir apparaître la voiture, le scan lidar et la piste de course. 
+
+> Note: Demandez au directeur logiciel de vous ajouter à l'équipe Foxglove, vous aurez accès aux layouts créés par l'équipe. 
 
 
 ## Structure du workspace
