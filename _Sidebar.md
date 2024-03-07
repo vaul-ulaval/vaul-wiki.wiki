@@ -46,5 +46,6 @@
 * **[[Contribuer au Wiki]]**
 * **[[Configuration d'un environnement de développement]]**
 * **[[Installation du simulateur F1TENTH]]**
+* **[[Utilisation du simulateur F1TENTH]]**
 * **[[Modifier le site web]]**
 * **[[Installation Manette Logitech avec Jetson]]**
