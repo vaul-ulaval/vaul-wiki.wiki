@@ -53,6 +53,18 @@ ros2 launch vaul_f1tenth_system simulator.launch.py
 3. Vous devriez voir apparaître la voiture, le scan lidar et la piste de course. 
 
 
+## Structure du workspace
+
+Le dossier `f1tenth_dev_ws` que vous avez cloné est un workspace ROS contenant différents packages utilisés par le robot. Vous y trouverez les dossiers suivants : 
+
+* `src`: Contient tout le code source, donc le code Python et C++ qui peut être modifié.
+* `build`: Contient les fichiers de compilation intermédiaires générés par la compilation du workspace.
+* `install`: Contient les packages compilés, c.-à-d. la version du code qui sera exécutée par ROS. 
+* `log`: Contient des journaux de compilation. 
+
+En explorant le dossier `src`, vous trouverez les différents packages utilisés par le robot, sous-divisés dans des sous-dossiers. Le package principal se trouve dans `main/vaul_f1tenth_system`, il contient tous les fichiers de configurations et les fichiers de démarrage du robot. 
+
+
 ## Prochaines étapes
 
 Vous êtes maintenant prêt à faire bouger le robot, suivez le tutoriel suivant -> [[Utilisation du simulateur F1TENTH]]
