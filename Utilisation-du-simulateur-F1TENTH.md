@@ -10,13 +10,31 @@ Assurez-vous d'avoir installé et démarré le simulateur en suivant le tutoriel
 
 ## Faire bouger le robot
 
-Pour faire bouger le robot dans le simulateur, il suffit de publier des messages sur le topic `/drive`. Testez-le en envoyant le message suivant : 
+Pour faire bouger le robot dans le simulateur, il suffit de publier des messages sur le topic `/robot1/drive`. Testez-le en envoyant le message suivant : 
 ```sh
-ros2 topic 
+ros2 topic pub /robot1/drive ackermann_msgs/msg/AckermannDriveStamped "header:
+  stamp:
+    sec: 0
+    nanosec: 0
+  frame_id: ''
+drive:
+  steering_angle: 0.0
+  steering_angle_velocity: 0.0
+  speed: 1.0
+  acceleration: 0.0
+  jerk: 0.0" 
 ```
+
+Si tout a fonctionné correctement, le robot devrait maintenant avancer dans Foxglove à basse vitesse. Faites Ctrl+C dans le terminal pour arrêter d'envoyer les commandes. 
 
 > TODO: Ajouter une manette virtuelle ou un contrôle par clavier dans l'interface Foxglove.
 
+
+## Définir la position du robot 
+
+Il arrive que le bolide soit pris dans un mur ou qu'il se retrouve à l'extérieur de la carte. Il est possible de remettre le robot à l'endroit désiré en appuyant sur la flèche située en haut à droite du panneau "3D" et en cliquant sur la position et l'orientation désiré dans la carte. 
+
+![Enregistrement 2024-03-07 171254](https://github.com/vaul-ulaval/vaul-wiki/assets/25142624/f2b64533-13aa-41be-b299-3cd390db4851)
 
 ## Disparity Extender
 
