@@ -52,7 +52,7 @@ TODO
 ## Génération de lignes de course
 
 TODO
-> Pour l'instant, voir le [[[Protocole de déploiement (F1TENTH)]]
+> Pour l'instant, voir le [[Protocole de déploiement (F1TENTH)]]
 
 ## COURSE !
 
