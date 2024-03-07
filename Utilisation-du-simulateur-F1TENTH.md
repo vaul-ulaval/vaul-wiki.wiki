@@ -5,54 +5,41 @@ Ce tutoriel vous accompagnera dans l'utilisation du simulateur F1TENTH. On verra
 
 ## Préalables
 
-Assurez-vous d'avoir installé le simulateur en suivant le tutoriel suivant -> [[Installation du simulateur F1TENTH]] 
-
- 
-## Structure du workspace
-
-Le dossier `f1tenth_dev_ws` que vous avez cloné dans le tutoriel précédent est un workspace ROS contenant différents packages utilisés par le robot. Vous y trouverez les dossiers suivants : 
-
-* `src`: Contient tout le code source, donc le code Python et C++ qui peut être modifié.
-* `build`: Contient les fichiers de compilation intermédiaires générés par la compilation du workspace.
-* `install`: Contient les packages compilés, c.-à-d. la version du code qui sera exécutée par ROS. 
-* `log`: Contient des journaux de compilation. 
-
-En explorant le dossier `src`, vous trouverez les différents packages utilisés par le robot, sous-divisés dans des sous-dossiers. Le package principal se trouve dans `main/vaul_f1tenth_system`, il contient tous les fichiers de configurations et les fichiers de démarrage du robot. 
+Assurez-vous d'avoir installé et démarré le simulateur en suivant le tutoriel suivant -> [[Installation du simulateur F1TENTH]] 
 
 
-## Démarrage du simulateur
+## Faire bouger le robot
 
-Ouvrez le workspace dans VSCode et lancez le Dev Container (F1 -> "Dev Containers: Reopen in Container")
-  > Note: Sur Windows et Mac, vous devez toujours lancer l'application Docker Desktop avant de lancer le simulateur.
-
-Pour démarrer le simulateur, lance le fichier `simulator.launch.py` contenu dans le package `vaul_f1tenth_system`, avec la commande suivante :
-
+Pour faire bouger le robot dans le simulateur, il suffit de publier des messages sur le topic `/drive`. Testez-le en envoyant le message suivant : 
 ```sh
-ros2 launch vaul_f1tenth_system simulator.launch.py
+ros2 topic 
 ```
 
-> Note : Par défaut, on simule un seul robot, mais il est possible d'en simuler plusieurs en changeant le paramètre `number_of_agent` dans le fichier `src/main/vaul_f1tenth_system/config/simulator.yaml`.
+> TODO: Ajouter une manette virtuelle ou un contrôle par clavier dans l'interface Foxglove.
 
 
-## Visualisation
+## Disparity Extender
 
-1. Ouvrir Foxglove Studio > Open connection > Rosbridge > Open.
+L'algorithme disparity extender est un algorithme réactif qui envoie des commandes au robot, basées seulement sur le dernier scan lidar reçu sur le topic `/scan`. Dans ce mode, le robot cherche la direction dans le scan permettant la plus longue ligne droite, modifie son orientation pour aller dans cette direction et ajuste sa vitesse en fonction de la longueur de la ligne droite. 
 
-2. Cliquer sur Layout > Import from file et importer le layout dans src/main/vaul_f1tenth_system/visualization/foxglove.json
+Vous pouvez lancer disparity extender avec la commande suivante : 
 
-3. Vous devriez voir apparaître la voiture, le scan lidar et la piste de course. 
+```sh
+ros2 launch vaul_f1tenth_system disparity_extender.launch.py
+```
 
-> Note: Demandez au directeur logiciel de vous ajouter à l'équipe Foxglove, vous aurez accès aux layouts créés par l'équipe. 
-
+Pour plus de détails, l'algorithme est très bien expliqué dans le [blog suivant](https://www.nathanotterness.com/2019/04/the-disparity-extender-algorithm-and.html). 
 
 ## Cartographie de la piste
 
 TODO
 
+
 ## Génération de lignes de course
 
 TODO
 > Pour l'instant, voir le [[Protocole de déploiement (F1TENTH)]]
+
 
 ## COURSE !
 
