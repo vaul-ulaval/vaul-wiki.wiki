@@ -51,3 +51,8 @@ ros2 launch vaul_f1tenth_system simulator.launch.py
 2. Cliquer sur Layout > Import from file et importer le layout dans src/main/vaul_f1tenth_system/visualization/foxglove.json
 
 3. Vous devriez voir apparaître la voiture, le scan lidar et la piste de course. 
+
+
+## Prochaines étapes
+
+Vous êtes maintenant prêt à faire bouger le robot, suivez le tutoriel suivant -> [[Utilisation du simulateur F1TENTH]]
