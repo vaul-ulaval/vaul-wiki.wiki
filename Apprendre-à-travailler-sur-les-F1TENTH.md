@@ -71,7 +71,7 @@ Avant de passer à la prochaine étape, vous devriez:
 
 On y est presque! Maintenant qu'on a une map, on est prêt à générer une ligne de course optimale pour le véhicule.
 
-Pour ce faire, lire [[TODO]]
+Pour ce faire, lire [[Génération de lignes de course]]
 
 Avant de passer à la prochaine étape, vous devriez:
 - Avoir cloné le répertoire du GUI de génération de ligne de course
