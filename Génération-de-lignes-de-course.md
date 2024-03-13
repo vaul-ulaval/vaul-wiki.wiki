@@ -37,7 +37,7 @@ Prendre note de la flèche rouge, c'est elle qui indique dans quel sens le véhi
 
 ### Génération d'une raceline
 
-Après avoir généré la centerline, on peut passer à l'onglet 'Raceline' où on peut choisir le type d'optimisation et jouer avec les différents paramètres. Tous les paramètres sont expliqués ici [Insert link] Le meilleur type d'optimisation est 'mintime', cependant il y a plus de paramètres à tuner.
+Après avoir généré la centerline, on peut passer à l'onglet 'Raceline' où on peut choisir le type d'optimisation et jouer avec les différents paramètres. Tous les paramètres sont expliqués ici [[Explication des paramètres de raceline]] Le meilleur type d'optimisation est 'mintime', cependant il y a plus de paramètres à tuner.
 
 Pour lancer une optimisation, vous pouvez cliquer sur le bouton 'Launch Optim' et l'optimisation se lancera en background. Une fois l'optimisation terminé (Si elle termine), vous verrez différents graphiques montrant le résultat comme ici:
 
