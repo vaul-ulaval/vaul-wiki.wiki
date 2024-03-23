@@ -6,6 +6,7 @@ Le [pure pursuit](https://github.com/vaul-ulaval/pure_pursuit) est un algorithme
 # Les mathématiques
 Cette lecture du cours F1TENTH explique très bien le fonctionnement de l'algorithme d'un point de vue mathématique.
 - [liens vers la lecture](https://f1tenth-coursekit.readthedocs.io/en/latest/lectures/ModuleD/lecture13.html)
+L'implémentation utilise des formules légèrement différentes qui sont disponibles [ici](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Control/PurePursuit.html).
 
 # Implémentation du VAUL
 
@@ -26,35 +27,46 @@ Pour utiliser le pure pursuit, il est nécessaire de faire une carte de l'enviro
 ### `to_radians`, `to_degrees` et `p2pdist`
 C'est 3 fonctions utilitaires.
 
-### `get_waypoint`
+### `compute_lookahead`
+Cette fonction calcule le lookahead en fonction de la vitesse. Le `lookahead` est une fonction linéaire de la vitesse qui peut être ajusté à l'aide des paramètres `m` et `q`.
+```py
+lookahead_distance = speed * m + q
+```
+
+### `get_waypoint_infront_of_car`
 Récupère le waypoint qui est le plus près du `lookahead_distance`. Cette opération se fait en 2 temps:
 1. On trouve le waypoint le plus près du robot.
 2. On itère vers l'avant jusqu'à ce que l'on trouve le waypoint qui se rapproche le plus de la distance `lookahead_distance` du robot.
 
-### `quat_to_rot`
-Permet de convertir un quaternion en une matrice de rotation.
-
-### `transformandinterp_waypoint`
+### `transform_from_world_to_car_frame`
 Permet de transformer un waypoint du référenciel monde vers le référenciel du robot.
 
-### `pid_controller`
-Permet de calculer le `steering_angle` depuis le goal point selon les maths décrite plus haut. La fonction applique aussi un pid à l'angle pour une conduite plus fluide.
+### `get_steering`
+Permet de calculer le `steering_angle` depuis le goal point selon les [maths](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Control/PurePursuit.html) décrites plus haut.
+
+### `smooth_start_velocity_limiter`
+Permet de limiter la vitesse lorsqu'on démarre le véhicule à un endroit où la vitesse serait normalement élevé. Peut être ajusté à l'aide des paramètres `smooth_start_threshold` et `smooth_start_factor`.
 
 ### `get_velocity`
-Récupère la vitesse du goal point et la multiplie par le `velocity_percentage`.
+Récupère la vitesse de la ligne de course à la position du robot et la multiplie par le `velocity_percentage`.
 
-### `publish_message`
+### `pub_drive`
 Publie une commande de vitesse et d'angle de direction sur le topic drive.
-De plus, elle s'assure que l'angle de direction est contenu dans une intervalle raisonable.
 
 ### `odom_callback`
-Permet la mise à jour de la raceline.
+Permet la mise à jour de la vitesse mesuré du robot.
 
-### `waypoints_callback`
+### `closest_waypoint_to_car_cb`
 C'est la fonction qui est appelée à chaque fois que la position du robot change. C'est ici qu'on calcule le steering_angle et la vitesse à envoyer comme commande au robot.
+
+### `waypoints_cb`
+Permet la mise à jour de la ligne de course.
 
 ### `visualize_goal`
 Visualise le goal point dans Rviz et foxglove.
+
+### `visualize_steering`
+Visualise l'angle de braquage dans Rviz et foxglove.
 
 ### `update_parameters`
 Mets à jour périodiquement tous les paramètres du noeud.
