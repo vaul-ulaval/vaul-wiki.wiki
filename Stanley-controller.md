@@ -4,7 +4,7 @@
 Le stanley controller est un algorithme de contrôle qui vise à minimiser l'erreur latérale et l'erreur de direction du véhicule par rapport à la ligne de course.
 
 # Les mathématiques
-Les mathématiques sont expliqués dans cet [article](https://ulavaldti.sharepoint.com/:b:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Ressources/Articles/MAP%20Controller%20for%20High-Performance%20Autonomous%20Racing.pdf?csf=1&web=1&e=ecLSgg).
+Les mathématiques sont expliqués dans cet [article](https://ulavaldti.sharepoint.com/:b:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Ressources/Articles/Autonomous%20Automobile%20Trajectory%20Tracking%20for%20Off-Road%20Driving.pdf?csf=1&web=1&e=tJOCjM).
 
 # Implémentation du VAUL
 
