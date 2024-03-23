@@ -5,7 +5,7 @@ Le [pure pursuit](https://github.com/vaul-ulaval/pure_pursuit) est un algorithme
 
 # Les mathématiques
 Cette lecture du cours F1TENTH explique très bien le fonctionnement de l'algorithme d'un point de vue mathématique.
-- [liens vers la lecture](https://f1tenth-coursekit.readthedocs.io/en/latest/lectures/ModuleD/lecture13.html)
+- [liens vers la lecture](https://f1tenth-coursekit.readthedocs.io/en/latest/lectures/ModuleD/lecture13.html)<cr>
 L'implémentation utilise des formules légèrement différentes qui sont disponibles [ici](https://thomasfermi.github.io/Algorithms-for-Automated-Driving/Control/PurePursuit.html).
 
 # Implémentation du VAUL
