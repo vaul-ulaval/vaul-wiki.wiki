@@ -1,7 +1,7 @@
 ## Setup de git avec submodule
 Afin que le travail avec les submodules soient moins fastidieux, les settings suivants sont fortement recommandés:
 ```bash
-git config --global diff.submodule log # Après un git diff, affiche aussi un diff de commits des submodules
+git config --global diff.submodule log # Après un git diff, affiche aussi les nouveaux commits des submodules
 git config --global status.submodulesummary # Après un git status, affiche un résumé des commits des submodules
 git config --global submodule.recurse true # Fais en sorte que toutes les commandes git (sauf clone), auront le flag --recurse-submodules
 git config --global push.recurseSubmodules on-demand # S'assure qu'on ne puisse pas pousser des changements sans que les submodules soient eux aussi poussés
@@ -30,7 +30,7 @@ git submodule foreach 'git checkout main'
 git submodule update --remote --merge
 ```
 
-## Aller chercher des commits sur une remote d'un submodule
+### Aller chercher des commits sur une remote d'un submodule
 Scénario: Quelqu'un a travaillé sur le `module-a` uniquement, mais le `project-test` n'a pas encore recu les changements. On veut aller chercher les changements du `module-a`, l'intégrer sur le `project-test` et commit le tout.
 ```bash
 git submodule update --remote --merge module-a # Si on omet le nom de module, tous les modules seront updaté
@@ -40,7 +40,7 @@ git commit -m "Message décrivant l'intégration réalisée"
 ```
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/45368061/dfcbe886-76f8-4aba-a3bc-00e575f4aef2)
 
-## Travailler sur un submodule directement
+### Travailler sur un submodule directement
 Scénario: Je veux travailler sur `project-test` et le `module-a` en même temps et ensuite pousser les changements sur `module-a` et `project-test`
 ```bash
 cd module-a
@@ -54,10 +54,7 @@ git push # La commande push enverra les changements sur module-a et project-test
 ```
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/45368061/5ac7763c-ee43-404d-b6c2-926a99394c01)
 
+## Pour aller plus loin
 
-## Voir les changements de chaque submodule
-Scénario: Supposons qu'on a beaucoup de submodules et que beaucoup de ceux-ci ont des changements.
+Toutes les informations de ce tutoriel ont été prise dans la [documentation de git](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 
-```bash
-git sdiff
-```
