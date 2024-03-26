@@ -28,13 +28,13 @@ git commit -m "Initial commit"
 4. Pour chaque submodule, on doit définir sur quelle branche on veut toujours se référer sinon on sera toujours en HEAD detached
 ```bash
 git submodule foreach 'git checkout main'
-git submodule update --remote --merge
+git supdate
 ```
 
 ### Aller chercher des commits sur une remote d'un submodule
 Scénario: Quelqu'un a travaillé sur le `module-a` uniquement, mais le `project-test` n'a pas encore recu les changements. On veut aller chercher les changements du `module-a`, l'intégrer sur le `project-test` et commit le tout.
 ```bash
-git submodule update --remote --merge module-a # Si on omet le nom de module, tous les modules seront updaté
+git supdate module-a # Si on omet le nom de module, tous les modules seront updaté
 git status
 git add .
 git commit -m "Message décrivant l'intégration réalisée"
