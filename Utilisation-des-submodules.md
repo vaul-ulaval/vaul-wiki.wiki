@@ -2,7 +2,7 @@
 Afin que le travail avec les submodules soient moins fastidieux, les settings suivants sont fortement recommandés:
 ```bash
 git config --global diff.submodule log # Après un git diff, affiche aussi les nouveaux commits des submodules
-git config --global status.submodulesummary # Après un git status, affiche un résumé des commits des submodules
+git config --global status.submodulesummary true # Après un git status, affiche un résumé des commits des submodules
 git config --global submodule.recurse true # Fais en sorte que toutes les commandes git (sauf clone), auront le flag --recurse-submodules
 git config --global push.recurseSubmodules on-demand # S'assure qu'on ne puisse pas pousser des changements sans que les submodules soient eux aussi poussés
 git config --global alias.sdiff '!'"git diff && git submodule foreach 'git diff'" # Ajout de la commande 'git sdiff' pour voir un diff de chaque submodule
