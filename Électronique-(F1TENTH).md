@@ -13,7 +13,7 @@ En janvier 2024, le deuxième modèle a été proposés comme remplacement. Malh
 Le VAUL a décidé de produire son propre modèle de "Powerboard" pour éliminer ces défauts.
 
 ## Schéma général de fonctionnement
-![gen_schematic](https://github.com/vaul-ulaval/vaul-wiki/assets/107147009/b16863db-065d-4dce-8ace-9f3dcc8b547c)
+![gen_schematic](https://github.com/vaul-ulaval/vaul-wiki/assets/107147009/c9c2a759-85b9-4d41-9ef1-5d39251e121b)
 
 ## Schéma électrique complet
 ![electric_schematic](https://github.com/vaul-ulaval/vaul-wiki/assets/107147009/86e42d72-c242-4e86-a70b-b1cc4f69ce31)
