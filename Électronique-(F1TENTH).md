@@ -42,6 +42,8 @@ Le VAUL a décidé de produire son propre modèle de "Powerboard" pour éliminer
 ## Produit fini
 TODO
 
+## Historique des versions
+
 ### Version 1.0
 Première version avec connecteurs XT60 (batt) et XT90 (VESC) intégrés, régulateurs 12V + 5V, fusibles et sorties avec borniers à ressort. 
 
