@@ -5,6 +5,7 @@ Un circuit intégré (PCB) fait la gestion de l'alimentation de l'ensemble du v�
 - Absence d'alimentation 5V
 - Puissance de sortie 12V limitée
 - Assemblage avec des composants "trough-hole" fragiles
+- Intégration complexe avec les batteries et le VESC
 
 En janvier 2024, le deuxième modèle a été proposés comme remplacement. Malheureusement, il n'était pas encore idéal :
 - Absence de protection électrique (ex. fusibles)
