@@ -43,8 +43,9 @@ Le VAUL a décidé de produire son propre modèle de "Powerboard" pour éliminer
 TODO
 
 ### Version 1.0
-- Mauvais footprint du convertisseur 5V
-- Étiquettes AUX et BATT de l'interrupteur inversées sur le Top Overlay
+Première version avec connecteurs XT60 (batt) et XT90 (VESC) intégrés, régulateurs 12V + 5V, fusibles et sorties avec borniers à ressort. 
 
 ### Version 1.1
-Version actuelle.
+Ajustements mineurs à la version 1.0 :
+- Mauvais footprint du convertisseur 5V
+- Étiquettes AUX et BATT de l'interrupteur inversées sur le Top Overlay
