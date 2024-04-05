@@ -13,3 +13,5 @@
 * Speaker bluetooth
 * Piles AA de rechange
 * Tournevis électrique
+* Pinces
+* Clés d'ajustement des roues
