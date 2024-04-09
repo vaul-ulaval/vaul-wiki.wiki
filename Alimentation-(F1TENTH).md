@@ -12,6 +12,7 @@ En janvier 2024, le deuxième modèle a été proposés comme remplacement. Malh
 - Présence de convertisseurs de tension SMD de basse puissance (possiblement instables et fragiles)
 
 Le VAUL a décidé de produire son propre modèle de "Powerboard" pour éliminer ces défauts.
+Pour accéder au projet Altium : [Lien pour le CAD] (https://ulavaldti.sharepoint.com/:u:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/%C3%89lectrique/Racecar/power_board_f1tenth.zip?csf=1&web=1&e=2savK8)
 
 ## Schéma général de fonctionnement
 ![gen_schematic](https://github.com/vaul-ulaval/vaul-wiki/assets/107147009/c9c2a759-85b9-4d41-9ef1-5d39251e121b)
