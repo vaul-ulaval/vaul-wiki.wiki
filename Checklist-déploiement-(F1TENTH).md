@@ -15,3 +15,5 @@
 * Tournevis électrique
 * Pinces
 * Clés d'ajustement des roues
+* Guenilles
+* Boite de pièces de rechange
