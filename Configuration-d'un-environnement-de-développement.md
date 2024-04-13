@@ -44,7 +44,7 @@ La deuxième étape consiste à installer *`Docker`* sur votre machine.
 Pour ce faire, utilisez le lien correspondant à votre système.
 
 - [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
-  - Suivi par [Linux post-installation steps for Docker Engine](https://docs.docker.com/engine/install/linux-postinstall/) (Faire seulement les deux premières étapes)
+  - Suivi par [Linux post-installation steps for Docker Engine](https://docs.docker.com/engine/install/linux-postinstall/) (Faire seulement les deux premières sections)
 - [Install Docker Desktop on Mac](https://docs.docker.com/desktop/install/mac-install/)
 - [Install Docker Desktop on Windows](https://docs.docker.com/desktop/install/windows-install/)
 
