@@ -15,13 +15,13 @@ Avant de commencer :
 ## 1. Connexion au robot et visualisation
 Pour se connecter au robot, ouvrir un terminal sur votre ordinateur et exécuter : 
 ```bash
-ssh blitz # Pour le robot 2
-ssh renegade # Pour le robot 1
+ssh renegade # Pour le robot 1, ou alternativement ssh vaul-f1tenth@192.168.1.101
+ssh blitz # Pour le robot 2, ou alternativement ssh vaul-f1tenth@192.168.1.102
 ```
 
 Pour visualiser le nuage de points, ouvrir Foxglove et cliquer sur *Open Connection* > *Rosbridge* et changer "localhost" pour l'adresse IP du robot. 
 > Note: l'adresse IP est écrite sur chaque robot.
-> Exemple pour le robot 2: "ws://192.168.102:9090"
+> Exemple pour le robot 2: "ws://192.168.1.102:9090"
  
 Cliquer ensuite sur le panel 3D au centre, puis dans le panneau de gauche, activer la visualisation du point cloud en cliquant sur l'oeil près du topic /scan. 
 
