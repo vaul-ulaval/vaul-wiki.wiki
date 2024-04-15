@@ -8,6 +8,7 @@
 * Duck Tape
 * Boîte réseau
 * Moniteurs
+* Souris pour ordi
 * Rallonges électriques
 * 2x Power bar
 * Speaker bluetooth
@@ -17,3 +18,6 @@
 * Clés d'ajustement des roues
 * Guenilles
 * Boite de pièces de rechange
+* Boîte de vis
+* Insert kit
+* Power supply du jetson
