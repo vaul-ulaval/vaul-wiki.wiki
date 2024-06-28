@@ -61,7 +61,7 @@ sudo mkdir -p /mnt/nas/workspaces/<date>/maps
 
 Assurez vous d'avoir accès au NAS sur votre poste. Si ce n'est pas le cas, voir [[Utilisation du réseau avec les F1tenth]]
 
-Utilisez le GUI de génération de raceline pour générer une ligne de course.(git@github.com:vaul-ulaval/f1tenth-raceline-gui.git) Une fois dans le GUI, ouvrez le workspace que vous avez créé sur le NAS à l'étape précédente.
+Utilisez le GUI de génération de raceline pour générer une ligne de course. (https://github.com/vaul-ulaval/f1tenth-raceline-gui) Une fois dans le GUI, ouvrez le workspace que vous avez créé sur le NAS à l'étape précédente.
 
 
 ## 4. RACE ! 
