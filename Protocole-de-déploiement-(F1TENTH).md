@@ -66,5 +66,5 @@ Utilisez le GUI de génération de raceline pour générer une ligne de course. 
 
 ## 4. RACE ! 
 ```bash
-~/f1tenth_ws/scripts/race_mode.bash
+~/f1tenth_ws/scripts/time_trials.bash
 ```
