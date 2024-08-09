@@ -1,3 +1,3 @@
 ### Directeur Mécanique : Élie Roy-Brouard
-### Directeur Électrique : Nicolas Antonucci
-### Directeur Logiciel : Alexandre Guénette
+### Directeur Électrique : Benoît Audet
+### Directeur Logiciel : Nicolas Lauzon
