@@ -2,16 +2,16 @@
 
 La gestion du club passe par son équipe de directeurs/directrices, qui se partagent les tâches nécessaires au bon fonctionnement du projet étudiant. L'équipe de gestion se compose des membres suivants : 
 
-* [[Président.e|Présidence]]  ->  Jean-Michel Fortin
-* [[Vice-Président.e|Vice-Présidence]]  ->  Tommy Bouchard-Lebrun
-* [[Trésorier/Trésorière|Trésorerie]]  ->  **Poste à combler**
-* [[Directeur/Directrice Commandites|Commandites]]  ->  Amine Mazouzi
-* [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet et Kellie Brochu
-* [[Directeur/Directrice Recrutement|Recrutement]]  ->  Benoît Audet
+* [[Président.e|Présidence]]  ->  Tommy Bouchard-Lebrun
+* [[Vice-Président.e|Vice-Présidence]]  ->  William Fecteau
+* [[Trésorier/Trésorière|Trésorerie]]  ->  **Poste à combler** Nicolas Lauzon par intérim
+* [[Directeur/Directrice Commandites|Commandites]]  ->  Mikaël Gauthier
+* [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet
+* [[Directeur/Directrice Recrutement|Recrutement]]  -> **Poste à combler** Benoît Audet par intérim
 * [[Directeurs/Directrices Techniques|Techniques]]
-    * Logiciel  ->  Alexandre Guénette
+    * Logiciel  ->  Nicolas Lauzon
     * Mécanique  ->  Élie Roy-Brouard
-    * Électrique  ->  **Poste à combler**
+    * Électrique  ->  Benoît Audet
  
 Le diagramme suivant montre la répartition des tâches entre les membres de l'exécutif. Ces tâches sont détaillées dans les pages liées ci-haut. 
 
