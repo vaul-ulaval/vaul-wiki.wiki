@@ -12,6 +12,8 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
     * Logiciel  ->  Nicolas Lauzon
     * Mécanique  ->  Élie Roy-Brouard
     * Électrique  ->  Benoît Audet
+* [[Chargé/Chargée de projet Weasel|Weasel]] -> Ismaël Breton
+* [[Chargé/Chargée de projet Weasel|F1Tenth]] ->  William Fecteau & Tommy Bouchard-Lebrun
  
 Le diagramme suivant montre la répartition des tâches entre les membres de l'exécutif. Ces tâches sont détaillées dans les pages liées ci-haut. 
 
