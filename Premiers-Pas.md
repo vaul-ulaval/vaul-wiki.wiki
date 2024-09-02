@@ -19,9 +19,10 @@ Faire une demande au [Directeur Logiciel](https://github.com/vaul-ulaval/vaul-wi
 * [Rejoindre Teams](https://teams.microsoft.com/l/team/19%3a67c70bbfde604e6a834aff1fad56ec09%40thread.tacv2/conversations?groupId=f91a2ad6-a5ef-4e18-9b12-c1f6e06c60fb&tenantId=56778bd5-6a3f-4bd3-a265-93163e4d5bfe)
 
 ### Gestion de tâches
-**Rejoindre l'outil de gestion de tâches** permet de se voir assigner ses premières tâches ou de suivre l'avancement des différents projets. La plateforme Trello est dédiée à la gestion des tâches du groupe dans son ensemble.
-* [[Bonnes Pratiques Trello]]
-* [Rejoindre Trello](https://trello.com/invite/vaul3/27ee1f2b86be69bbbce3659440dee84c)
+**Rejoindre l'outil de gestion de tâches** permet de se voir assigner ses premières tâches ou de suivre l'avancement des différents projets. La plateforme Microsoft Planner est dédiée à la gestion des tâches du groupe dans son ensemble. Pour y avoir accès, simplement à rejoindre le Teams et accéder à l'onglet Planner
+
+![ms-planner](https://github.com/user-attachments/assets/b31ea645-9e08-4cb7-a863-553642d7a512)
+
 
 ## 2. Gestion et administration
 La structure de [[Gestion]] du groupe permet, un peu à l'image d'une entreprise, d'établir et de diviser les tâches nécessaires à son fonctionnement.
@@ -56,4 +57,4 @@ On vous suggère de vous renseigner sur la robotique mobile et sur le système d
 
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
-Vous pouvez rejoindre l'outil de gestion de tâche Trello et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
+Vous pouvez rejoindre l'outil de gestion de tâche Planner et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
