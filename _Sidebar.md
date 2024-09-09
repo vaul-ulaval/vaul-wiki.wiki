@@ -4,6 +4,7 @@
 
 ## Protocoles
 
+* **[[Checklist déploiement (F1TENTH)]]**
 * **[[Protocole de déploiement (F1TENTH)]]**
 * **[[Configuration réseau (F1TENTH)|Utilisation du réseau avec les F1tenth]]**
 * **[[Démarrage rapide (F1TENTH)|Démarrer et piloter un F1tenth]]**
