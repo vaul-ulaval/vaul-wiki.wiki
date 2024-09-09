@@ -33,9 +33,11 @@ La structure de [[Gestion]] du groupe permet, un peu à l'image d'une entreprise
 ### Mécanique
 Le département [[Mécanique]] utilise des outils de conception assistée par ordinateur et des outils de simulation pour créer et tester les différents systèmes.
 * Solidworks
+* Onshape
 
 ### Électronique
 Le département [[Électrique]] design les PCB ou autres composantes électroniques, puis les assemble sur les robots en utilisant plusieurs outils.
+* EasyEDA
 * Altium Designer
 
 ### Logiciel
