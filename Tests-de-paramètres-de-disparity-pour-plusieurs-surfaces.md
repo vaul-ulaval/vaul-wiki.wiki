@@ -3,4 +3,4 @@ Paramètres ajustés pour certaines surfaces. Les modifications ont toutes donn�
 |Paramètre          |Grand salon  |Cafeteria Pouliot|
 |-------------------|-------------|-----------------|
 |full_speed_distance|12.0 --> 11.0|---|
-|TODO|||
+|coeff_of_friction|0.52 --> 0.62||
