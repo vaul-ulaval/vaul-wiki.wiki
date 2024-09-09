@@ -20,4 +20,5 @@
 * Boite de pièces de rechange
 * Boîte de vis
 * Insert kit
-* Power supply du jetson
+* Power supply du Jetson
+* Ruban à mesurer
