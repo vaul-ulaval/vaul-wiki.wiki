@@ -19,7 +19,7 @@
 
 ## **[[WEASEL]]** 
 * **[[Mécanique|Mécanique (WEASEL)]]**
-* **[[Électronique|Électronique (WEASEL)]]**
+* **[[Électrique|Électrique (WEASEL)]]**
 * **[[Logiciel|Logiciel (WEASEL)]]**
 
 ## **Départements**
