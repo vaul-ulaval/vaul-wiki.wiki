@@ -1,3 +1,5 @@
+Cette page présente des informations sur l'**ancien** système du WEASEL, la version 1. Elle est conservée pour les archives seulement.
+
 # Introduction
 L'électronique du WEASEL est séparée dans trois boitiers distincts : 
   - Le **boitier bas niveau** contient les éléments de contrôle des moteurs et les systèmes d'arrêt d'urgence.
