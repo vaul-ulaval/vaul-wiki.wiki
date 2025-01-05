@@ -77,3 +77,21 @@ Ce service exécute simplement un script situé à `/home/weasel/scripts/setup_s
 # Start can32 interface with the right bitrate
 sudo ip link set can32 up type can bitrate 500000
 ```
+
+## Driver ROS2
+Un driver ROS2 a été créé spécifiquement pour ces contrôleurs de moteur et est disponible dans le dépôt Git suivant : https://github.com/vaul-ulaval/smartec_motors_ros. Il utilise la librairie [`cantools`](https://cantools.readthedocs.io/en/latest/) pour lire et écrire sur le bus CAN. 
+
+## Débogage
+Il est possible de voir l'état du système Smartec grâce au module Bluetooth et l'application Smartec Dashboard (requiert des accès de Hydro-Gear). 
+
+Autrement, voici quelques commandes Linux utiles pour visualiser les messages sur le bus CAN:
+```bash
+sudo apt install can-utils
+pip install python-can
+```
+```bash
+candump -x can32 | grep RX
+```
+```bash
+can_viewer -c "can32" -i "socketcan"
+```
