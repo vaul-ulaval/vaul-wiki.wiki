@@ -27,7 +27,7 @@ La communication entre l'ordinateur de bord et les 2 contrôleurs de moteur se f
 
 Pour simplifier le câblage, nous avons décidé d'utiliser des connecteurs [NMEA 2000](https://en.wikipedia.org/wiki/NMEA_2000), un protocole inventé pour les bateaux et qui ressemblent beaucoup au CAN. 
 
-## Adapateur CAN-USB
+## Adapteur CAN-USB
 
 L'ordinateur de bord communique avec le bus CAN via un [adapteur PEAK-USB](https://peak-system.com/PCAN-USB.199.0.html?&L=1). La configuration du pilote Linux pour cet adapteur a été faite en suivant [ce guide](https://www.peak-system.com/fileadmin/media/linux/files/PCAN-Driver-Linux_UserMan_eng.pdf). En gros, les commandes suivantes permettent d'installer le pilote:
 ```bash
@@ -70,10 +70,10 @@ RemainAfterExit=yes
 WantedBy=multi-user.target
 ```
 
-Ce service exécute simplement un script situé à `/home/administrator/scripts/setup_socketcan.sh`. Le contenu est :
+Ce service exécute simplement un script situé à `/home/weasel/scripts/setup_socketcan.sh`. Le contenu est :
 ```bash
 #! /bin/bash
 
 # Start can32 interface with the right bitrate
-sudo ip link set can32 up type can bitrate 50000
+sudo ip link set can32 up type can bitrate 500000
 ```
