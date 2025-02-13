@@ -30,29 +30,37 @@ mkdir -p ~/libs
 cd ~/libs
 git clone https://github.com/norlab-ulaval/libpointmatcher --recurse-submodules
 cd libpointmatcher
-git checkout 1.4.2
+git checkout 1.4.3
 sudo bash libpointmatcher_dependencies_installer.bash
 mkdir build && cd build
 cmake ..
 make
 sudo make install
 ```
-8. Installer [norlab_controllers](https://github.com/norlab-ulaval/norlab_controllers)
+8. Installer [norlab_icp_mapper](https://github.com/norlab-ulaval/norlab_icp_mapper)
+```bash
+git checkout 2.0.0
+mkdir build && cd build
+cmake ..
+make
+sudo make install
+```
+9. Installer [norlab_controllers](https://github.com/norlab-ulaval/norlab_controllers)
 ```bash
 cd ~/weasel_sim_ws/src/norlab_controllers_ros/norlab_controllers/
 pip install -e .
 ``` 
-9. Build le workspace
+10. Build le workspace
 ```bash
 cd ~/weasel_sim_ws
 ./symlink_build.bash
 ```
-10. Setup pour sourcer ROS automatiquement
+11. Setup pour sourcer ROS automatiquement
 ```bash
 echo "source ~/weasel_sim_ws/install/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
-11. Vous êtes prêt à lancer la simulation!
+12. Vous êtes prêt à lancer la simulation!
 
 ### Machine virtuelle
 
