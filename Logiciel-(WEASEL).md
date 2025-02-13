@@ -1,6 +1,10 @@
 # Installation du simulateur
 
-## Natif Ubuntu 22
+## Installation
+
+Pour l'installation, deux options s'offrent à vous: Utiliser une machine virtuelle ou tout installer sur Ubuntu 22.
+
+### Natif Ubuntu 22
 
 Si vous êtes sur Ubuntu 22, vous pouvez directement installer le simulateur. Voici comment:
 
@@ -49,7 +53,7 @@ source ~/.bashrc
 ```
 11. Vous êtes prêt à lancer la simulation!
 
-## Machine virtuelle
+### Machine virtuelle
 
 Si vous êtes sur Windows ou Mac, nous avons une VM avec Ubuntu 22 avec le simulateur déjà installé dessus. Voici comment l'utiliser:
 
@@ -62,3 +66,13 @@ Si vous êtes sur Windows ou Mac, nous avons une VM avec Ubuntu 22 avec le simul
 cd ~/weasel_sim_ws/
 ./symlink_build.bash
 ```
+6. Vous êtes prêt à lancer la simulation!
+
+## Lancer la simulation
+
+```bash
+ros2 launch vaul_robot sim2.launch.py
+```
+
+
+
