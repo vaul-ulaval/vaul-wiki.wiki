@@ -30,6 +30,7 @@ mkdir -p ~/libs
 cd ~/libs
 git clone https://github.com/norlab-ulaval/libpointmatcher --recurse-submodules
 cd libpointmatcher
+git checkout 1.4.2
 sudo bash libpointmatcher_dependencies_installer.bash
 mkdir build && cd build
 cmake ..
