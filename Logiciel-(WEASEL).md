@@ -26,7 +26,7 @@ mkdir -p ~/libs
 cd ~/libs
 git clone https://github.com/norlab-ulaval/libpointmatcher --recurse-submodules
 cd libpointmatcher
-bash libpointmatcher_dependencies_installer.bash
+sudo bash libpointmatcher_dependencies_installer.bash
 ```
 8. Installer [norlab_controllers](https://github.com/norlab-ulaval/norlab_controllers)
 ```bash
