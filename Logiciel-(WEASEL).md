@@ -2,7 +2,7 @@
 
 ## Natif Ubuntu 22
 
-Si vous êtes sur Ubuntu 22, vous pouvez directement installé le simulateur. Voici comment:
+Si vous êtes sur Ubuntu 22, vous pouvez directement installer le simulateur. Voici comment:
 
 1. S'assurer d'avoir accès à l'organisation du VAUL
 2. Installer [ROS2 humble](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
@@ -41,7 +41,7 @@ cd ~/weasel_sim_ws
 
 ## Machine virtuelle
 
-Si vous êtes sur Windows ou Mac, nous avons une VM avec Ubuntu 22 avec la simulateur déjà installé dessus. Voici comment l'utiliser:
+Si vous êtes sur Windows ou Mac, nous avons une VM avec Ubuntu 22 avec le simulateur déjà installé dessus. Voici comment l'utiliser:
 
 1. S'assurer d'avoir accès à l'organisation du VAUL
 2. Télécharger [Virtual Box](https://www.virtualbox.org/)
