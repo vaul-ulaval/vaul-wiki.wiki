@@ -38,6 +38,12 @@ pip install -e .
 cd ~/weasel_sim_ws
 ./symlink_build.bash
 ```
+10. Setup pour sourcer ROS automatiquement
+```bash
+echo "source ~/weasel_sim_ws/install/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+11. Vous êtes prêt à lancer la simulation!
 
 ## Machine virtuelle
 
@@ -47,3 +53,8 @@ Si vous êtes sur Windows ou Mac, nous avons une VM avec Ubuntu 22 avec le simul
 2. Télécharger [Virtual Box](https://www.virtualbox.org/)
 3. Télécharger l'image de la machine virtuelle 
 4. Installer vos clés ssh pour avoir accès au repos privées du VAUL (Voir https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+5. S'assurer que le workspace build bien
+```bash
+cd ~/weasel_sim_ws/
+./symlink_build.bash
+```
