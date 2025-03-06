@@ -1,6 +1,16 @@
 ## Résumé du fonctionnement
 
-TODO
+Le WEASEL possède deux étages : la base motorisée et la structure d'aluminium. Il est possible de détacher rapidement la structure d'aluminium et la base motorisée en dévissant quelques boulons.
+
+### Base motorisée
+
+La base motorisée est composée de deux moteurs, deux entraînement électroniques, deux longues chaînes, deux petites chaines
+
+
+
+### Structure d'aluminium
+
+Sur le dessus de la structure d'aluminium, il y a une Pellican case qui contient ... . 
 
 ## Assemblage
 
