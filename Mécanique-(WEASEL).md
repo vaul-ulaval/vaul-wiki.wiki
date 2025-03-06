@@ -8,11 +8,15 @@ La base motorisée est composée de deux moteurs, deux entraînements électroni
 
 Voici une image du haut de la base motorisée avec les entraînements électroniques et les roues.
 
-<img src="https://github.com/vaul-ulaval/vaul-wiki/blob/afec18d8ea7d5c5bcdc190b4124fee684ae608a1/Images/Robots/WEASEL/partie_drive.jpg" alt="Texte alternatif" width="500">
+<div align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/afec18d8ea7d5c5bcdc190b4124fee684ae608a1/Images/Robots/WEASEL/partie_drive.jpg" alt="Texte alternatif" width="600">
+</div>
 
 Voici une image du bas de la base motorisée avec les chaînes, les tensionneurs, les supports à pallier lisse, les assemblages d'arbre moteur.
 
-<img src="https://github.com/vaul-ulaval/vaul-wiki/blob/afec18d8ea7d5c5bcdc190b4124fee684ae608a1/Images/Robots/WEASEL/partie_drivetrain.jpg" alt="Texte alternatif" width="500">
+<div align="center">
+  <img src="https://github.com/vaul-ulaval/vaul-wiki/blob/afec18d8ea7d5c5bcdc190b4124fee684ae608a1/Images/Robots/WEASEL/partie_drivetrain.jpg" alt="Texte alternatif" width="600">
+</div>
 
 
 ### Structure d'aluminium
