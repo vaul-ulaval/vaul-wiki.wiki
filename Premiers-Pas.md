@@ -49,7 +49,7 @@ Le département Logiciel donne vie aux robots en intégrant différentes librair
 * GitHub
 
 ## 4.1. Premiers pas - Sans notions techniques préalables
-On vous suggère de vous renseigner sur la robotique mobile et sur le système d'exploitation robotique ROS. Ce sont les deux sujets principaux des activités du groupe. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
+On vous suggère de vous renseigner sur la robotique mobile. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
 * Écouter les [[Séminaires de robotique mobile]];
 * Écouter les autres [[Vidéos pertinentes]]
 
