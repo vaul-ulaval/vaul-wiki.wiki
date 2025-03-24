@@ -52,10 +52,7 @@ Le département [[Logiciel]] donne vie aux robots en intégrant différentes lib
 On vous suggère de vous renseigner sur la robotique mobile et sur le système d'exploitation robotique ROS. Ce sont les deux sujets principaux des activités du groupe. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
 * Écouter les [[Séminaires de robotique mobile]];
 * Écouter les autres [[Vidéos pertinentes]]
-* Si le département logiciel vous intéresse : 
-* * [[Configuration d'un environnement de développement]]
-* * [[Installation du simulateur F1TENTH]]
-* * [[Utilisation du simulateur F1TENTH]]
+* Si le département logiciel vous intéresse, vous pouvez suivre ces tutoriels f1tenth pour vous initier à la robotique: https://github.com/vaul-ulaval/f1tenth-tutorials
 
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
