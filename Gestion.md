@@ -4,13 +4,13 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
 
 * [[Président.e|Présidence]]  ->  Tommy Bouchard-Lebrun
 * [[Vice-Président.e|Vice-Présidence]]  ->  William Fecteau
-* [[Trésorier/Trésorière|Trésorerie]]  ->  **Poste à combler** Nicolas Lauzon par intérim
+* [[Trésorier/Trésorière|Trésorerie]]  ->  **Poste à combler** Tommy Bouchard-Lebrun par intérim
 * [[Directeur/Directrice Commandites|Commandites]]  ->  Mikaël Gauthier
 * [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet
-* [[Directeur/Directrice Recrutement|Recrutement]]  -> **Poste à combler** Benoît Audet par intérim
+* [[Directeur/Directrice Recrutement|Recrutement]]  -> Benoit Renald
 * [[Directeurs/Directrices Techniques|Techniques]]
     * Logiciel  ->  Nicolas Lauzon
-    * Mécanique  ->  Élie Roy-Brouard
+    * Mécanique  ->  Julie Blanchet
     * Électrique  ->  Benoît Audet
 * [[Chargé/Chargée de projet Weasel|Weasel]] -> Ismaël Breton
 * [[Chargé/Chargée de projet F1Tenth|F1TENTH (Compétition)]] ->  William Fecteau & Tommy Bouchard-Lebrun
