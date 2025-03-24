@@ -31,17 +31,17 @@ La structure de [[Gestion]] du groupe permet, un peu à l'image d'une entreprise
 
 ## 3. Départements techniques et outils utilisés
 ### Mécanique
-Le département [[Mécanique]] utilise des outils de conception assistée par ordinateur et des outils de simulation pour créer et tester les différents systèmes.
+Le département Mécanique utilise des outils de conception assistée par ordinateur et des outils de simulation pour créer et tester les différents systèmes.
 * Solidworks
 * Onshape
 
 ### Électronique
-Le département [[Électrique]] design les PCB ou autres composantes électroniques, puis les assemble sur les robots en utilisant plusieurs outils.
+Le département Électrique design les PCB ou autres composantes électroniques, puis les assemble sur les robots en utilisant plusieurs outils.
 * EasyEDA
 * Altium Designer
 
 ### Logiciel
-Le département [[Logiciel]] donne vie aux robots en intégrant différentes librairies de robotique et en programmant les algorithmes nécessaires pour la conduite autonome.
+Le département Logiciel donne vie aux robots en intégrant différentes librairies de robotique et en programmant les algorithmes nécessaires pour la conduite autonome.
 * Python
 * C++
 * Robot Operating System ([ROS](https://www.ros.org/))
@@ -52,8 +52,10 @@ Le département [[Logiciel]] donne vie aux robots en intégrant différentes lib
 On vous suggère de vous renseigner sur la robotique mobile et sur le système d'exploitation robotique ROS. Ce sont les deux sujets principaux des activités du groupe. On vous propose les tutoriels suivants, sous format vidéo. Bien sûr, on vous encourage à complémenter ces tutoriels par des recherches supplémentaires sur des sujets qui vous sont plus nébuleux ou qui vous intéressent davantage.
 * Écouter les [[Séminaires de robotique mobile]];
 * Écouter les autres [[Vidéos pertinentes]]
-* Si le département logiciel vous intéresse, vous pouvez suivre ces tutoriels f1tenth pour vous initier à la robotique: https://github.com/vaul-ulaval/f1tenth-tutorials
 
 
 ## 4.2. Premiers pas - Avec notions techniques préalables ou acquises
 Vous pouvez rejoindre l'outil de gestion de tâche Planner et déterminer des tâches qui vous intéressent et pour lesquelles vous avez certaines connaissances *a priori*. Vous pouvez vous référer aux directeurs techniques de chaque département (indiqués dans les pages respectives de l'équipe de gestion) pour avoir plus d'information sur une tâche ou pour avoir de l'assistance pendant sa réalisation.
+
+* Si le département logiciel vous intéresse, vous pouvez suivre ces tutoriels f1tenth pour vous initier à la robotique: https://github.com/vaul-ulaval/f1tenth-tutorials
+
