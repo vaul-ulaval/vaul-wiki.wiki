@@ -31,7 +31,7 @@ Sur Linux, il faut "mount" le stockage avant d'y avoir accès. Voici comment:
 sudo apt install cifs-utils # Si ce n'est pas déjà fait
 sudo mkdir -p /mnt/nas
 # Mounter le NAS sur le filesystem de votre ordi
-sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),vers=1.0,user=<user>,pass=<password>
+sudo mount -t cifs //192.168.1.1/vaul-nas /mnt/nas -o gid=$(id -g),uid=$(id -u),vers=1.0,user=vaul,pass=<password>
 ``` 
 
 ## Création de clés SSH
