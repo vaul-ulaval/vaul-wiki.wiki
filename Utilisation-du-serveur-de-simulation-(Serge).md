@@ -5,8 +5,11 @@ Grâce au Fond d'Investissement Étudiant (FIÉ), le VAUL a pu se procurer un se
 ## Spécifications du serveur
 
 CPU: Intel Ultra 9 285K (24) @ 5.000GHz
+
 GPU: NVIDIA RTX 5090
+
 RAM: 192 Gb DDR5
+
 Disque: 1 To NVME SSD
 
 Avec un Network Accessible Storage (NAS) de 16 To.
