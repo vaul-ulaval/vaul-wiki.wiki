@@ -141,4 +141,4 @@ Apprentissages importants:
 
 [Instructions](https://github.com/f1tenth/f1tenth_lab4_template)
 
-[Solution (Avec ROS)](https://github.com/vaul-ulaval/gap_following/blob/dev/scripts/gap_following_node.py)
+[Solution](https://github.com/vaul-ulaval/gap_following/blob/dev/scripts/gap_following_node.py)
