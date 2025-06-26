@@ -115,7 +115,7 @@ Sinon voici quelques liens de notions importantes avant de commencer les labs:
 - [Topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html)
 - [Workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)
 - [Package](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)
-- [Pub/Sub Nodes with Python]https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html
+- [Pub/Sub Nodes with Python](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
 
 Pour les laboratoires, chaque lab vient avec une vidéo explicative (En anglais) et avec des instructions et du code template sur Github. Vous pouvez cloner les répertoires dans votre `dev_ws` et essayer de faire les labs
 
