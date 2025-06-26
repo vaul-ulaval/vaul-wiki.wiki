@@ -101,9 +101,33 @@ ros2 run test_pkg wall_follow_node
 
 ![Screencast from 06-26-2025 03_52_20 PM](https://github.com/user-attachments/assets/5d34e956-9613-4bb0-95c7-79710bb2800c)
 
-9. Vous êtes maintenant prêt à développer!
+9. Vous êtes maintenant prêt à faire les labs!
 
 > [!IMPORTANT]
 > Prenez note que vous devez effectuer vos développement dans le dossier `dev_ws`. Tout travail en dehors de ce répertoire sera perdu
 
 ### Laboratoires Roboracer
+
+#### Wall FOllow
+
+Apprentissages importants:
+- Contrôle PID
+- Objectif de contrôle (Suivre le mur à une distance de `d` mètres)
+
+[Vidéo explicative](https://www.youtube.com/watch?v=qIpiqhO3ITY&list=PL7rtKJAz_mPdFDJtufKmqfWRNu55s_LMc&index=6)
+
+[Instructions](https://github.com/f1tenth/f1tenth_lab3_template)
+
+[Solution](https://github.com/vaul-ulaval/wall_following_node/blob/main/src/wall_follow_node.cpp)
+
+#### Gap Follow
+
+Apprentissages importants:
+- Algorithme réactif
+- Évitement d'obstacle de base
+
+[Vidéo explicative](https://www.youtube.com/watch?v=5asfD-_Z9x8&list=PL7rtKJAz_mPdFDJtufKmqfWRNu55s_LMc&index=7)
+
+[Instructions](https://github.com/f1tenth/f1tenth_lab4_template)
+
+[Solution (Avec ROS)](https://github.com/vaul-ulaval/gap_following/blob/dev/scripts/gap_following_node.py)
