@@ -131,6 +131,12 @@ Apprentissages importants:
 
 [Solution](https://github.com/vaul-ulaval/wall_following_node/blob/main/src/wall_follow_node.cpp)
 
+Dans votre `dev_ws`:
+```bash
+git clone https://github.com/f1tenth/f1tenth_lab3_template
+colcon build --symlink-install
+```
+
 #### Lab 2 - Gap Follow
 
 Apprentissages importants:
@@ -142,3 +148,9 @@ Apprentissages importants:
 [Instructions](https://github.com/f1tenth/f1tenth_lab4_template)
 
 [Solution](https://github.com/vaul-ulaval/gap_following/blob/dev/scripts/gap_following_node.py)
+
+Dans votre `dev_ws`:
+```bash
+git clone https://github.com/f1tenth/f1tenth_lab4_template
+colcon build --symlink-install
+```
