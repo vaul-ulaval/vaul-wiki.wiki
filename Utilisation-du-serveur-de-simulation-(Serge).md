@@ -97,10 +97,13 @@ ros2 run test_pkg wall_follow_node
 
 ![Screenshot from 2025-06-26 15-49-14](https://github.com/user-attachments/assets/7a566c26-b4e9-4c2d-be15-ff06a2a6b592)
 
-8. Afficher le scan lidar du topic '/autodrive/roboracer_1/lidar' et observer le véhicule bouger!
+8. Afficher le scan lidar du topic '/autodrive/roboracer_1/lidar' et observer le véhicule bouger
 
 ![Screencast from 06-26-2025 03_52_20 PM](https://github.com/user-attachments/assets/5d34e956-9613-4bb0-95c7-79710bb2800c)
 
+9. Vous êtes maintenant prêt à développer!
 
+> [!IMPORTANT]
+> Prenez note que vous devez effectuer vos développement dans le dossier `dev_ws`. Tout travail en dehors de ce répertoire sera perdu
 
-
+### Laboratoires Roboracer
