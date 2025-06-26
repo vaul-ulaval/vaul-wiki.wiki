@@ -117,7 +117,9 @@ Sinon voici quelques liens de notions importantes avant de commencer les labs:
 - [Package](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)
 - [Pub/Sub Nodes with Python]https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html
 
-#### Wall Follow
+Pour les laboratoires, chaque lab vient avec une vidéo explicative (En anglais) et avec des instructions et du code template sur Github. Vous pouvez cloner les répertoires dans votre `dev_ws` et essayer de faire les labs
+
+#### Lab 1 - Wall Follow
 
 Apprentissages importants:
 - Contrôle PID
@@ -129,7 +131,7 @@ Apprentissages importants:
 
 [Solution](https://github.com/vaul-ulaval/wall_following_node/blob/main/src/wall_follow_node.cpp)
 
-#### Gap Follow
+#### Lab 2 - Gap Follow
 
 Apprentissages importants:
 - Algorithme réactif
