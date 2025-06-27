@@ -46,6 +46,8 @@ Host serge
   HostName 192.168.1.69
   User <IDUL - CHANGE ME> 
   IdentityFile ~/.ssh/vaul
+  ForwardX11 yes
+  ForwardX11Trusted yes
 ```
 5. Tester la connexion (Pour que cela fonctionne, votre compte doit avoir été créé)
 ```bash
