@@ -26,8 +26,14 @@ D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au ré
 ### Windows
 
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger [Git Bash](https://git-scm.com/downloads)
-2. Ouvrir un terminal Git Bash
-3. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
+2. Ensuite, télécharger [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
+3. Ouvrir un terminal Git Bash
+4. Exécuter les commandes suivantes pour bien définir les variables d'environnement pour l'écran 
+```bash
+echo "export DISPLAY=localhost:0.0" >> ~/.bashrc
+source ~/.bashrc
+```
+5. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
 
 ### Linux
 
