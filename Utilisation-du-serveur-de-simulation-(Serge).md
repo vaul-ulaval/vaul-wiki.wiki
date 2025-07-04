@@ -49,7 +49,8 @@ Host serge
   ForwardX11 yes
   ForwardX11Trusted yes
 ```
-5. Tester la connexion (Pour que cela fonctionne, votre compte doit avoir été créé)
+5. Assurez vous d'être connecté au réseau wifi `vaul-router`.
+6. Tester la connexion (Pour que cela fonctionne, votre compte doit avoir été créé)
 ```bash
 ssh serge
 ```
@@ -91,11 +92,11 @@ ssh serge
 ```bash
 echo $FOXGLOVE_PORT
 ```
-6. Encore dans un terminal VSCode, démarrer une noeud de suivi de mur
+7. Encore dans un terminal VSCode, démarrer une noeud de suivi de mur
 ```bash
 ros2 run test_pkg wall_follow_node
 ```
-7. Sur votre machine, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
+8. Sur votre machine, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
 
 ![Screenshot from 2025-06-26 15-49-14](https://github.com/user-attachments/assets/7a566c26-b4e9-4c2d-be15-ff06a2a6b592)
 
