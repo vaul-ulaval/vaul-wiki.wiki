@@ -36,7 +36,7 @@ source ~/.bashrc
 ```
 setx DISPLAY "localhost:0.0" /M
 ```
-5. Redémarrer votre poster
+5. Redémarrer votre ordinateur
 6. Ouvrir VcXSrv et un terminal Git Bash
 7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
 
