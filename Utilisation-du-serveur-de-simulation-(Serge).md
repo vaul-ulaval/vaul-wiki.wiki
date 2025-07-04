@@ -77,11 +77,11 @@ Avec ces accès SSH, nous allons maintenant ouvrir une session VSCode via SSH su
 
 6. Dans le dialogue, sélectionner 'serge'. Si tout va bien, VSCode devrait ouvrir une session sur le serveur (Remarquer en bas en gauche SSH: serge):
 
-![Screenshot from 2025-06-26 15-29-39](https://github.com/user-attachments/assets/137b4048-3ae4-41a8-b466-7698297b4b1d)
+![ssh-serge](https://github.com/user-attachments/assets/33cb6cd2-f9ce-4ca8-8c18-73a361a4e489)
 
 ## Utilisation du simulateur Autodrive
 
-Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inception 🤯. Nous allons ouvrir une autre session dans un devcontainer à partir de cette connexion. Gardez cette hiérarchie en-tête afin de bien exécuter vos commandes au bon endroit! `Votre poste > VSCode SSH > VSCode Devcontainer via SSH`.
+Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inception 🤯. Nous allons ouvrir une autre session dans un devcontainer à partir de cette connexion. **Gardez cette hiérarchie en-tête** afin de bien exécuter vos commandes au bon endroit! `Votre poste > VSCode SSH > VSCode Devcontainer via SSH`.
 
 1. Installer [Foxglove Studio](https://foxglove.dev/download) sur votre poste (Outil de visualisation ROS)
 2. Ouvrir une session VSCode SSH sur serge
@@ -95,19 +95,19 @@ Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inceptio
 
 5. VSCode devrait vous connecter dans le devcontainer de simulation (Remarquer en bas à gauche Dev container):
 
-![Screenshot from 2025-06-26 15-45-02](https://github.com/user-attachments/assets/33aaa2d7-426f-4205-8b50-c9ea5e264ce3)
+![devcontainer](https://github.com/user-attachments/assets/d0702adf-f8a1-49e2-a3d4-559649b35610)
 
 6. Ouvrir un terminal dans le devcontainer et faire cette commande pour obtenir le port de Foxglove (Prenez en note):
 ```bash
 echo $FOXGLOVE_PORT
 ```
-7. Encore dans un terminal dans le devcontainer, démarrer une noeud de suivi de mur
+7. Encore dans un terminal dans le devcontainer, démarrer un noeud de suivi de mur.
 ```bash
 ros2 run test_pkg wall_follow_node
 ```
 8. Sur votre poste, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
 
-![Screenshot from 2025-06-26 15-49-14](https://github.com/user-attachments/assets/7a566c26-b4e9-4c2d-be15-ff06a2a6b592)
+![foxglove](https://github.com/user-attachments/assets/7450a3f6-a3c4-49ea-9087-fe400f5c5e0a)
 
 8. Afficher le scan lidar du topic '/autodrive/roboracer_1/lidar' et observer le véhicule bouger
 
