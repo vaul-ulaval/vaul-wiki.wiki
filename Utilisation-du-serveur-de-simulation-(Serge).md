@@ -1,8 +1,10 @@
 # Serveur de simulation (Serge)
 
-Grâce au Fond d'Investissement Étudiant (FIÉ), le VAUL a pu se procurer un serveur de simulation performant afin de pouvoir compétitionner et former la relève. La page qui suit expliquera comment y accéder et s'en servir.
+Grâce au Fond d'Investissement Étudiant (FIÉ), le VAUL a pu se procurer un serveur de simulation performant afin de pouvoir compétitionner et former la relève. La page qui suit expliquera comment y accéder et s'en servir. Par la suite, vous serez en mesure d'effectuer des laboratoires d'introduction à la robotique.
 
 ## Spécifications du serveur
+
+Pour les intéressés, voici un TLDR des spécifications du serveur:
 
 CPU: Intel Ultra 9 285K (24) @ 5.000GHz
 
@@ -16,11 +18,11 @@ Avec un Network Accessible Storage (NAS) de 16 To.
 
 ## Premiers pas
 
-D'abord, vous devez vous connecter au routeur du vaul. Connectez vous au réseau wifi `vaul-router`. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne
+D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au réseau wifi `vaul-router`. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne.
 
 ### Windows
 
-1. Télécharger [Git Bash](https://git-scm.com/downloads)
+1. Si vous êtes sur **Windows**, vous devez d'abord télécharger [Git Bash](https://git-scm.com/downloads)
 2. Ouvrir un terminal Git Bash
 3. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
 
@@ -40,7 +42,7 @@ cat ~/.ssh/vaul.pub
 nano ~/.ssh/config
 ```
 
-Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre IDUL):
+Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre IDUL). Pour sauvegarder, faire `Ctrl+X`, puis `y`, puis `Enter`
 ```
 Host serge
   HostName 192.168.1.69
