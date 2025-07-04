@@ -76,7 +76,7 @@ ssh serge
 
 1. Installer [Foxglove Studio](https://foxglove.dev/download) sur votre poste (Outil de visualisation ROS)
 2. Ouvrir une session VSCode SSH sur serge (Voir section précédente)
-3. File > Open Folder > Sélectionner "/shared_ws/autodrive_roboracer_ws"
+3. File > Open Folder > Sélectionner "shared_ws/autodrive_roboracer_ws"
 
 ![Screenshot from 2025-06-26 15-38-42](https://github.com/user-attachments/assets/f63d5d61-4fed-48ba-a007-894f30789f96)
 
