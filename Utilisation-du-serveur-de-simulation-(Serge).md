@@ -1,10 +1,10 @@
 # Serveur de simulation (Serge)
 
-Grâce au Fond d'Investissement Étudiant (FIÉ), le VAUL a pu se procurer un serveur de simulation performant afin de pouvoir compétitionner et former la relève. La page qui suit expliquera comment y accéder et s'en servir. Par la suite, vous serez en mesure d'effectuer des laboratoires d'introduction à la robotique.
+Grâce au [Fond d'Investissement Étudiant (FIÉ)](https://www.flsh.ulaval.ca/philanthropie/philanthropie-au-coeur-lettres-et-sciences-humaines/fonds-dinvestissement-etudiant), le VAUL a pu se procurer un serveur de simulation performant afin de pouvoir compétitionner et former la relève. La page qui suit expliquera comment y accéder et s'en servir. Par la suite, vous serez en mesure d'effectuer des laboratoires d'introduction à la robotique.
 
 ## Spécifications du serveur
 
-Pour les intéressés, voici un TLDR des spécifications du serveur:
+Pour les intéressés, voici un résumé des spécifications du serveur:
 
 CPU: Intel Ultra 9 285K (24) @ 5.000GHz
 
@@ -19,6 +19,9 @@ Avec un Network Accessible Storage (NAS) de 16 To.
 ## Premiers pas
 
 D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au réseau wifi `vaul-router`. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne.
+
+- [Pour Windows](#windows)
+- [Pour Linux](#linux)
 
 ### Windows
 
