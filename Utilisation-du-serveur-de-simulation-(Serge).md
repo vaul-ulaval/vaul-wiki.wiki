@@ -94,7 +94,7 @@ Avec ces accès SSH, nous allons maintenant ouvrir une session VSCode via SSH su
 
 Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inception 🤯. Nous allons ouvrir une autre session dans un devcontainer à partir de cette connexion. **Gardez cette hiérarchie en-tête** afin de bien exécuter vos commandes au bon endroit! `Votre poste > VSCode SSH > VSCode Devcontainer via SSH`.
 
-1. Installer [Foxglove Studio](https://foxglove.dev/download) sur votre poste (Outil de visualisation ROS)
+1. Installer [Foxglove Studio](https://foxglove.dev/download) sur votre poste (Outil de visualisation ROS). Vous allez devoir vous créer un compte: **Utilisez votre adresse ULaval**.
 2. Ouvrir une session VSCode SSH sur serge
 3. File > Open Folder > Sélectionner "shared_ws/autodrive_roboracer_ws"
 
@@ -120,8 +120,8 @@ ros2 run test_pkg wall_follow_node
 
 ![foxglove](https://github.com/user-attachments/assets/7450a3f6-a3c4-49ea-9087-fe400f5c5e0a)
 
-8. Afficher le scan lidar du topic '/autodrive/roboracer_1/lidar' et observer le véhicule bouger
+9. Afficher le scan lidar du topic '/autodrive/roboracer_1/lidar' et observer le véhicule bouger
 
 ![Screencast from 06-26-2025 03_52_20 PM](https://github.com/user-attachments/assets/5d34e956-9613-4bb0-95c7-79710bb2800c)
 
-9. Vous êtes maintenant prêt à faire les [[Laboratoires Roboracer]]!
+10. Vous êtes maintenant prêt à faire les [[Laboratoires Roboracer]]!
