@@ -25,10 +25,10 @@ D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au ré
 
 ### Windows
 
-1. Si vous êtes sur **Windows**, vous devez d'abord télécharger [Git Bash](https://git-scm.com/downloads)
-2. Ensuite, télécharger [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
+1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
+2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
 3. Ouvrir un terminal Git Bash
-4. Exécuter les commandes suivantes pour bien définir les variables d'environnement pour l'écran 
+4. Exécuter les commandes suivantes pour bien définir les variables d'environnement
 ```bash
 echo "export DISPLAY=localhost:0.0" >> ~/.bashrc
 source ~/.bashrc
@@ -55,7 +55,7 @@ Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre **idu
 ```
 Host serge
   HostName 192.168.1.69
-  User <idul - CHANGE ME> 
+  User <idul> 
   IdentityFile ~/.ssh/vaul
   ForwardX11 yes
   ForwardX11Trusted yes
