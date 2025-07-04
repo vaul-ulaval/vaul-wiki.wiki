@@ -113,4 +113,4 @@ ros2 run test_pkg wall_follow_node
 
 ![Screencast from 06-26-2025 03_52_20 PM](https://github.com/user-attachments/assets/5d34e956-9613-4bb0-95c7-79710bb2800c)
 
-9. Vous êtes maintenant prêt à faire [[Laboratoires Roboracer]]!
+9. Vous êtes maintenant prêt à faire les [[Laboratoires Roboracer]]!
