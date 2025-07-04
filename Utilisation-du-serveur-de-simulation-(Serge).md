@@ -6,15 +6,15 @@ Grâce au [Fond d'Investissement Étudiant (FIÉ)](https://www.flsh.ulaval.ca/ph
 
 Pour les intéressés, voici un résumé des spécifications du serveur:
 
-CPU: Intel Ultra 9 285K (24) @ 5.000GHz
+- CPU: Intel Ultra 9 285K (24) @ 5.000GHz
 
-GPU: NVIDIA RTX 5090
+- GPU: NVIDIA RTX 5090
 
-RAM: 192 Gb DDR5
+- RAM: 192 Gb DDR5
 
-Disque: 1 To NVME SSD
+- Disque: 1 To NVME SSD
 
-Avec un Network Accessible Storage (NAS) de 16 To.
+- Avec un Network Accessible Storage (NAS) de 16 To.
 
 ## Premiers pas
 
