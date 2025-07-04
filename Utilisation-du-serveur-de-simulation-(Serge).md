@@ -27,13 +27,18 @@ D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au ré
 
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
 2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
-3. Ouvrir un terminal Git Bash
-4. Exécuter les commandes suivantes pour bien définir les variables d'environnement
+3. Ouvrir un terminal Git bash et exécuter les commandes suivantes:
 ```bash
 echo "export DISPLAY=localhost:0.0" >> ~/.bashrc
 source ~/.bashrc
 ```
-5. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
+4. Ouvrir un command prompt Windows **administrateur** et exécuter la commande suivante:
+```
+setx DISPLAY "localhost:0.0" /M
+```
+5. Redémarrer votre poster
+6. Ouvrir VcXSrv et un terminal Git Bash
+7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
 
 ### Linux
 
