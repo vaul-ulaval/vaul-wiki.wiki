@@ -31,7 +31,7 @@ D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au ré
 
 ### Linux
 
-1. Créer une clé ssh (Si vous n'en possédez pas déjà une)
+1. Créer une clé ssh
 ```bash
 ssh-keygen -f ~/.ssh/vaul -N "" 
 ```
@@ -60,7 +60,9 @@ Host serge
 ssh serge
 ```
 
-## Connexion avec VSCode
+## Ouverture d'une session VSCode via SSH
+
+Avec ces accès SSH, nous allons maintenant ouvrir une session VSCode via SSH sur le serveur.
 
 1. Télécharger [VSCode](https://code.visualstudio.com/download) sur votre poste
 2. Ourvrir VSCode
@@ -79,8 +81,10 @@ ssh serge
 
 ## Utilisation du simulateur Autodrive
 
+Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inception 🤯. Nous allons ouvrir une autre session dans un devcontainer à partir de cette connexion. Gardez cette hiérarchie en-tête afin de bien exécuter vos commandes au bon endroit! `Votre poste > VSCode SSH > VSCode Devcontainer via SSH`.
+
 1. Installer [Foxglove Studio](https://foxglove.dev/download) sur votre poste (Outil de visualisation ROS)
-2. Ouvrir une session VSCode SSH sur serge (Voir section précédente)
+2. Ouvrir une session VSCode SSH sur serge
 3. File > Open Folder > Sélectionner "shared_ws/autodrive_roboracer_ws"
 
 ![Screenshot from 2025-06-26 15-38-42](https://github.com/user-attachments/assets/f63d5d61-4fed-48ba-a007-894f30789f96)
@@ -93,15 +97,15 @@ ssh serge
 
 ![Screenshot from 2025-06-26 15-45-02](https://github.com/user-attachments/assets/33aaa2d7-426f-4205-8b50-c9ea5e264ce3)
 
-6. Ouvrir un terminal dans VSCode et faire cette commande pour obtenir le port de Foxglove (Prenez en note):
+6. Ouvrir un terminal dans le devcontainer et faire cette commande pour obtenir le port de Foxglove (Prenez en note):
 ```bash
 echo $FOXGLOVE_PORT
 ```
-7. Encore dans un terminal VSCode, démarrer une noeud de suivi de mur
+7. Encore dans un terminal dans le devcontainer, démarrer une noeud de suivi de mur
 ```bash
 ros2 run test_pkg wall_follow_node
 ```
-8. Sur votre machine, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
+8. Sur votre poste, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
 
 ![Screenshot from 2025-06-26 15-49-14](https://github.com/user-attachments/assets/7a566c26-b4e9-4c2d-be15-ff06a2a6b592)
 
