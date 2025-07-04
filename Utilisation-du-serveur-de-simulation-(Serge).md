@@ -45,7 +45,7 @@ cat ~/.ssh/vaul.pub
 nano ~/.ssh/config
 ```
 
-Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre IDUL). Pour sauvegarder, faire `Ctrl+X`, puis `y`, puis `Enter`
+Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre **idul en minuscule**). Pour sauvegarder, faire `Ctrl+X`, puis `y`, puis `Enter`
 ```
 Host serge
   HostName 192.168.1.69
