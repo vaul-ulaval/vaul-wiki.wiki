@@ -49,7 +49,7 @@ Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre **idu
 ```
 Host serge
   HostName 192.168.1.69
-  User <IDUL - CHANGE ME> 
+  User <idul - CHANGE ME> 
   IdentityFile ~/.ssh/vaul
   ForwardX11 yes
   ForwardX11Trusted yes
