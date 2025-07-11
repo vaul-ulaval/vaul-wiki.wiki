@@ -114,7 +114,7 @@ echo $FOXGLOVE_PORT
 ```
 7. Encore dans un terminal dans le devcontainer, démarrer un noeud de suivi de mur.
 ```bash
-ros2 run test_pkg wall_follow_node
+ros2 run reactive_control wall_follow_node
 ```
 8. Sur votre poste, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
 
