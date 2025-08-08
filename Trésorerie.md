@@ -1,10 +1,11 @@
 ## Vue de haut niveau
 
-- Faire un budget par session (basé sur les années précédentes) et le maintenir à jour
+- Faire un budget annuel (basé sur les années précédentes) et le maintenir à jour
 - Discuter avec les chargés de projet pour prévoir les dépenses des projets/compétitions
 - Suivre toutes les dépenses/entrées au compte et maintenir un historique pour retracer les dépenses
 - Maintenir un processus de remboursement de factures pour les membres
 - S'assurer de bien recevoir les fonds des commanditaires
+- À la fin de l'année financière, produire un bilan financier
 
 ## Tâches spécifiques
 
