@@ -2,18 +2,18 @@
 
 La gestion du club passe par son équipe de directeurs/directrices, qui se partagent les tâches nécessaires au bon fonctionnement du projet étudiant. L'équipe de gestion se compose des membres suivants : 
 
-* [[Président.e|Présidence]]  ->  Tommy Bouchard-Lebrun
-* [[Vice-Président.e|Vice-Présidence]]  ->  William Fecteau
-* [[Trésorier/Trésorière|Trésorerie]]  ->  **Poste à combler** Tommy Bouchard-Lebrun par intérim
-* [[Directeur/Directrice Commandites|Commandites]]  ->  Mikaël Gauthier
-* [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet
+* [[Président.e|Présidence]]  ->  William Fecteau
+* [[Vice-Président.e|Vice-Présidence]]  ->  Mikaël Gauthier
+* [[Trésorier/Trésorière|Trésorerie]]  ->  Tommy Bouchard-Lebrun
+* [[Directeur/Directrice Commandites|Commandites]]  ->  Aurélie Gilbert
+* [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet (Par intérim)
 * [[Directeur/Directrice Recrutement|Recrutement]]  -> Benoit Renald
 * [[Directeurs/Directrices Techniques|Techniques]]
     * Logiciel  ->  Nicolas Lauzon
     * Mécanique  ->  Julie Blanchet
     * Électrique  ->  Benoît Audet
 * [[Chargé/Chargée de projet]]
-    * [[F1tenth|F1TENTH (Compétition)]] -> William Fecteau & Tommy Bouchard-Lebrun
+    * [[F1tenth|F1TENTH (Compétition)]] -> William Fecteau
     * [[WEASEL|Weasel]] -> Ismaël Breton
  
 Le diagramme suivant montre la répartition des tâches entre les membres de l'exécutif. Ces tâches sont détaillées dans les pages liées ci-haut. 
