@@ -13,7 +13,7 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
     * Mécanique  ->  Julie Blanchet
     * Électrique  ->  Benoît Audet
 * [[Chargé/Chargée de projet]]
-    * [[F1tenth|F1TENTH (Compétition)]] -> William Fecteau
+    * [[F1tenth|F1TENTH (Compétition)]] -> William Fecteau (Loic?)
     * [[WEASEL|Weasel]] -> Ismaël Breton
  
 ## Rôles de chaque poste
