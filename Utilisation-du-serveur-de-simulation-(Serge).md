@@ -2,7 +2,7 @@
 
 Grâce au [Fond d'Investissement Étudiant (FIÉ)](https://www.flsh.ulaval.ca/philanthropie/philanthropie-au-coeur-lettres-et-sciences-humaines/fonds-dinvestissement-etudiant), le VAUL a pu se procurer un serveur de simulation performant afin de pouvoir compétitionner et former la relève. La page qui suit expliquera comment y accéder et s'en servir. Par la suite, vous serez en mesure d'effectuer des laboratoires d'introduction à la robotique.
 
-## Spécifications du serveur
+<details><summary><strong>Spécifications du serveur</strong></summary>
 
 Pour les intéressés, voici un résumé des spécifications du serveur:
 
@@ -15,6 +15,7 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 - Disque: 1 To NVME SSD
 
 - Avec un Network Accessible Storage (NAS) de 16 To.
+</details>
 
 ## Premiers pas
 
