@@ -43,7 +43,7 @@ setx DISPLAY "localhost:0.0" /M
 <details>
 <summary><strong>Linux</strong></summary>
 
-1. Si vous êtes sur **Linux** Créer une clé ssh
+1. Créer une clé ssh
 ```bash
 ssh-keygen -f ~/.ssh/vaul -N "" 
 ```
