@@ -74,6 +74,23 @@ ssh serge
 ```
 </details>
 
+### Problèmes fréquents
+
+#### xauth: (argv):1:  bad "add" command line
+
+Après la commande `ssh serge`, si vous voyez `xauth: (argv):1:  bad "add" command line`, assurez vous que votre config `~/.ssh/config` contienne bien 
+```
+  ForwardX11 yes
+  ForwardX11Trusted yes
+```
+
+#### no such identity: <path>: No such file or directory
+
+Après la commande `ssh serge`, si vous voyez `no such identity: <path>: No such file or directory`, assurez vous que le chemin vers votre clé SSH soit bon dans votre config `~/.ssh/config`
+```
+  IdentityFile ~/.ssh/vaul
+```
+
 ## Ouverture d'une session VSCode via SSH
 
 Avec ces accès SSH, nous allons maintenant ouvrir une session VSCode via SSH sur le serveur.
