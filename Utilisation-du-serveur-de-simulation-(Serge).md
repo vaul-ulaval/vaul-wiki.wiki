@@ -25,6 +25,9 @@ D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au ré
 
 ### Windows
 
+> [!IMPORTANT]  
+> Les étapes ci-dessous sont pour **Windows**
+
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
 2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
 3. Ouvrir un terminal Git bash et exécuter les commandes suivantes:
@@ -42,7 +45,10 @@ setx DISPLAY "localhost:0.0" /M
 
 ### Linux
 
-1. Créer une clé ssh
+> [!IMPORTANT]  
+> Les étapes ci-dessous sont pour **Linux**
+
+1. Si vous êtes sur **Linux** Créer une clé ssh
 ```bash
 ssh-keygen -f ~/.ssh/vaul -N "" 
 ```
