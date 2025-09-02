@@ -21,9 +21,6 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 
 D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au réseau wifi `vaul-router`. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne.
 
-- [Pour Windows](#windows)
-- [Pour Linux](#linux)
-
 <details>
 <summary><strong>Windows</strong></summary>
 
