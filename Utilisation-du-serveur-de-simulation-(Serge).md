@@ -23,10 +23,8 @@ D'abord, vous devez vous **connecter au routeur du vaul**. Connectez vous au ré
 - [Pour Windows](#windows)
 - [Pour Linux](#linux)
 
-### Windows
-
-> [!IMPORTANT]  
-> Les étapes ci-dessous sont pour **Windows**
+<details>
+<summary><strong>Windows</strong></summary>
 
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
 2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
@@ -42,11 +40,10 @@ setx DISPLAY "localhost:0.0" /M
 5. Redémarrer votre ordinateur
 6. Ouvrir VcXSrv et un terminal Git Bash
 7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
+</details>
 
-### Linux
-
-> [!IMPORTANT]  
-> Les étapes ci-dessous sont pour **Linux**
+<details>
+<summary><strong>Linux</strong></summary>
 
 1. Si vous êtes sur **Linux** Créer une clé ssh
 ```bash
@@ -76,6 +73,7 @@ Host serge
 ```bash
 ssh serge
 ```
+</details>
 
 ## Ouverture d'une session VSCode via SSH
 
