@@ -27,28 +27,28 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
 2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
-3. Ouvrir un terminal Git bash et exécuter les commandes suivantes:
+3. Ouvrir un terminal `Git bash` et exécuter les commandes suivantes:
 ```bash
 echo "export DISPLAY=localhost:0.0" >> ~/.bashrc
 source ~/.bashrc
 ```
-4. Ouvrir un command prompt Windows **administrateur** et exécuter la commande suivante:
+4. Ouvrir un command prompt Windows **administrateur** et exécuter la commande suivante. (Dans la barre de recherche windows, taper terminal. Double-cliquer sur terminal et choisir "Exécuter en tant qu'administrateur")
 ```
 setx DISPLAY "localhost:0.0" /M
 ```
 5. Redémarrer votre ordinateur
-6. Ouvrir VcXSrv et un terminal Git Bash
-7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal Git bash
+6. Ouvrir VcXSrv et un terminal Git Bash. (Si vous obtenez un message)
+7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal `Git bash`
 </details>
 
 <details>
-<summary><strong>Linux</strong></summary>
+<summary><strong>Linux et MacOS</strong></summary>
 
 1. Créer une clé ssh
 ```bash
 ssh-keygen -f ~/.ssh/vaul -N "" 
 ```
-2. Prendre connaissance de votre clé publique
+2. Prendre connaissance de votre clé publique. Copier le résultat de cette commande
 ```bash
 cat ~/.ssh/vaul.pub
 ```
@@ -62,7 +62,7 @@ Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre **idu
 ```
 Host serge
   HostName 192.168.1.69
-  User <idul> 
+  User idul
   IdentityFile ~/.ssh/vaul
   ForwardX11 yes
   ForwardX11Trusted yes
@@ -72,6 +72,8 @@ Host serge
 ```bash
 ssh serge
 ```
+7. Si la commande précédente c'est bien exécuté, vous devriez voir `idul@serge`.
+8. Si tout se passe bien, vous pouvez passer la section problèmes fréquents et aller à [Ouverture d'une session VSCode via SSH]
 </details>
 
 ### Problèmes fréquents
