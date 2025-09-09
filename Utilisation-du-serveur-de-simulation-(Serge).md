@@ -25,7 +25,7 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 <details>
 <summary><strong>MacOS (Cliquez pour dérouler)</strong></summary>
 
-1. Installer [XQuartz](https://www.xquartz.org/)
+1. Télécharger et installer [XQuartz](https://www.xquartz.org/)
 2. Redémarrer votre ordinateur
 3. Ouvrir XQuartz
 4. Poursuivre les étapes de la section Linux
@@ -34,7 +34,7 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 <details>
 <summary><strong>Windows (Cliquez pour dérouler)</strong></summary>
 
-1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
+1. Télécharger et installer [Git Bash](https://git-scm.com/downloads)
 2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
 3. Ouvrir un terminal `Git bash` et exécuter les commandes ci-dessous (Pour coller dans un terminal `Git Bash`, il faut faire `Shift+Insert`, pour coller il faut faire `Ctrl+Shift+C`)
 ```bash
