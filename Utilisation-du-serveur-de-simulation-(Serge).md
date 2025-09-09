@@ -70,9 +70,13 @@ Host serge
 5. Assurez vous d'être connecté au réseau wifi `vaul-router` ou `vaul-router_5G`.
 6. Tester la connexion (Pour que cela fonctionne, votre compte doit avoir été créé par l'admin système)
 ```bash
-ssh serge
+ssh -X serge
 ```
 7. Si la commande précédente c'est bien exécuté, vous devriez voir `idul@serge` apparaître dans votre terminal.
+8. Dans le même terminal, on va tester une interface graphique. Vous devriez voir apparaître une fenêtre avec des yeux
+```
+xeyes
+```
 8. Si tout se passe bien, vous pouvez ignorer la section problèmes fréquents et aller à [Ouverture d'une session VSCode via SSH](#ouverture-dune-session-vscode-via-ssh)
 </details>
 
