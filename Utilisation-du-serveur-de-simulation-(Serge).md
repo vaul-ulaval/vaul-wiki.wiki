@@ -23,6 +23,15 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 > Connectez vous au réseau wifi `vaul-router` ou `vaul-router_5G` dans le local du VAUL. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne.
 
 <details>
+<summary><strong>MacOS (Cliquez pour dérouler)</strong></summary>
+
+1. Installer [XQuartz](https://www.xquartz.org/)
+2. Redémarrer votre ordinateur
+3. Ouvrir XQuartz
+4. Poursuivre les étapes de la section Linux
+</details>
+
+<details>
 <summary><strong>Windows (Cliquez pour dérouler)</strong></summary>
 
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
@@ -42,7 +51,7 @@ setx DISPLAY "localhost:0.0" /M
 </details>
 
 <details>
-<summary><strong>Linux et MacOS (Cliquez pour dérouler)</strong></summary>
+<summary><strong>Linux (Cliquez pour dérouler)</strong></summary>
 
 1. Créer vos clés ssh
 ```bash
