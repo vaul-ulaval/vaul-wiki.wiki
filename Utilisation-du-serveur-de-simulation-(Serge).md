@@ -73,7 +73,7 @@ Host serge
 ssh serge
 ```
 7. Si la commande précédente c'est bien exécuté, vous devriez voir `idul@serge` apparaître dans votre terminal.
-8. Si tout se passe bien, vous pouvez ignorer la section problèmes fréquents et aller à [Ouverture d'une session VSCode via SSH]
+8. Si tout se passe bien, vous pouvez ignorer la section problèmes fréquents et aller à [Ouverture d'une session VSCode via SSH](#ouverture-dune-session-vscode-via-ssh)
 </details>
 
 ### Problèmes fréquents
