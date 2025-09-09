@@ -23,7 +23,7 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 > Connectez vous au réseau wifi `vaul-router` dans le local du VAUL. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne.
 
 <details>
-<summary><strong>Windows</strong></summary>
+<summary><strong>Windows (Cliquez pour dérouler)</strong></summary>
 
 1. Si vous êtes sur **Windows**, vous devez d'abord télécharger et installer [Git Bash](https://git-scm.com/downloads)
 2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
@@ -42,7 +42,7 @@ setx DISPLAY "localhost:0.0" /M
 </details>
 
 <details>
-<summary><strong>Linux et MacOS</strong></summary>
+<summary><strong>Linux et MacOS (Cliquez pour dérouler)</strong></summary>
 
 1. Créer une clé ssh
 ```bash
