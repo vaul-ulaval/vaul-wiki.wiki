@@ -2,6 +2,8 @@
 
 ## [[Premiers pas]]
 
+## [[Utilisation du serveur de simulation (Serge)]]
+
 ## Protocoles
 
 * **[[Checklist déploiement (F1TENTH)]]**
