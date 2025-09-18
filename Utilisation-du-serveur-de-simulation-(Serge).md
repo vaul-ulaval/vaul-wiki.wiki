@@ -47,7 +47,7 @@ setx DISPLAY "localhost:0.0" /M
 ```
 5. Redémarrer votre ordinateur
 6. Ouvrir VcXSrv et un terminal Git Bash. (Il est possible que VcXSrv démarre tout seul alors vous pouvez recevoir un message d'erreur disant qu'il est déjà démarré)
-7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal `Git bash` (Pour coller dans un terminal `Git Bash`, il faut faire `Shift+Insert`, pour coller il faut faire `Ctrl+Shift+C`)
+7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal `Git bash` (Pour coller dans un terminal `Git Bash`, il faut faire `Shift+Insert`. Pour copier il faut faire `Ctrl+Shift+C`)
 </details>
 
 <details>
