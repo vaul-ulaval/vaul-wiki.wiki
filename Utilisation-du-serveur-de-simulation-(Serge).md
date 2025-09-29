@@ -17,6 +17,10 @@ Pour les intéressés, voici un résumé des spécifications du serveur:
 - Avec un Network Accessible Storage (NAS) de 16 To.
 </details>
 
+## Séminaire 1
+
+Pour référence lors du séminaire 1, voici les [slides présentés](https://ulavaldti.sharepoint.com/:p:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Formations/2025-2026/06%20-%20Simulation.pptx?d=w14795a386a2744daa3c24bc96d8ff919&csf=1&web=1&e=xeQTT3)
+
 ## Premiers pas
 
 > [!IMPORTANT]  
