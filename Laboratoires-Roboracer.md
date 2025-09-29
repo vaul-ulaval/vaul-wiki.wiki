@@ -8,6 +8,8 @@ Lors du séminaire 2, nous avons fait un survol de l'algorithme Wall Follow et a
 
 Pour référence, voici les [slides présentés](https://ulavaldti.sharepoint.com/:p:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Formations/2025-2026/06%20-%20Simulation.pptx?d=w14795a386a2744daa3c24bc96d8ff919&csf=1&web=1&e=xeQTT3)
 
+Ainsi que le guide pour faire un Wall Follow simplifié: [[Séminaire sur le Wall Follow]]
+
 ## Intro à ROS
 
 Pour effectuer les laboratoires vous allez avoir besoin de connaissances de bases sur [ROS2 humble](https://docs.ros.org/en/humble/index.html). Robot Operating System (ROS) est un middleware s'installant sur Ubuntu permettant de distribuer un système robotique en plusieurs parties. Celui-ci fourni également plusieurs outils indispensable pour le déboguage comme Rviz ou l'enregistrement de rosbags. Pour s'introduire, vous pouvez consulter le [séminaire d'introduction](https://www.youtube.com/watch?v=vAb5SnaJbF0&list=PL125ARjD2GAQM5pfGsJEozWxafsucLw1G&index=4).
