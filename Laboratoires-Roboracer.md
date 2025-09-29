@@ -6,7 +6,7 @@ Avant d'embarquer sur les laboratoires, assurez d'avoir lu [[Utilisation du serv
 
 Lors du séminaire 2, nous avons fait un survol de l'algorithme Wall Follow et avons fait un petit environnement pour que vous puissiez coder sans toucher à ROS2.
 
-Pour référence, voici les [slides présentés](https://ulavaldti.sharepoint.com/:p:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Formations/2025-2026/06%20-%20Simulation.pptx?d=w14795a386a2744daa3c24bc96d8ff919&csf=1&web=1&e=xeQTT3)
+Pour référence, voici les [slides présentés](https://ulavaldti.sharepoint.com/:p:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Formations/2025-2026/07%20-%20Algos%20de%20course%20autonome.pptx?d=w4deb5798444a4ccf882d9dbea5ae3b77&csf=1&web=1&e=2rJ6Hp)
 
 Ainsi que le guide pour faire un Wall Follow simplifié: [[Séminaire sur le Wall Follow]]
 
