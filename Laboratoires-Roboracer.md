@@ -2,6 +2,12 @@
 
 Avant d'embarquer sur les laboratoires, assurez d'avoir lu [[Utilisation du serveur de simulation (Serge)]]
 
+## Séminaire 2
+
+Lors du séminaire 2, nous avons fait un survol de l'algorithme Wall Follow et avons fait un petit environnement pour que vous puissiez coder sans toucher à ROS2.
+
+Pour référence, voici les [slides présentés](https://ulavaldti.sharepoint.com/:p:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/Formations/2025-2026/06%20-%20Simulation.pptx?d=w14795a386a2744daa3c24bc96d8ff919&csf=1&web=1&e=xeQTT3)
+
 ## Intro à ROS
 
 Pour effectuer les laboratoires vous allez avoir besoin de connaissances de bases sur [ROS2 humble](https://docs.ros.org/en/humble/index.html). Robot Operating System (ROS) est un middleware s'installant sur Ubuntu permettant de distribuer un système robotique en plusieurs parties. Celui-ci fourni également plusieurs outils indispensable pour le déboguage comme Rviz ou l'enregistrement de rosbags. Pour s'introduire, vous pouvez consulter le [séminaire d'introduction](https://www.youtube.com/watch?v=vAb5SnaJbF0&list=PL125ARjD2GAQM5pfGsJEozWxafsucLw1G&index=4).
@@ -12,8 +18,6 @@ Sinon voici quelques liens de notions importantes à connaître avant de commenc
 - [Workspace](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-A-Workspace/Creating-A-Workspace.html)
 - [Package](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html)
 - [Pub/Sub Nodes with Python](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html)
-
-
 
 ### Laboratoires Roboracer
 
