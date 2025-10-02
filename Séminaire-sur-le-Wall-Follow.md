@@ -22,7 +22,7 @@
 1. Dans le terminal du devcontainer, exécutez :
 
 ```bash
-   ros2 run reactive_control wall_follow_node
+   ros2 run seminar3 wall_follow_node
 ```
 
 2. Dans Foxglove, vous devriez maintenant voir le robot la visualization d'un des rayons du lidar en vert. <img width="183" height="168" alt="lidar ray" src="https://github.com/user-attachments/assets/f1d2751a-2ef8-4c62-b7b2-eb9447c9829d" />
@@ -51,7 +51,7 @@ KD = 0.0
 
 ```bash
 # Arrêter avec Ctrl-C, puis redémarrer :
-ros2 run reactive_control wall_follow_node
+ros2 run seminar3 wall_follow_node
 ```
 
 ---
