@@ -5,6 +5,7 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
 * [[Président.e|Présidence]]  ->  William Fecteau
 * [[Vice-Président.e|Vice-Présidence]]  ->  Mikaël Gauthier
 * [[Trésorier/Trésorière|Trésorerie]]  ->  Tommy Bouchard-Lebrun
+* [[Directeur/Directrice Événements|Événements]]  ->  William Fecteau (Par intérim)
 * [[Directeur/Directrice Commandites|Commandites]]  ->  Aurélie Gilbert
 * [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet (Par intérim)
 * [[Directeur/Directrice Recrutement|Recrutement]]  -> Benoit Renald
@@ -38,6 +39,9 @@ Voici une vue à haut niveau des tâches de chaque poste
 - Remplir et faire signer les contrats de commandites (incluant les renouvellements)
 - Maintenir le processus de recherche de commandites à jour
 - Aviser la trésorerie en cas de renouvellement ou non-renouvellement de commandites
+
+### Événements
+- 
 
 ### Communications
 - Entretenir l'image du club sur les réseaux sociaux (Instagram, Facebook, LinkedIn)
