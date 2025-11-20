@@ -4,7 +4,9 @@ Suivre les instructions [ici](https://github.com/vaul-ulaval/vaul-wiki/wiki/Util
 
 Tout le développement devra se faire dans votre dossier personnel `dev_ws`.
 
+
 ## 2. Installation du [autodrive_sim_stack](https://github.com/vaul-ulaval/autodrive_sim_stack)
+
 a. Setup
 ```bash
 cd ~/dev_ws
@@ -14,6 +16,7 @@ cd autodrive_sim_stack
 b. Suivre les instructions [ici](https://github.com/vaul-ulaval/autodrive_sim_stack/tree/master?tab=readme-ov-file#development) pour builder le dev container
 
 ## 3. Installation du [f1tenth-raceline-gui](https://github.com/vaul-ulaval/f1tenth-raceline-gui)
+
 a. Clone
 ```bash
 cd ~/dev_ws
