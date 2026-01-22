@@ -34,6 +34,14 @@ Voici une vue à haut niveau des tâches de chaque poste
 - Discuter avec les chargés de projet et les directeurs techniques pour assurer l'avancement des projets
 - Collaborer avec le président pour assurer une bonne gestion du club
 
+### Trésorerie
+- Faire un budget annuel (basé sur les années précédentes) et le maintenir à jour
+- Discuter avec les chargés de projet pour prévoir les dépenses des projets/compétitions
+- Suivre toutes les dépenses/entrées au compte et maintenir un historique pour retracer les dépenses
+- Maintenir un processus de remboursement de factures pour les membres
+- S'assurer de bien recevoir les fonds des commanditaires
+- À la fin de l'année financière, produire un bilan financier
+
 ### Commandites
 - Tenir le fichier de commandites ainsi que l'entente de partenariat à jour
 - Garder contact avec les commanditaires et s'assurer qu'on remplit bien nos ententes (Ex. logo sur gilet, suivi, posts sur les réseaux sociaux, etc.)
