@@ -13,9 +13,10 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
     * Logiciel  ->  Nicolas Lauzon
     * Mécanique  ->  Julie Blanchet
     * Électrique  ->  Benoît Audet
+* [[Directeur/Directrice SST]] -> Olivier Bergeron
 * [[Chargé/Chargée de projet]]
-    * [[F1tenth|F1TENTH (Compétition)]] -> William Fecteau (Loic?)
-    * [[WEASEL|Weasel]] -> Ismaël Breton
+    * [[F1tenth|F1TENTH (Compétition)]] -> Loic Savard et Benoit Renald
+    * [[WEASEL|Weasel]] -> Charles Frédéric Chénard
  
 ## Rôles de chaque poste
 
