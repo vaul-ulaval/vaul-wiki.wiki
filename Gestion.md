@@ -5,7 +5,7 @@ La gestion du club passe par son équipe de directeurs/directrices, qui se parta
 * [[Président.e|Présidence]]  ->  William Fecteau
 * [[Vice-Président.e|Vice-Présidence]]  ->  Mikaël Gauthier
 * [[Trésorier/Trésorière|Trésorerie]]  ->  Tommy Bouchard-Lebrun
-* [[Directeur/Directrice Événements|Événements]]  ->  William Fecteau (Par intérim)
+* [[Directeur/Directrice Événements|Événements]]  ->  Aurélie Gilbert (Par intérim)
 * [[Directeur/Directrice Commandites|Commandites]]  ->  Aurélie Gilbert
 * [[Directeur/Directrice Communications|Communications]]  ->  Julie Blanchet (Par intérim)
 * [[Directeur/Directrice Recrutement|Recrutement]]  -> Benoit Renald
