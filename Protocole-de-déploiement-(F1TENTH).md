@@ -47,6 +47,8 @@ vroom_restart
 ```bash
 ~/f1tenth_ws/scripts/mapping.bash
 ```
+Si on exécute un rosbag, alors on aura un recording du trajet donnant la possibilité de faire le mapping en offline.
+Sinon, le mapping se fera seulement en online.
 
 ### Étapes sur votre poste:
 1. Ouvrir FoxGlove
