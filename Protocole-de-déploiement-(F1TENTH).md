@@ -64,7 +64,14 @@ Une fois que la map dans Foxglove semble belle, on doit sauvegarder celle-ci sur
 ~/f1tenth_ws/scripts/save_map.bash <nom de la map>
 ```
 
-Faire un vroom_restart pour clean le state et si il y avait un rosbag, screen -r rosbag
+Pour clean le state du robot refaire:
+```bash
+vroom_restart
+```
+Si un rosbag a été, l'arrêté en faisant:
+```bash
+screen -r rosbag
+```
 
 ## 3. Génération de racelines
 
