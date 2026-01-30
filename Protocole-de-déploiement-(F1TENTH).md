@@ -40,7 +40,7 @@ Avant de faire la carte, s'assurer que le bolide est démarré et qu'on peut le 
 On redémarre le système pour rouler le bias observer (compenser pour le biais de l'IMU), faire la commande:
 ```bash
 vroom_restart
-``
+```
 
 ### Étapes sur le bolide (dans le terminal SSH)
 ```bash
