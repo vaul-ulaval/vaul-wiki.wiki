@@ -1,0 +1,5 @@
+- Suivre la boite courriel du club pour les demandes de démonstrations/événements (Par exemple: Portes ouvertes de la faculté)
+- Consigner les dates des événements dans le Planner et s'assurer que tout le monde est au courant
+- Trouver des volontaires sur le Teams pour faire chaque démonstrations/événements
+- S'assurer du bon déroulement des démonstrations
+- Collaborer avec le directeur recrutement pour l'organisation des activités de recrutement de début de session
