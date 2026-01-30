@@ -35,6 +35,13 @@ f1tenth-performance: Affichage de plusieurs graphiques utiles pour quantifier la
 
 Avant de faire la carte, s'assurer que le bolide est démarré et qu'on peut le contrôler avec la manette.
 
+### Avant le début du mapping
+:warning: Garder le robot immobile pour quelques secondes
+On redémarre le système pour rouler le bias observer (compenser pour le biais de l'IMU), faire la commande:
+```bash
+vroom_restart
+``
+
 ### Étapes sur le bolide (dans le terminal SSH)
 ```bash
 ~/f1tenth_ws/scripts/mapping.bash
