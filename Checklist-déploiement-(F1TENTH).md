@@ -1,16 +1,23 @@
 ## Matériel à apporter en déploiement F1TENTH 
 
 * 2 x F1TENTH
-* 4 x Batteries
+* Toutes les batteries
 * Chargeur de batteries
-* 2 x Battery checker
+* Battery checker
 * 5-6 Rouleaux de carton
 * Duck Tape
-* Boîte réseau
-* Moniteurs
-* Souris pour ordi
+* Ciseau
+* Tie Wrap
+* Routeur
+* Dongle USB pour connecter en USB-C sur un cell et ethernet sur le routeur
+* Fils Ethernet
+* Fils USB-C
+* NAS
+* Fils HDMI, DP, micro-usb, etc.
+* Petit moniteur de secours
+* Clavier/Souris
 * Rallonges électriques
-* 2x Power bar
+* Power bar
 * Speaker bluetooth
 * Piles AA de rechange
 * Tournevis électrique
@@ -20,5 +27,5 @@
 * Boite de pièces de rechange
 * Boîte de vis
 * Insert kit
-* Power supply du Jetson
 * Ruban à mesurer
+* Graisse
