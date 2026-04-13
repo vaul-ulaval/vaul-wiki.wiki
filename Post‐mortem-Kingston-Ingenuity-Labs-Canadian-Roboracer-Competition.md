@@ -15,6 +15,7 @@ Nico:
 - We should be able to run the robots with and without a visual interface like foxglove, vscode and rqt_reconfigure. (Relocalize, edit parameters, browse files...)
 - We should buy actual radios to communicate. Phones and earbuds still depend on internet connection.
 - We need to spend time deploying the robots regularly.
+- We need to think about how to simply manage surface changes and ramp.
 
 Mohamed:
 
