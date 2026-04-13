@@ -9,6 +9,12 @@ Will:
 - To get the most out of a practice session, we should have a CLEAR deployment protocol. Each person should have a well defined role and we should practice our communication (If the track is big, we can't hear each other so we need either signs or phones with earbuds)
 
 Nico:
+- We need to update the deployment checklist to include stuff like an android phone with sim card.
+- We need to finish new stack integration and stabilize it.
+- We need to finish f1tenth_gym_ros integration.
+- We should be able to run the robots with and without a visual interface like foxglove, vscode and rqt_reconfigure. (Relocalize, edit parameters, browse files...)
+- We should buy actual radios to communicate. Phones and earbuds still depend on internet connection.
+- We need to spend time deploying the robots regularly.
 
 Mohamed:
 
