@@ -25,5 +25,8 @@ Jayson:
 Alissa:
 
 Pierre-Luc:
+- We should make it clear when the `vroom_restart` command fails, currently some failiures happen silently in the screens.
+- We should debug and improve the `f1tenth_gui` interface since it is hard to use and learn.
+- The wait time required after using `vroom_restart` is ambiguous, we should make it so the command returns only after its job is done.
 
 Oli:
