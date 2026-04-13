@@ -16,6 +16,7 @@ Nico:
 - We should buy actual radios to communicate. Phones and earbuds still depend on internet connection.
 - We need to spend time deploying the robots regularly.
 - We need to think about how to simply manage surface changes and ramp.
+- We need to work in f1tenth-gym with hard maps to understand loop closure parameters.
 
 Mohamed:
 
