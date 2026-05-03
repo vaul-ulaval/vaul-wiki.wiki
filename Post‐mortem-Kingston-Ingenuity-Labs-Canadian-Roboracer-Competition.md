@@ -30,3 +30,4 @@ Pierre-Luc:
 - The wait time required after using `vroom_restart` is ambiguous, we should make it so the command returns only after its job is done.
 
 Oli:
+- Alcool trop cher en Ontario
