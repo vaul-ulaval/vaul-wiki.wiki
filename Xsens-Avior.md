@@ -7,7 +7,7 @@
 
 # Pinout du Jetson orin AGX
 
-Le jetson orin AGX d'orloge se connecte à cet IMU par UART les pin 13 et 14 de l'IMU sont utilisé voici le pinout du Jetson expension I/o module :
+Le jetson orin AGX d'orloge se connecte à cet IMU par UART les pin 13 et 14 de l'IMU sont utilisé voici le pinout du Jetson expension I/o module l'on doit connecter sur le jetson aux pins Rx Tx uart1_rts et CTs:
 
 <img width="780" height="1100" alt="image" src="https://github.com/user-attachments/assets/bd474cda-7d92-4996-8fa3-ddea3341cefa" />
 
