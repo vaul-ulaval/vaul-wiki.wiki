@@ -34,6 +34,13 @@ Vous pouvez consulter la datasheet complète du xsens [ici](https://mtidocs.xsen
 
 Le jetson orin AGX d'orloge se connecte à cet IMU par UART les pin 13 et 14 de l'IMU sont utilisé voici le pinout du Jetson expension I/o module l'on doit connecter sur le jetson aux pins Rx Tx uart1_rts et CTs:
 
+La pin 1 est celle situé la plus près du triangle blanc sur le PCB du jetson pour plus d'info voir la page suivante: 
+
+
+[lien datasheet](https://docs.nvidia.com/jetson/agx-orin-devkit/user-guide/hardware_layout.html)
+
+
+
 <img width="780" height="1100" alt="image" src="https://github.com/user-attachments/assets/bd474cda-7d92-4996-8fa3-ddea3341cefa" />
 
 
