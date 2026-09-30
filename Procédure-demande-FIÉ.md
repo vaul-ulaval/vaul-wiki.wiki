@@ -1,3 +1,5 @@
+<img width="2720" height="3760" alt="processus_commande_ulaval" src="https://github.com/user-attachments/assets/fe916fe1-565f-452b-87bc-20a02b3243b7" />
+
 ## Phase 0 — Préparation
 
 **Étape 1 — Lire la page wiki Order Management**
