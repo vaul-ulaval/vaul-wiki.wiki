@@ -27,45 +27,23 @@ Pour référence lors du séminaire 1, voici les [slides présentés](https://ul
 > Connectez vous au réseau wifi `vaul-router` ou `vaul-router_5G` dans le local du VAUL. Ensuite, en fonction de votre système d'exploitation, allez à la section qui vous concerne.
 
 <details>
-<summary><strong>MacOS (Cliquez pour dérouler)</strong></summary>
-
-1. Télécharger et installer [XQuartz](https://www.xquartz.org/)
-2. Redémarrer votre ordinateur
-3. Ouvrir XQuartz
-4. Poursuivre les étapes de la section Linux
-</details>
-
-<details>
 <summary><strong>Windows (Cliquez pour dérouler)</strong></summary>
 
-1. Télécharger et installer [Git Bash](https://git-scm.com/downloads)
-2. Ensuite, télécharger et installer [VcXSrv](https://vcxsrv.com/) (X server pour Windows)
-3. Ouvrir un terminal `Git bash` et exécuter les commandes ci-dessous (Pour coller dans un terminal `Git Bash`, il faut faire `Shift+Insert`, pour coller il faut faire `Ctrl+Shift+C`)
-```bash
-echo "export DISPLAY=localhost:0.0" >> ~/.bashrc
-source ~/.bashrc
-```
-4. Dans la barre de recherche windows, taper 'terminal'. Clique droit sur terminal et choisir "Exécuter en tant qu'administrateur")
-```
-setx DISPLAY "localhost:0.0" /M
-```
-5. Redémarrer votre ordinateur
-6. Ouvrir VcXSrv et un terminal Git Bash. (Il est possible que VcXSrv démarre tout seul alors vous pouvez recevoir un message d'erreur disant qu'il est déjà démarré)
-7. Poursuivre les étapes de la section Linux en entrant les commandes dans le terminal `Git bash` (Pour coller dans un terminal `Git Bash`, il faut faire `Shift+Insert`. Pour copier il faut faire `Ctrl+Shift+C`)
+Ouvrir un terminal `Git bash` et suivre la procédure pour Linux et MacOS.
 </details>
 
 <details>
-<summary><strong>Linux (Cliquez pour dérouler)</strong></summary>
+<summary><strong>Linux et MacOS(Cliquez pour dérouler)</strong></summary>
 
 1. Créer vos clés ssh
 ```bash
-ssh-keygen -f ~/.ssh/vaul -N "" 
+ssh-keygen -f ~/.ssh/ed25519 -N "" 
 ```
 2. Prendre connaissance de votre clé publique. Copier le résultat de cette commande
 ```bash
-cat ~/.ssh/vaul.pub
+cat ~/.ssh/ed25519.pub
 ```
-3. Remplir [ce formulaire](https://forms.office.com/Pages/ResponsePage.aspx?id=1Yt3Vj9q00uiZZMWPk1b_tYqGvnvpRhOmxLB9uBsYPtUOTBZMlMwRDVCT0NZRlBBQkI3UlJSWlVQUyQlQCN0PWcu) et demander à l'admin système (William Fecteau) de créer votre compte
+3. Remplir [ce formulaire](https://forms.office.com/Pages/ResponsePage.aspx?id=1Yt3Vj9q00uiZZMWPk1b_tYqGvnvpRhOmxLB9uBsYPtUOTBZMlMwRDVCT0NZRlBBQkI3UlJSWlVQUyQlQCN0PWcu) et demander à l'admin système (Jayson Poirier) de créer votre compte
 4. Créer la configuration SSH pour s'y connecter 
 ```bash
 nano ~/.ssh/config
@@ -76,9 +54,7 @@ Entrer le texte suivant (Prenez soin de remplacer le placeholder par votre **idu
 Host serge
   HostName 192.168.1.69
   User <idul>
-  IdentityFile ~/.ssh/vaul
-  ForwardX11 yes
-  ForwardX11Trusted yes
+  IdentityFile ~/.ssh/ed25519
 ```
 5. Assurez vous d'être connecté au réseau wifi `vaul-router` ou `vaul-router_5G`.
 6. Tester la connexion (Pour que cela fonctionne, votre compte doit avoir été créé par l'admin système)
@@ -90,28 +66,16 @@ ssh serge
 ```bash
 passwd
 ```
-9. Dans le même terminal, on va tester une interface graphique. Vous devriez voir apparaître une fenêtre avec des yeux
-```
-xeyes
-```
-10. Si tout se passe bien, vous pouvez ignorer la section problèmes fréquents et aller à [Ouverture d'une session VSCode via SSH](#ouverture-dune-session-vscode-via-ssh)
+9. Si tout se passe bien, vous pouvez ignorer la section problèmes fréquents et aller à [Ouverture d'une session VSCode via SSH](#ouverture-dune-session-vscode-via-ssh)
 </details>
 
 ### Problèmes fréquents
-
-#### xauth: (argv):1:  bad "add" command line
-
-Après la commande `ssh serge`, si vous voyez `xauth: (argv):1:  bad "add" command line`, assurez vous que votre config `~/.ssh/config` contienne bien 
-```
-  ForwardX11 yes
-  ForwardX11Trusted yes
-```
 
 #### no such identity: <path>: No such file or directory
 
 Après la commande `ssh serge`, si vous voyez `no such identity: <path>: No such file or directory`, assurez vous que le chemin vers votre clé SSH soit bon dans votre config `~/.ssh/config`
 ```
-  IdentityFile ~/.ssh/vaul
+  IdentityFile ~/.ssh/ed25519
 ```
 
 ## Ouverture d'une session VSCode via SSH
@@ -133,15 +97,13 @@ Avec ces accès SSH, nous allons maintenant ouvrir une session VSCode via SSH su
 
 ![ssh-serge](https://github.com/user-attachments/assets/33cb6cd2-f9ce-4ca8-8c18-73a361a4e489)
 
-## Utilisation du simulateur Autodrive
+## Utilisation du simulateur
 
 Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inception 🤯. Nous allons ouvrir une autre session dans un devcontainer à partir de cette connexion. **Gardez cette hiérarchie en-tête** afin de bien exécuter vos commandes au bon endroit! `Votre poste > VSCode SSH > VSCode Devcontainer via SSH`.
 
-1. Installer [Foxglove Studio](https://foxglove.dev/download) sur votre poste (Outil de visualisation ROS). Vous allez devoir vous créer un compte: **Utilisez votre adresse ULaval**.
+1. Créez vous un compte sur [Foxglove Studio](https://foxglove.dev/download) (Outil de visualisation ROS), **Utilisez votre adresse ULaval**.
 2. Ouvrir une session VSCode SSH sur serge
-3. File > Open Folder > Sélectionner "shared_ws/autodrive_roboracer_ws"
-
-![Screenshot from 2025-06-26 15-38-42](https://github.com/user-attachments/assets/f63d5d61-4fed-48ba-a007-894f30789f96)
+3. File > Open Folder > Sélectionner `shared_ws/vaul_sim_ws/`
 
 4. Une fois ouvert, faire `Ctrl+Shift+P` et taper 'dev container rebuild'. Sélectionner 'Dev Containers: Rebuild and Reopen in devcontainer'.
 
@@ -151,19 +113,30 @@ Une fois VSCode ouvert sur le serveur, nous allons maintenant faire une inceptio
 
 ![devcontainer](https://github.com/user-attachments/assets/d0702adf-f8a1-49e2-a3d4-559649b35610)
 
-6. Ouvrir un terminal dans le devcontainer et faire cette commande pour obtenir le port de Foxglove (Prenez en note):
+6. Ouvrir un terminal dans le devcontainer, naviguer vers le dossier `seminaire_wall_follow` et exécuter le script de startup :
 ```bash
-echo $FOXGLOVE_PORT
+cd seminaire_wall_follow
+chmod +x start.sh
+./start.sh
 ```
-7. Encore dans un terminal dans le devcontainer, démarrer un noeud de suivi de mur.
+Vous allez voir le message suivant:
 ```bash
-ros2 run reactive_control wall_follow_node
+ros_dev@4ed8fd17d1da:~/ws/seminaire_wall_follow$ ./start.sh 
+Building package reactive_control...
+...
+Summary: 1 package finished [6.25s]
+Package reactive_control built successfully!
+Ouvrez la connection ws://192.168.1.69:<POST> dans Foxglove.
 ```
-8. Sur votre poste, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url suivant: `ws://192.168.1.69:<VOTRE PORT FOXGLOVE>`.
+
+7. Sur votre poste, ouvrir Foxglove et faire `Shift+Ctrl+O`. Ensuite, y entrer l'url fourni par le script `start.sh`.
 
 ![foxglove](https://github.com/user-attachments/assets/7450a3f6-a3c4-49ea-9087-fe400f5c5e0a)
 
-9. Afficher le scan lidar du topic '/autodrive/roboracer_1/lidar' et observer le véhicule bouger
+8. Télécharger le layout Foxglove depuis le Teams et l'activer via le bouton dans la top bar. 
+
+![](https://github.com/user-attachments/assets/4e5ac9d3-f122-4a7e-ba55-de80819353c2)
+
 
 ![Screencast from 06-26-2025 03_52_20 PM](https://github.com/user-attachments/assets/5d34e956-9613-4bb0-95c7-79710bb2800c)
 
