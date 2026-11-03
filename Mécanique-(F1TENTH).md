@@ -17,7 +17,7 @@ L'ajustement mécanique est très important pour garantir la stabilité et la te
 ![image](https://github.com/vaul-ulaval/vaul-wiki/assets/147538386/365781c0-b00c-4aa4-803e-94ba2bbf23aa)
 
 
-[Lien pour le CAD](https://ulavaldti.sharepoint.com/:f:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/M%C3%A9canique/Racecar/V%C3%A9hicule%20F1%20tenth/[AssemblageSolidwork](https://ulavaldti.sharepoint.com/:f:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/M%C3%A9canique/Racecar/V%C3%A9hicule%20F1%20tenth/AssemblageSolidwork?d=wc8dcf9b952c64596a397ecf3940e0383&csf=1&web=1&e=Wikwuy)?d=wc8dcf9b952c64596a397ecf3940e0383&csf=1&web=1&e=Wikwuy)
+[Lien pour le CAD]https://ulavaldti.sharepoint.com/:f:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/M%C3%A9canique/Racecar/V%C3%A9hicule%20F1%20tenth/[AssemblageSolidwork](https://ulavaldti.sharepoint.com/:f:/r/sites/VAUL/Documents%20partages/General/VAUL%20Documents/M%C3%A9canique/Racecar/V%C3%A9hicule%20F1%20tenth/AssemblageSolidwork?d=wc8dcf9b952c64596a397ecf3940e0383&csf=1&web=1&e=LBmGmi)?d=wc8dcf9b952c64596a397ecf3940e0383&csf=1&web=1&e=LBmGmi
 
 ## Spécifications mécaniques générales
 
