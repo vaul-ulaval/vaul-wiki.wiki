@@ -46,20 +46,20 @@ ssh-keygen -f ~/.ssh/f1tenth -N ""                                              
 
 Ensuite, démarrer les deux véhicules (Voir [[Démarrer et piloter un F1tenth]]). Une fois les deux véhicules démarrés, faire les commandes suivantes:
 ```bash
-ssh-copy-id -i ~/.ssh/f1tenth.pub vaul-f1tenth@192.168.1.101
-ssh-copy-id -i ~/.ssh/f1tenth.pub vaul-f1tenth@192.168.1.102
+ssh-copy-id -i ~/.ssh/f1tenth.pub robot@192.168.1.101
+ssh-copy-id -i ~/.ssh/f1tenth.pub robot@192.168.1.102
 ```
 
 Par la suite, on va créer une configuration SSH pour automatiquement utiliser ces clés. Dans l'éditeur de votre choix, ouvrir `~/.ssh/config` et y mettre ces lignes (Par exemple: `nano ~/.ssh/config`):
 ```bash
 Host blitz
   HostName 192.168.1.102
-  User vaul-f1tenth
+  User robot
   IdentityFile ~/.ssh/f1tenth
 
 Host renegade
   HostName 192.168.1.101
-  User vaul-f1tenth
+  User robot
   IdentityFile ~/.ssh/f1tenth
 ```
 
